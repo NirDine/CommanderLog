@@ -121,12 +121,29 @@ try {
   latestBody.innerHTML = `<p class="muted">Couldn't load the data: ${esc(err.message)}</p>`;
 }
 
-// Countdown to the next update date Wizards announced. Counts to the start of
-// that day in the visitor's own time zone; Wizards doesn't announce a time.
+// Countdown to the next update date Wizards announced. Wizards gives only the
+// date; its Commander announcements have gone up at 8:00 AM Pacific, so that's
+// the target, shown in the visitor's own time zone.
 const SHORT = { month: 'short', day: 'numeric' };
-const LONG = { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' };
-const startOf = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d); };
+const LONG = { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' };
+const RELEASE_HOUR = 8; // Pacific time
 const DAY = 864e5;
+
+// Minutes Pacific time is ahead of UTC at a moment (-480 in winter, -420 in
+// summer), so the target follows daylight saving.
+const pacificParts = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'America/Los_Angeles', hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric',
+});
+function pacificOffset(ms) {
+  const p = Object.fromEntries(pacificParts.formatToParts(ms).map((x) => [x.type, Number(x.value)]));
+  return (Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute) - ms) / 6e4;
+}
+// The moment an update dated `iso` is expected: 8:00 AM Pacific that day.
+function releaseAt(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  const guess = Date.UTC(y, m - 1, d, RELEASE_HOUR);
+  return new Date(guess - pacificOffset(guess) * 6e4);
+}
 
 try {
   const schedule = await loadData('schedule');
@@ -136,7 +153,7 @@ try {
   // The schedule as periods: from the announcement that set it to the first
   // date, then from each date to the next. Each becomes one bar segment,
   // as wide as the time it covers.
-  const stops = [startOf(schedule.source.date), ...schedule.dates.map(startOf)];
+  const stops = [releaseAt(schedule.source.date), ...schedule.dates.map(releaseAt)];
   const periods = stops.slice(1).map((end, i) => ({ start: stops[i], end }));
   const units = Object.fromEntries([...box.querySelectorAll('[data-unit]')].map((el) => [el.dataset.unit, el]));
   const label = box.querySelector('.countdown-label');
@@ -150,8 +167,8 @@ try {
   let shownNext;
   const tick = () => {
     const now = new Date();
-    // Stay on "today" for the whole day of an update.
-    const nextIdx = periods.findIndex((p) => p.end.getTime() + DAY > now);
+    // Stay on an update for 12 hours after its expected time, then move on.
+    const nextIdx = periods.findIndex((p) => p.end.getTime() + DAY / 2 > now);
     const next = periods[nextIdx];
     if (nextIdx !== shownNext) {
       shownNext = nextIdx;
@@ -166,7 +183,9 @@ try {
         })
         .join('');
       label.textContent = next ? 'Next scheduled update' : 'No further updates scheduled yet';
-      when.textContent = next ? next.end.toLocaleDateString('en-US', LONG) : '';
+      when.innerHTML = next
+        ? `${esc(next.end.toLocaleString('en-US', LONG))}<small>Expected time: Wizards gives only the date, and its announcements have gone up at 8:00 AM Pacific.</small>`
+        : '';
       box.classList.toggle('done', !next);
     }
     if (!next) return;
@@ -175,7 +194,7 @@ try {
     const left = Math.max(0, next.end - now);
     if (left === 0) {
       box.classList.add('today');
-      label.textContent = 'Scheduled update today';
+      label.textContent = 'Scheduled update due now';
     }
     const parts = { d: Math.floor(left / DAY), h: Math.floor(left / 36e5) % 24, m: Math.floor(left / 6e4) % 60, s: Math.floor(left / 1e3) % 60 };
     for (const [k, v] of Object.entries(parts)) units[k].textContent = k === 'd' ? v : String(v).padStart(2, '0');

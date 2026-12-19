@@ -282,6 +282,7 @@ a.glance-cell:hover .glance-sub { color: var(--accent); }
 .cd-main { display: flex; flex-direction: column; gap: 0.6em; }
 .cd-main .countdown-label { color: var(--accent); }
 .countdown-when { font-size: var(--small); color: var(--text60); }
+.countdown-when small { display: block; margin-top: 0.3em; font-size: var(--small); color: var(--text60); max-width: 34ch; }
 
 .glance-value.countdown-clock {
   display: flex;
