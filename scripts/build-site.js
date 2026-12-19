@@ -10,6 +10,7 @@
 // Used by .github/workflows/deploy-site.yml.
 
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 
 import { SITE, cardPage, faqLd, headTags, insertCopies, notFoundPage, pageCopies, robots, shell, sitemap, websiteLd } from './lib/static-html.js';
@@ -88,10 +89,46 @@ async function main() {
     ]),
   );
   await writeFile(join(OUT, 'robots.txt'), robots());
+
   for (const dir of ['css', 'js', 'fonts']) await cp(dir, join(OUT, dir), { recursive: true });
   for (const name of DATA) await cp(join('data', `${name}.json`), join(OUT, 'data', `${name}.json`));
 
+  // Version stamps. GitHub Pages lets browsers reuse files for 10 minutes, so
+  // right after a publish a page could load with last version's CSS or
+  // scripts. Every local stylesheet and script address gets ?v=<hash of all
+  // of them>, so a new publish means new addresses. Each reference to a
+  // script is stamped the same way, so modules still load once.
+  const version = await assetVersion();
+  const stamp = (text, re) => text.replace(re, (m, a, b) => `${a}?v=${version}${b}`);
+  for (const file of await walk(OUT)) {
+    if (file.endsWith('.html')) {
+      let html = await readFile(file, 'utf8');
+      html = stamp(html, /((?:href|src)="(?:css|js)\/[\w-]+\.(?:css|js))(")/g);
+      html = stamp(html, /(from '\.\/js\/[\w-]+\.js)(')/g);
+      await writeFile(file, html);
+    } else if (file.startsWith(join(OUT, 'js')) && file.endsWith('.js')) {
+      await writeFile(file, stamp(await readFile(file, 'utf8'), /(from '\.\/[\w-]+\.js)(')/g));
+    }
+  }
+
   console.log(`site: ${pages.length} pages, ${cardPages.length} card pages, ${DATA.length} data files, sitemap → ${OUT}/`);
+}
+
+async function walk(dir) {
+  const out = [];
+  for (const e of await readdir(dir, { withFileTypes: true })) {
+    const p = join(dir, e.name);
+    if (e.isDirectory()) out.push(...(await walk(p)));
+    else out.push(p);
+  }
+  return out;
+}
+
+async function assetVersion() {
+  const hash = createHash('sha1');
+  for (const dir of ['css', 'js'])
+    for (const f of (await readdir(dir)).sort()) hash.update(f).update(await readFile(join(dir, f)));
+  return hash.digest('hex').slice(0, 8);
 }
 
 await main();
