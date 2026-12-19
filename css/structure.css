@@ -705,7 +705,26 @@ header.navbar:empty { min-height: 94px; }
   font: inherit;
 }
 
-.mtg-tile[hidden] { display: none; }
+.mtg-cell { position: relative; display: flex; }
+.mtg-cell[hidden] { display: none; }
+.mtg-cell > .mtg-tile { flex: 1; min-width: 0; }
+
+/* "Show card" over a content-warning cover, in the image's box. */
+.tile-cw-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 488 / 680;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 16%;
+  pointer-events: none;
+  transition: transform var(--t-med, 0.3s) var(--ease-spring, ease);
+}
+.tile-cw-layer.revealed { display: none; }
+.tile-cw-layer .cw-show { pointer-events: auto; }
 
 .mtg-img {
   width: 100%;
@@ -1611,7 +1630,7 @@ html:not(.js) .loading-slot { display: none; }
 /* Hovering a covered tile lifts the wrapper, not just the hidden image. */
 .mtg-tile:hover .cw .mtg-img, .tl-card:hover .cw .mtg-img, .latest-card:hover .cw img { transform: none; }
 .mtg-tile .cw, .tl-card .cw, .latest-card .cw { transition: transform var(--t-med, 0.3s) var(--ease-spring, ease); }
-.mtg-tile:hover .cw, .mtg-tile:focus-visible .cw,
+.mtg-cell:hover .cw, .mtg-cell:focus-within .cw, .mtg-cell:hover .tile-cw-layer, .mtg-cell:focus-within .tile-cw-layer,
 .tl-card:hover .cw, .tl-card:focus-visible .cw { transform: translateY(-6px) rotate(-0.6deg); }
 .latest-card:hover .cw { transform: translateY(-3px) scale(1.04); }
 

@@ -1,6 +1,6 @@
 // Searchable, filterable card grid shared by the Banned and Game Changers pages.
 
-import { cardImage, esc, loadData, openCard, setUrlParams, slugify, urlParam } from './site.js';
+import { cardImage, esc, loadData, openCard, setUrlParams, slugify, tileReveal, urlParam } from './site.js';
 
 const COLORS = [
   { key: 'W', label: 'White' },
@@ -41,11 +41,13 @@ export async function mountCardList({ file, context, meta, groups, former }) {
   const tile = (i) => {
     const c = cards[i];
     return `
-        <button class="mtg-tile" data-i="${i}">
-          ${cardImage(c)}
-          <span class="mtg-name">${esc(c.name)}</span>
-          <span class="mtg-meta">${esc(isFormer(i) ? former.meta(c) : meta(c))}</span>
-        </button>`;
+        <div class="mtg-cell">
+          <button class="mtg-tile" data-i="${i}">
+            ${cardImage(c)}
+            <span class="mtg-name">${esc(c.name)}</span>
+            <span class="mtg-meta">${esc(isFormer(i) ? former.meta(c) : meta(c))}</span>
+          </button>${tileReveal(c)}
+        </div>`;
   };
   const all = current.map((_, i) => i);
   let sections = [{ name: null, items: all }];
@@ -131,7 +133,7 @@ export async function mountCardList({ file, context, meta, groups, former }) {
         (!q || c.name.toLowerCase().includes(q) || c.typeLine.toLowerCase().includes(q)) &&
         colors.every((k) => id.includes(k)) &&
         (!cats.length || (!isFormer(Number(tile.dataset.i)) && cats.some((k) => groups.of(c).includes(k))));
-      tile.hidden = !ok;
+      tile.parentElement.hidden = !ok;
       if (ok && !isFormer(Number(tile.dataset.i))) matches.add(c);
       if (ok) anyShown = true;
     });
@@ -139,7 +141,7 @@ export async function mountCardList({ file, context, meta, groups, former }) {
       // A card listed in a category that isn't selected stays out of that section.
       const name = el.querySelector('.card-group-head h3')?.textContent;
       const off = cats.length && name && !cats.includes(name) && !el.classList.contains('former');
-      const n = off ? 0 : el.querySelectorAll('.mtg-tile:not([hidden])').length;
+      const n = off ? 0 : el.querySelectorAll('.mtg-cell:not([hidden])').length;
       el.hidden = n === 0;
       const counter = el.querySelector('.card-group-count');
       if (counter) counter.textContent = n;

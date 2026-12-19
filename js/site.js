@@ -224,7 +224,7 @@ function revealCard(name) {
   const set = revealedCards();
   set.add(name);
   try { sessionStorage.setItem(CW_KEY, JSON.stringify([...set])); } catch {}
-  for (const el of document.querySelectorAll('.cw[data-cw]')) if (el.dataset.cw === name) el.classList.add('revealed');
+  for (const el of document.querySelectorAll('.cw[data-cw], .tile-cw-layer[data-cw]')) if (el.dataset.cw === name) el.classList.add('revealed');
 }
 
 /**
@@ -246,6 +246,16 @@ export function cardImage(card, { src = card.image.normal, alt = '', lazy = true
       </span>`
     : `<span class="cw-cover" title="Image hidden: content warning">${CW_ICON}<span class="cw-label">Content warning</span></span>`;
   return `<span class="cw${full ? ' cw-full' : ''}${revealed}" data-cw="${esc(card.name)}">${img}${cover}</span>`;
+}
+
+/**
+ * "Show card" for a flagged card in a grid. It sits next to the tile button
+ * (a button can't hold another), laid over the cover by CSS (.tile-cw-layer).
+ */
+export function tileReveal(card) {
+  if (!card.contentWarning) return '';
+  const revealed = revealedCards().has(card.name) ? ' revealed' : '';
+  return `<span class="tile-cw-layer${revealed}" data-cw="${esc(card.name)}"><button type="button" class="cw-show" data-cw="${esc(card.name)}" aria-label="Show ${esc(card.name)}">Show card</button></span>`;
 }
 
 // ----- Copy a card page's link -----
@@ -288,7 +298,7 @@ document.addEventListener('click', async (e) => {
 
 document.addEventListener('click', (e) => {
   const show = e.target.closest('.cw-show');
-  if (show) revealCard(show.closest('.cw').dataset.cw);
+  if (show) revealCard(show.dataset.cw ?? show.closest('.cw').dataset.cw);
 });
 
 /**
