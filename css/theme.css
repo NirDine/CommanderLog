@@ -10,8 +10,8 @@
    is used from the next page on, so text never re-lays out mid-read. */
 
 :root {
-  --bodyFont: 'Open Sans', sans-serif;
-  --titleFont: 'Barlow Condensed', 'Open Sans', sans-serif;
+  --bodyFont: 'Open Sans', 'Open Sans Fallback', sans-serif;
+  --titleFont: 'Barlow Condensed', 'Barlow Condensed Fallback', 'Open Sans', sans-serif;
 }
 
 body, p, textarea, input, button, h5, h6 {
