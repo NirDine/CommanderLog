@@ -18,8 +18,11 @@ const COLORS = [
  * @param {(card) => string} opts.meta  one line under the card name
  * @param {{ order: string[], of: (card) => string[], about?: Record<string,string> }} [opts.groups]
  *        split the grid into sections; a card can appear in more than one
+ * @param {{ title: string, about: string, meta: (card) => string }} [opts.former]
+ *        a last section for cards that left the list (data.former); the
+ *        search finds them, but they're not counted or category-filtered
  */
-export async function mountCardList({ file, context, meta, groups }) {
+export async function mountCardList({ file, context, meta, groups, former }) {
   const root = document.getElementById('card-list');
   let data;
   try {
@@ -29,7 +32,11 @@ export async function mountCardList({ file, context, meta, groups }) {
     return;
   }
 
-  const cards = data.cards;
+  const current = data.cards;
+  const formerCards = former ? data.former ?? [] : [];
+  // One index for both, so tiles and deep links work the same way.
+  const cards = [...current, ...formerCards];
+  const isFormer = (i) => i >= current.length;
   const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   const tile = (i) => {
     const c = cards[i];
@@ -37,10 +44,10 @@ export async function mountCardList({ file, context, meta, groups }) {
         <button class="mtg-tile" data-i="${i}">
           ${cardImage(c)}
           <span class="mtg-name">${esc(c.name)}</span>
-          <span class="mtg-meta">${esc(meta(c))}</span>
+          <span class="mtg-meta">${esc(isFormer(i) ? former.meta(c) : meta(c))}</span>
         </button>`;
   };
-  const all = cards.map((_, i) => i);
+  const all = current.map((_, i) => i);
   let sections = [{ name: null, items: all }];
   if (groups) {
     sections = groups.order.map((name) => ({ name, about: groups.about?.[name], items: all.filter((i) => groups.of(cards[i]).includes(name)) }));
@@ -48,11 +55,13 @@ export async function mountCardList({ file, context, meta, groups }) {
     if (rest.length) sections.push({ name: 'Other', items: rest });
     sections = sections.filter((s) => s.items.length);
   }
-  document.querySelectorAll('[data-count]').forEach((el) => (el.textContent = cards.length));
+  if (formerCards.length)
+    sections.push({ name: former.title, about: former.about, former: true, items: formerCards.map((_, k) => current.length + k) });
+  document.querySelectorAll('[data-count]').forEach((el) => (el.textContent = current.length));
 
   root.innerHTML = `
     <div class="toolbar element">
-      <input type="search" placeholder="Search ${cards.length} cards…" aria-label="Search cards">
+      <input type="search" placeholder="Search ${current.length} cards…" aria-label="Search cards">
       <button class="filters-toggle" type="button" aria-expanded="false" aria-controls="card-filters">Filters<span class="filters-on"></span></button>
       <div class="toolbar-panel" id="card-filters">
       <div class="filters mana-filters" role="group" aria-label="Filter by colour">
@@ -66,7 +75,7 @@ export async function mountCardList({ file, context, meta, groups }) {
         ? `<div class="filters category-filters" role="group" aria-label="Filter by category">
         <span class="filters-label">Category</span>
         ${sections
-          .filter((s) => s.name)
+          .filter((s) => s.name && !s.former)
           .map((s) => `<button class="filter" data-category="${esc(s.name)}" aria-pressed="false">${esc(s.name)} <small>${s.items.length}</small></button>`)
           .join('')}
       </div>`
@@ -76,7 +85,7 @@ export async function mountCardList({ file, context, meta, groups }) {
     ${sections
       .map(
         (s) => `
-      <section class="card-group" ${s.name ? `id="${esc(slug(s.name))}"` : ''}>
+      <section class="card-group${s.former ? ' former' : ''}" ${s.name ? `id="${esc(slug(s.name))}"` : ''}>
         ${s.name ? `<header class="card-group-head"><h3>${esc(s.name)}</h3><span class="card-group-count"></span>${s.about ? `<p>${esc(s.about)}</p>` : ''}</header>` : ''}
         <div class="mtg-grid">${s.items.map(tile).join('')}</div>
       </section>`,
@@ -114,32 +123,34 @@ export async function mountCardList({ file, context, meta, groups }) {
     const cats = categoryButtons.filter((b) => b.getAttribute('aria-pressed') === 'true').map((b) => b.dataset.category);
     setUrlParams({ q: search.value.trim(), color: colors.join(''), category: cats.map(slugify).join(',') });
     const matches = new Set();
+    let anyShown = false;
     tiles.forEach((tile) => {
       const c = cards[Number(tile.dataset.i)];
       const id = c.colorIdentity?.length ? c.colorIdentity : ['C'];
       const ok =
         (!q || c.name.toLowerCase().includes(q) || c.typeLine.toLowerCase().includes(q)) &&
         colors.every((k) => id.includes(k)) &&
-        (!cats.length || cats.some((k) => groups.of(c).includes(k)));
+        (!cats.length || (!isFormer(Number(tile.dataset.i)) && cats.some((k) => groups.of(c).includes(k))));
       tile.hidden = !ok;
-      if (ok) matches.add(c);
+      if (ok && !isFormer(Number(tile.dataset.i))) matches.add(c);
+      if (ok) anyShown = true;
     });
     for (const el of sectionEls) {
       // A card listed in a category that isn't selected stays out of that section.
       const name = el.querySelector('.card-group-head h3')?.textContent;
-      const off = cats.length && name && !cats.includes(name);
+      const off = cats.length && name && !cats.includes(name) && !el.classList.contains('former');
       const n = off ? 0 : el.querySelectorAll('.mtg-tile:not([hidden])').length;
       el.hidden = n === 0;
       const counter = el.querySelector('.card-group-count');
       if (counter) counter.textContent = n;
     }
     const shown = matches.size;
-    count.textContent = `${shown} of ${cards.length}`;
+    count.textContent = `${shown} of ${current.length}`;
     // Phones fold the filters behind a button; it says how many are on.
     const on = colors.length + cats.length;
     toggle.querySelector('.filters-on').textContent = on ? ` · ${on}` : '';
     toggle.classList.toggle('active', on > 0);
-    empty.hidden = shown > 0;
+    empty.hidden = anyShown;
   };
 
   search.addEventListener('input', apply);

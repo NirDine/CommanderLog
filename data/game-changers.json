@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T11:55:59.306Z",
+  "builtAt": "2026-12-19T11:59:24.616Z",
   "scryfallSyncedAt": "2026-12-19T04:35:22.081Z",
   "count": 59,
   "cards": [
@@ -3612,6 +3612,1286 @@
           "heading": "Commander Bracket Q&A",
           "paragraphs": [
             "Enlightened Tutor, Mystical Tutor, Demonic Tutor, Vampiric Tutor, Imperial Seal, Survival of the Fittest: These are best-in-class tutors and tend to find combo pieces or just homogenize the game to play out similarly. While tutors are already mentioned in the bracket structure, these six are ones we wanted to call out specifically."
+          ]
+        }
+      ]
+    }
+  ],
+  "former": [
+    {
+      "name": "Biorhythm",
+      "oracleId": "447de961-106c-4189-83ce-ca63d487e1cd",
+      "scryfallId": "17d1a10f-ce21-4914-9984-c7c559161230",
+      "scryfallUri": "https://scryfall.com/card/9ed/231/biorhythm?utm_source=api",
+      "manaCost": "{6}{G}{G}",
+      "cmc": 8,
+      "typeLine": "Sorcery",
+      "colorIdentity": [
+        "G"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 8701,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/1/7/17d1a10f-ce21-4914-9984-c7c559161230.jpg?1797246740",
+        "small": "https://cards.scryfall.io/small/front/1/7/17d1a10f-ce21-4914-9984-c7c559161230.jpg?1797246740",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/1/7/17d1a10f-ce21-4914-9984-c7c559161230.jpg?1797246740"
+      },
+      "backImage": null,
+      "artist": "Ron Spears",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-december-14-2026",
+        "title": "Commander Brackets Beta Update – December 14, 2026",
+        "date": "2026-12-14",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-undated",
+          "title": "Early Rules Committee bans (date not recorded)",
+          "date": null,
+          "url": "https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-banned-and-restricted-february-9-2026",
+          "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+          "date": "2026-02-09",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "sentence",
+          "slug": "commander-brackets-beta-update-february-9-2026",
+          "title": "Commander Brackets Beta Update – February 9, 2026",
+          "date": "2026-02-09",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-february-9-2026"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "context",
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "As an eight-mana sorcery, Biorhythm can appear to deck builders as a fair and funny haymaker but the reality is that it usually results in a disappointing twist to the game, ignoring previous gameplay to wipe 100+ life off the board. Wrath effects are a core element of casual metagames, and most often Biorhythm results in the accidental elimination of players rather than a strategic payoff."
+          ]
+        },
+        {
+          "slug": "commander-banned-and-restricted-february-9-2026",
+          "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+          "date": "2026-02-09",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026",
+          "kind": "banlist",
+          "heading": "Unbanned: Biorhythm",
+          "paragraphs": [
+            "Biorhythm has the potential to be a powerful card. It can end the game on the spot for a player with no creatures, and you can set up board states where you can take out all three opponents in a single go.",
+            "We talked about this card a lot last year and ultimately decided to leave it on the banned list for the first go-around. Its potential strength and the disproportionate impact to the player to your right was something we noted and decided to hold off on.",
+            "While we respect those concerns about ending the game and sitting to the Biorhythm player's right as a big disadvantage, we have now successfully unbanned several expensive spells that radically warp or end the game: Worldfire (in the days before the Commander Format Panel), Sway of the Stars, and Coalition Victory. All of those have ultimately turned out just fine. While Biorhythm is stronger, easier to set up, and, yes, can make the game unsatisfyingly end, it takes enough setup and has enough counterplay that it's far from an auto-include. As a situational eight-mana sorcery, there are plenty of times where it's a weak draw.",
+            "We accept there is some risk here, but it's also a card with big moments that will generate some excitement. I personally can imagine a lot of games totally turned upside down in a memorable way as a Biorhythm resolves and suddenly the game is changed. It makes for a very memorable experience, as long as it isn't happening too often.",
+            "Like all of the previously unbanned cards, this will immediately be put on the Game Changers list as well, where it belongs. This card quite definitionally changes the game."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+          "kind": "brackets",
+          "heading": "Biorhythm",
+          "paragraphs": [
+            "This was unbanned earlier this year. And not only has it seemed fine and not been put into decks very often, but when it is cast, it has led to some memorable games and swings. The bar for what an eight-mana card can do these days is so high, and this is such a risky card to cast. Additionally, we generally want to focus the Game Changers on cheaper spells: Those are the ones that really change the game early; in the late game, all sorts of powerful spells can define the game. So, not unlike Sway of the Stars before it, we're taking it off the list."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Coalition Victory",
+      "oracleId": "e9e25800-9ee7-40c9-b22d-611c7281c125",
+      "scryfallId": "446824f7-dc42-42da-8bd5-6c37f3358d65",
+      "scryfallUri": "https://scryfall.com/card/tsb/91/coalition-victory?utm_source=api",
+      "manaCost": "{3}{W}{U}{B}{R}{G}",
+      "cmc": 8,
+      "typeLine": "Sorcery",
+      "colorIdentity": [
+        "B",
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 9268,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/4/4/446824f7-dc42-42da-8bd5-6c37f3358d65.jpg?1797246764",
+        "small": "https://cards.scryfall.io/small/front/4/4/446824f7-dc42-42da-8bd5-6c37f3358d65.jpg?1797246764",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/4/4/446824f7-dc42-42da-8bd5-6c37f3358d65.jpg?1797246764"
+      },
+      "backImage": null,
+      "artist": "Eric Peterson",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-december-14-2026",
+        "title": "Commander Brackets Beta Update – December 14, 2026",
+        "date": "2026-12-14",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-2007-03",
+          "title": "Rules Committee banned list update – March 2007",
+          "date": "2007-03",
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "context",
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Coalition Victory threatens a strongly negative experience largely out of nowhere for a casual table where the game is expected to go long enough that a spell such as Coalition Victory will be cast. In general, tapping out at a healthy life total against an opponent with nothing but any 5-color Commander in play shouldn’t cause you to lose the game unless you have signed up for that kind of experience (in which case Coalition Victory is far from your biggest problem.) Steering folks away from this kind of experience is at the heart of what the banlist is trying to accomplish."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Coalition Victory",
+          "paragraphs": [
+            "This card engendered a great deal of discussion. A lot of it boils down to how impactful and how much of an auto-include it is. In a deck with a five-color commander, it essentially reads, \"You win the game if you control your commander.\" That is not the most satisfying end to a game, and it does begin to become an auto-include for many decks. Is that an appropriate card to exist?",
+            "However, it can easily be interacted with. A single removal spell in response to your five-color commander means you spent eight mana to do nothing. You also need to untap with your commander and eight mana, and there are many expensive spells that will do something akin to ending the game in a five-color deck if you resolve them.",
+            "Additionally, for those engaging with Commander Brackets, it is within the timeframe of where we expect an \"I win\" combo to fall."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Cards That Stayed",
+          "paragraphs": [
+            "Coalition Victory: While expensive, it does still literally end the game if you control your five-color commander, which is the most powerful possible outcome. This is fresh off the ban list and, unlike Sway of the Stars, is easy to slot in to any five-color deck and have be effective. It could maybe come off some day, but we're leaving it today."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+          "kind": "brackets",
+          "heading": "Coalition Victory",
+          "paragraphs": [
+            "The concerns with this card being an auto-win and auto-include in five-color decks were many. And while it can come up, and it's not the most satisfying way for a game to end, it requires you to control your five-color commander and resolve an eight-mana sorcery without anybody disrupting it. This is easy enough to interact with and so over the top for the mana value that we don't feel it has a home on this list."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Consecrated Sphinx",
+      "oracleId": "311a449d-dc74-46e6-9a47-6a597931f736",
+      "scryfallId": "c9bd60fc-2777-44bc-b314-a792e8e48360",
+      "scryfallUri": "https://scryfall.com/card/2x2/43/consecrated-sphinx?utm_source=api",
+      "manaCost": "{4}{U}{U}",
+      "cmc": 6,
+      "typeLine": "Creature — Sphinx",
+      "colorIdentity": [
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 655,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/c/9/c9bd60fc-2777-44bc-b314-a792e8e48360.jpg?1797246756",
+        "small": "https://cards.scryfall.io/small/front/c/9/c9bd60fc-2777-44bc-b314-a792e8e48360.jpg?1797246756",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/c/9/c9bd60fc-2777-44bc-b314-a792e8e48360.jpg?1797246756"
+      },
+      "backImage": null,
+      "artist": "Mark Zug",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-december-14-2026",
+        "title": "Commander Brackets Beta Update – December 14, 2026",
+        "date": "2026-12-14",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-april-22-2025",
+          "title": "Commander Brackets Beta Update – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "context",
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "commander-brackets-beta-update-april-22-2025",
+          "title": "Commander Brackets Beta Update – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-april-22-2025",
+          "kind": "brackets",
+          "heading": "Consecrated Sphinx",
+          "paragraphs": [
+            "This is a must-kill threat at most Commander tables. Untapping with a Sphinx and the six or more cards you've drawn by the time it gets back to your turn puts you dramatically ahead. Additionally, the gameplay of other players cloning it and then allowing them to each draw as many cards as the other will allow is not the best gameplay. This fits right in as a Game Changer."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Cards That Stayed",
+          "paragraphs": [
+            "Consecrated Sphinx: In the discussions around removing the high-mana value Game Changers, Consecrated Sphinx was right on the bubble. There's a world of difference between six and seven. It can really dominate a game if not removed within a couple of triggers, and the strange clone interaction where two players can collude isn't the greatest. We could see it coming off in a future update pending how this update goes."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+          "kind": "brackets",
+          "heading": "Consecrated Sphinx",
+          "paragraphs": [
+            "This is an immensely powerful card that can take over the game if unchecked—no doubt about it. The list didn't start with this card on it, but we included it shortly after in a large update that added eighteen cards. Since then, we've acknowledged that we probably added a few too many and have been slowly chipping the more expensive cards off the list—six-mana cards are kind of the point in Commander where strong things at this level can start to happen. We believe Sphinx is strong and toward the upper bound of power, but not necessarily Game Changer worthy. We're going to peel this one back here. It's worth noting that the only two cards over five mana remaining are Bolas's Citadel—extremely powerful and difficult to interact with—and Farewell, likely the strongest (and most game-resetting) board wipe to play against in all of Commander. That's the pedigree a card has to clear to be a six-mana Game Changer, and Consecrated Sphinx is under that bar."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panoptic Mirror",
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93",
+      "scryfallId": "50e945b0-e919-41bb-9bc5-f71ad531e8f1",
+      "scryfallUri": "https://scryfall.com/card/dst/136/panoptic-mirror?utm_source=api",
+      "manaCost": "{5}",
+      "cmc": 5,
+      "typeLine": "Artifact",
+      "colorIdentity": [],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 9467,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1797246747",
+        "small": "https://cards.scryfall.io/small/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1797246747",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1797246747"
+      },
+      "backImage": null,
+      "artist": "Glen Angus",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-december-14-2026",
+        "title": "Commander Brackets Beta Update – December 14, 2026",
+        "date": "2026-12-14",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-2005",
+          "title": "Rules Committee banned list update – 2005",
+          "date": "2005",
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "context",
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Panoptic Mirror’s presence on the banned list serves to remind players that most things are fun in moderation. It was (and remains) banned because of the incidental, often accidental, uses which lead to repetitive, boring games. Beyond the obvious extra turns-combo, it’s a “trap” for casual deckbuilders because it seems like a fun value engine; however, too many different 4+ mana spells, when imprinted, will grind the game to a halt. Wraths, tutors, discard, even card draw can yield insurmountable advantage and lock up the game."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Panoptic Mirror",
+          "paragraphs": [
+            "I, personally, have been a Panoptic Mirror enjoyer since it was originally printed back in Darksteel. The promise of using a cool spell turn after turn is so fun! That's still true today. A value Mirror is a blast. There are two problems with it.",
+            "The first is imprinting an extra-turn spell. The game is over immediately. The second is imprinting something extremely repetitive, such as a board sweeper, so that the game cannot move forward.",
+            "The latter is something to be a lot less worried about in 2025: there are so many answers to artifacts in decks that, even if you're under a board lock, can get you out of it.",
+            "The first one is well addressed by bracketed play through the restrictions on combos and a lower overall density of extra-turn effects. And regardless of the bracket system, many tables have a good idea of whether they enjoy infinite combos appearing in their games and if that's something they want players to do in their decks.",
+            "Finally, it does take a full turn and a large mana investment, and people have several windows to respond to it in. They can kill it before you untap, in response to the ability, or after the ability resolves and your opponent is down a card.",
+            "These cards have not been legal in Commander for a long time (originally being banned between 2005 and 2009), and a lot has changed in both Magic and Commander since. We are not opposed to banning them again at some point in the future if they still prove problematic. However, these feel in line with our expectations and are okay to try given where the format is today. I know many of you out there will be excited to try them, and I look forward to reading about what you all come up with.",
+            "These changes are effective immediately in tabletop and will be reflected on Magic Online later today.",
+            "If you're interested in more background on the brackets, go read our other article up today."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Cards That Stayed",
+          "paragraphs": [
+            "Panoptic Mirror: We discussed removing this, but we wanted to give it a little more time as a Game Changer before seeing if we can pull it off entirely. Like Food Chain, the combo protection at lower brackets does a lot to shore it up as a concern, but it's only been unbanned for a short amount of time, so we're going to continue to monitor."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+          "kind": "brackets",
+          "heading": "Panoptic Mirror",
+          "paragraphs": [
+            "We'll start with the clear thing: Yes, you can easily go infinite with this card using a Time Warp effect. But given that's governed by our rules around combos, this card is pretty fun and fair to play with and just put spells on. The scant times we have seen this card in play, it's actually done some pretty cool things. So we're interested in taking it off the list here.",
+            "Those are all the Game Changer updates for today. We've been trying to keep the number of updates small overall, and this is a little larger than last time, but we've spent a lot of time watching the brackets play out over this year, and these changes are a result of a lot of that.",
+            "That brings your list of all the Game Changers to the following:",
+            "Select a symbol to see a card list."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deflecting Swat",
+      "oracleId": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "scryfallId": "b4b36435-55b3-4615-8812-af41d4fc64d9",
+      "scryfallUri": "https://scryfall.com/card/cmm/214/deflecting-swat?utm_source=api",
+      "manaCost": "{2}{R}",
+      "cmc": 3,
+      "typeLine": "Instant",
+      "colorIdentity": [
+        "R"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 74,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.jpg?1783915656",
+        "small": "https://cards.scryfall.io/small/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.jpg?1783915656",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.jpg?1783915656"
+      },
+      "backImage": null,
+      "artist": "Izzy",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-april-22-2025",
+          "title": "Commander Brackets Beta Update – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "commander-brackets-beta-update-april-22-2025",
+          "title": "Commander Brackets Beta Update – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-april-22-2025",
+          "kind": "brackets",
+          "heading": "Deflecting Swat",
+          "paragraphs": [
+            "Strong, free countermagic made the list previously, and this often does the job of free countermagic and more. It's deserving of a spot on the list."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Removals",
+          "paragraphs": [
+            "Finally, while they don't really fit into any of these categories, we would like to remove Deflecting Swat and Food Chain, noted below.",
+            "For Deflecting Swat, while free spells are powerful, it's a notch below the free countermagic like Force of Will and Fierce Guardianship. It only hits specific kinds of cards, and it didn't quite fit the description of a Game Changer."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Expropriate",
+      "oracleId": "a69265b2-0e37-4d86-866e-e4a923233b4d",
+      "scryfallId": "9c8a2a5a-cb9b-4582-a453-085da78584f9",
+      "scryfallUri": "https://scryfall.com/card/cn2/30/expropriate?utm_source=api",
+      "manaCost": "{7}{U}{U}",
+      "cmc": 9,
+      "typeLine": "Sorcery",
+      "colorIdentity": [
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 2550,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/9/c/9c8a2a5a-cb9b-4582-a453-085da78584f9.jpg?1783937359",
+        "small": "https://cards.scryfall.io/small/front/9/c/9c8a2a5a-cb9b-4582-a453-085da78584f9.jpg?1783937359",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/9/c/9c8a2a5a-cb9b-4582-a453-085da78584f9.jpg?1783937359"
+      },
+      "backImage": null,
+      "artist": "Zack Stella",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Expropriate: While it is expensive, the combination of take a turn alongside taking three permanents (provided none of them give you extra turns) is strong enough to end some games on the spot."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Food Chain",
+      "oracleId": "5c8e5092-962e-49ef-ab82-8434e475e4e7",
+      "scryfallId": "eb912458-e016-4ea2-a2ea-40ac1a57f8fb",
+      "scryfallUri": "https://scryfall.com/card/2x2/147/food-chain?utm_source=api",
+      "manaCost": "{2}{G}",
+      "cmc": 3,
+      "typeLine": "Enchantment",
+      "colorIdentity": [
+        "G"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 2149,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/e/b/eb912458-e016-4ea2-a2ea-40ac1a57f8fb.jpg?1783921868",
+        "small": "https://cards.scryfall.io/small/front/e/b/eb912458-e016-4ea2-a2ea-40ac1a57f8fb.jpg?1783921868",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/e/b/eb912458-e016-4ea2-a2ea-40ac1a57f8fb.jpg?1783921868"
+      },
+      "backImage": null,
+      "artist": "Daarken",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-april-22-2025",
+          "title": "Commander Brackets Beta Update – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "commander-brackets-beta-update-april-22-2025",
+          "title": "Commander Brackets Beta Update – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-april-22-2025",
+          "kind": "brackets",
+          "heading": "Food Chain",
+          "paragraphs": [
+            "People tend not to play fairly with Food Chain. It mostly fuels infinite combos, and while those are kept out of the first two brackets, it still feels worth calling out and limiting as a Game Changer slot for Bracket 3."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Removals",
+          "paragraphs": [
+            "Finally, while they don't really fit into any of these categories, we would like to remove Deflecting Swat and Food Chain, noted below.",
+            "Food Chain is an incredibly powerful combo card. However, because it's a combo card, it doesn't risk causing trouble in the lower brackets anywhere. Adding it was sensible because of its pedigree, but as the community noted, the brackets already do a good job of restricting combos. Today, we're taking it off the list."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jin-Gitaxias, Core Augur",
+      "oracleId": "eb23aed0-c450-4e57-96f2-2866dceca004",
+      "scryfallId": "14a360b6-c7b4-4b25-8288-b3bb8d527bda",
+      "scryfallUri": "https://scryfall.com/card/ima/62/jin-gitaxias-core-augur?utm_source=api",
+      "manaCost": "{8}{U}{U}",
+      "cmc": 10,
+      "typeLine": "Legendary Creature — Phyrexian Praetor",
+      "colorIdentity": [
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 1709,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/1/4/14a360b6-c7b4-4b25-8288-b3bb8d527bda.jpg?1783935545",
+        "small": "https://cards.scryfall.io/small/front/1/4/14a360b6-c7b4-4b25-8288-b3bb8d527bda.jpg?1783935545",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/1/4/14a360b6-c7b4-4b25-8288-b3bb8d527bda.jpg?1783935545"
+      },
+      "backImage": null,
+      "artist": "Eric Deschamps",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Jin-Gitaxias, Core Augur: A prime card to cheat out or reanimate, this Jin removes others' resources while ensuring you have endless in a quite unfun way."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kinnan, Bonder Prodigy",
+      "oracleId": "8d11aa49-d4cd-48b1-aa0f-8548fa733416",
+      "scryfallId": "63cda4a0-0dff-4edb-ae67-a2b7e2971350",
+      "scryfallUri": "https://scryfall.com/card/iko/192/kinnan-bonder-prodigy?utm_source=api",
+      "manaCost": "{G}{U}",
+      "cmc": 2,
+      "typeLine": "Legendary Creature — Human Druid",
+      "colorIdentity": [
+        "G",
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 1367,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/6/3/63cda4a0-0dff-4edb-ae67-a2b7e2971350.jpg?1783931023",
+        "small": "https://cards.scryfall.io/small/front/6/3/63cda4a0-0dff-4edb-ae67-a2b7e2971350.jpg?1783931023",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/6/3/63cda4a0-0dff-4edb-ae67-a2b7e2971350.jpg?1783931023"
+      },
+      "backImage": null,
+      "artist": "Jason Rainville",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sway of the Stars",
+      "oracleId": "c4fccdd5-5b51-46b9-9937-9167c108743d",
+      "scryfallId": "5eb58d9e-d181-4167-8b80-64b238183bdb",
+      "scryfallUri": "https://scryfall.com/card/bok/54/sway-of-the-stars?utm_source=api",
+      "manaCost": "{8}{U}{U}",
+      "cmc": 10,
+      "typeLine": "Sorcery",
+      "colorIdentity": [
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 17544,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/5/e/5eb58d9e-d181-4167-8b80-64b238183bdb.jpg?1783944203",
+        "small": "https://cards.scryfall.io/small/front/5/e/5eb58d9e-d181-4167-8b80-64b238183bdb.jpg?1783944203",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/5/e/5eb58d9e-d181-4167-8b80-64b238183bdb.jpg?1783944203"
+      },
+      "backImage": null,
+      "artist": "Randy Gallegos",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-undated",
+          "title": "Early Rules Committee bans (date not recorded)",
+          "date": null,
+          "url": "https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Casting Sway of the Stars has the effect of completely negating the game that was in progress before its resolution. Sway adds time to the game and takes away action – you might as well shuffle up and play a new game."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Sway of the Stars",
+          "paragraphs": [
+            "A ten-mana way to reset the game akin to Worldfire, which was previously unbanned in Commander to little fanfare or play. There are some players who enjoy this effect. It is an impactful card but not very powerful. There are plenty of other spells that cost eight or more mana that have a far higher impact than Sway. Our guess is this will see little play, but the people who enjoy cards like these will now be able to play another one."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Cards That Stayed",
+          "paragraphs": [
+            "Coalition Victory: While expensive, it does still literally end the game if you control your five-color commander, which is the most powerful possible outcome. This is fresh off the ban list and, unlike Sway of the Stars, is easy to slot in to any five-color deck and have be effective. It could maybe come off some day, but we're leaving it today."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trinisphere",
+      "oracleId": "69d994f2-b8f6-425f-9655-977c2144d40c",
+      "scryfallId": "316caa4e-a53a-460b-978c-5f0fba7bc549",
+      "scryfallUri": "https://scryfall.com/card/2xm/303/trinisphere?utm_source=api",
+      "manaCost": "{3}",
+      "cmc": 3,
+      "typeLine": "Artifact",
+      "colorIdentity": [],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 5385,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/3/1/316caa4e-a53a-460b-978c-5f0fba7bc549.jpg?1783930090",
+        "small": "https://cards.scryfall.io/small/front/3/1/316caa4e-a53a-460b-978c-5f0fba7bc549.jpg?1783930090",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/3/1/316caa4e-a53a-460b-978c-5f0fba7bc549.jpg?1783930090"
+      },
+      "backImage": null,
+      "artist": "Tim Hildebrandt",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "snapshot",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Drannith Magistrate, Opposition Agent, Trinisphere, Glacial Chasm, The Tabernacle at Pendrell Vale: These efficiently lock out your opponents' ability to use their cards, often in frustrating ways."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trouble in Pairs",
+      "oracleId": "f349f58b-8cc8-45e4-9565-2b46fdf976c9",
+      "scryfallId": "0f61e93f-5f97-4c7d-b3d5-0e05242faeb3",
+      "scryfallUri": "https://scryfall.com/card/mkc/15/trouble-in-pairs?utm_source=api",
+      "manaCost": "{2}{W}{W}",
+      "cmc": 4,
+      "typeLine": "Enchantment",
+      "colorIdentity": [
+        "W"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 614,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/0/f/0f61e93f-5f97-4c7d-b3d5-0e05242faeb3.jpg?1796845748",
+        "small": "https://cards.scryfall.io/small/front/0/f/0f61e93f-5f97-4c7d-b3d5-0e05242faeb3.jpg?1796845748",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/0/f/0f61e93f-5f97-4c7d-b3d5-0e05242faeb3.jpg?1796845748"
+      },
+      "backImage": null,
+      "artist": "Fay Dalton",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "snapshot",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Smothering Tithe, Trouble in Pairs, Rhystic Study, The One Ring, Jeska's Will, Bolas's Citadel: These provide overwhelming resource advantage for their mana value and tend to cause a player to snowball with the game."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Urza, Lord High Artificer",
+      "oracleId": "e87906d2-db1a-4e19-b910-adb4eb339945",
+      "scryfallId": "7b7a348a-51f7-4dc5-8fe7-1c70fea5e050",
+      "scryfallUri": "https://scryfall.com/card/cmm/130/urza-lord-high-artificer?utm_source=api",
+      "manaCost": "{2}{U}{U}",
+      "cmc": 4,
+      "typeLine": "Legendary Creature — Human Artificer",
+      "colorIdentity": [
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 795,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/7/b/7b7a348a-51f7-4dc5-8fe7-1c70fea5e050.jpg?1783915686",
+        "small": "https://cards.scryfall.io/small/front/7/b/7b7a348a-51f7-4dc5-8fe7-1c70fea5e050.jpg?1783915686",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/7/b/7b7a348a-51f7-4dc5-8fe7-1c70fea5e050.jpg?1783915686"
+      },
+      "backImage": null,
+      "artist": "Grzegorz Rutkowski",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vorinclex, Voice of Hunger",
+      "oracleId": "dbf0ad03-ab31-49d2-89b1-05b45948a61f",
+      "scryfallId": "9fe3af8c-109d-486c-aa34-3f023abda5b7",
+      "scryfallUri": "https://scryfall.com/card/ima/189/vorinclex-voice-of-hunger?utm_source=api",
+      "manaCost": "{6}{G}{G}",
+      "cmc": 8,
+      "typeLine": "Legendary Creature — Phyrexian Praetor",
+      "colorIdentity": [
+        "G"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 1801,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/9/f/9fe3af8c-109d-486c-aa34-3f023abda5b7.jpg?1783935514",
+        "small": "https://cards.scryfall.io/small/front/9/f/9fe3af8c-109d-486c-aa34-3f023abda5b7.jpg?1783935514",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/9/f/9fe3af8c-109d-486c-aa34-3f023abda5b7.jpg?1783935514"
+      },
+      "backImage": null,
+      "artist": "Karl Kopinski",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Vorinclex, Voice of Hunger: This is an extension of the mana-denial restriction. It doesn't fully fit our description given and is a little nicer than other mass land denial cards, but we still wanted to keep this card clear from the lower brackets."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Winota, Joiner of Forces",
+      "oracleId": "02598a35-1b11-4abe-89cd-fc44c8c36c15",
+      "scryfallId": "5dd13a6c-23d3-44ce-a628-cb1c19d777c4",
+      "scryfallUri": "https://scryfall.com/card/iko/216/winota-joiner-of-forces?utm_source=api",
+      "manaCost": "{2}{R}{W}",
+      "cmc": 4,
+      "typeLine": "Legendary Creature — Human Warrior",
+      "colorIdentity": [
+        "R",
+        "W"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 4823,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/5/d/5dd13a6c-23d3-44ce-a628-cb1c19d777c4.jpg?1783931014",
+        "small": "https://cards.scryfall.io/small/front/5/d/5dd13a6c-23d3-44ce-a628-cb1c19d777c4.jpg?1783931014",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/5/d/5dd13a6c-23d3-44ce-a628-cb1c19d777c4.jpg?1783931014"
+      },
+      "backImage": null,
+      "artist": "Magali Villeneuve",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yuriko, the Tiger's Shadow",
+      "oracleId": "a7043fbd-1dfd-42cf-be4b-cc343d0949e5",
+      "scryfallId": "fe9be3e0-076c-4703-9750-2a6b0a178bc9",
+      "scryfallUri": "https://scryfall.com/card/cmm/364/yuriko-the-tigers-shadow?utm_source=api",
+      "manaCost": "{1}{U}{B}",
+      "cmc": 3,
+      "typeLine": "Legendary Creature — Human Ninja",
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 2604,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/f/e/fe9be3e0-076c-4703-9750-2a6b0a178bc9.jpg?1791803568",
+        "small": "https://cards.scryfall.io/small/front/f/e/fe9be3e0-076c-4703-9750-2a6b0a178bc9.jpg?1791803568",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/f/e/fe9be3e0-076c-4703-9750-2a6b0a178bc9.jpg?1791803568"
+      },
+      "backImage": null,
+      "artist": "Yongjae Choi",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "removed",
+        "slug": "commander-brackets-beta-update-october-21-2025",
+        "title": "Commander Brackets Beta Update – October 21, 2025",
+        "date": "2025-10-21",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+      },
+      "history": [
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
           ]
         }
       ]

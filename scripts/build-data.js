@@ -228,6 +228,15 @@ async function main() {
     (b.announcement?.date ?? '').localeCompare(a.announcement?.date ?? '') || a.name.localeCompare(b.name);
   const banlist = lists.banned.map((n) => entry(n, 'banlist')).sort(byDateDesc);
   const gameChangers = lists.gameChangers.map((n) => entry(n, 'gameChangers')).sort(byDateDesc);
+  // Cards that left a list: unbanned, or removed from the Game Changers. Each
+  // keeps its last change on that list as its announcement; newest first.
+  const formerly = (list, current) =>
+    Object.keys(history)
+      .filter((n) => cards[n] && !current.includes(n) && lastEvent(n, list))
+      .map((n) => entry(n, list))
+      .sort(byDateDesc);
+  const unbanned = formerly('banlist', lists.banned);
+  const formerGameChangers = formerly('gameChangers', lists.gameChangers);
   // Every card the site can show a detail view for, keyed by name.
   const everyName = new Set([...lists.banned, ...lists.gameChangers, ...Object.keys(history), ...Object.keys(reasoning)]);
   const allCards = Object.fromEntries([...everyName].filter((n) => cards[n]).sort((a, b) => a.localeCompare(b)).map((n) => [n, entry(n, null)]));
@@ -298,8 +307,8 @@ async function main() {
     .map((n) => cards[n])
     .filter((c) => c?.image?.artCrop && !c.contentWarning)
     .map((c) => ({ card: c.name, art: c.image.artCrop, artist: c.artist ?? null }));
-  await writeJson(join(DATA, 'banlist.json'), { ...meta, backdrops, count: banlist.length, cards: banlist });
-  await writeJson(join(DATA, 'game-changers.json'), { ...meta, count: gameChangers.length, cards: gameChangers });
+  await writeJson(join(DATA, 'banlist.json'), { ...meta, backdrops, count: banlist.length, cards: banlist, former: unbanned });
+  await writeJson(join(DATA, 'game-changers.json'), { ...meta, count: gameChangers.length, cards: gameChangers, former: formerGameChangers });
   await writeJson(join(DATA, 'timeline.json'), { ...meta, panel, articles: timeline });
   await writeJson(join(DATA, 'cards.json'), { ...meta, count: Object.keys(allCards).length, cards: allCards });
   await writeJson(join(DATA, 'verification.json'), verification);

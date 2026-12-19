@@ -28,6 +28,11 @@
         c.announcement?.date
           ? `Banned ${formatDate(c.announcement.date)}`
           : `${c.banGroup ? BAN_GROUP_LABEL[c.banGroup] + ' · ' : ''}Ban date not recorded`,
+      former: {
+        title: 'Unbanned',
+        about: 'Cards that were once banned in Commander and can be played again.',
+        meta: (c) => (c.announcement?.date ? `Unbanned ${formatDate(c.announcement.date)}` : 'Unbanned'),
+      },
     });
   </script>
 </head>

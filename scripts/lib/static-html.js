@@ -20,15 +20,17 @@ const wrap = (html) => `<div class="static-copy">${html}</div>`;
 
 // ----- Page content -----
 
-function cardListCopy(list, cards, verb) {
-  return wrap(`<ul class="static-list">${list
+function cardListCopy(list, cards, verb, former) {
+  const items = (xs, v) => xs
     .map((c) => {
       const a = c.announcement;
-      const when = a?.date ? ` – ${verb} ${esc(formatDate(a.date))}` : '';
+      const when = a?.date ? ` – ${v} ${esc(formatDate(a.date))}` : '';
       const src = a?.url ? ` (<a href="${esc(a.url)}">${esc(a.title)}</a>)` : '';
       return `<li>${cardLink(c.name, cards)}${when}${src}</li>`;
     })
-    .join('')}</ul>`);
+    .join('');
+  const rest = former?.list.length ? `<h3>${esc(former.title)}</h3><ul class="static-list">${items(former.list, former.verb)}</ul>` : '';
+  return wrap(`<ul class="static-list">${items(list, verb)}</ul>${rest}`);
 }
 
 function articleCopy(a, cards) {
@@ -47,8 +49,8 @@ export function pageCopies({ banlist, gameChangers, timeline, format, cards }) {
       'latest-body': wrap(latestDay.map((a) => articleCopy(a, cards)).join('')),
       'faq-list': wrap(FAQ.map(([q, a]) => `<h3>${esc(q)}</h3>${a}`).join('')),
     },
-    'banned.html': { 'card-list': cardListCopy(banlist.cards, cards, 'banned') },
-    'game-changers.html': { 'card-list': cardListCopy(gameChangers.cards, cards, 'added') },
+    'banned.html': { 'card-list': cardListCopy(banlist.cards, cards, 'banned', { title: 'Unbanned', verb: 'unbanned', list: banlist.former ?? [] }) },
+    'game-changers.html': { 'card-list': cardListCopy(gameChangers.cards, cards, 'added', { title: 'No longer Game Changers', verb: 'removed', list: gameChangers.former ?? [] }) },
     'announcements.html': { timeline: wrap(timeline.articles.map((a) => articleCopy(a, cards)).join('')) },
     'timeline.html': { tl: wrap(timeline.articles.filter((a) => a.changes.length).map((a) => articleCopy(a, cards)).join('')) },
     'brackets.html': {

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T09:42:55.505Z",
+  "builtAt": "2026-12-19T11:59:24.616Z",
   "scryfallSyncedAt": "2026-12-19T04:35:22.081Z",
   "backdrops": [
     {
@@ -4776,6 +4776,972 @@
           "heading": "Rules Committee",
           "paragraphs": [
             "Banned as part of the Rules Committee rule: \"All cards with the Conspiracy card type.\""
+          ]
+        }
+      ]
+    }
+  ],
+  "former": [
+    {
+      "name": "Griselbrand",
+      "oracleId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+      "scryfallId": "4069e510-f3f3-4668-9f13-3546fa9bc7c3",
+      "scryfallUri": "https://scryfall.com/card/inr/115/griselbrand?utm_source=api",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "cmc": 8,
+      "typeLine": "Legendary Creature — Demon",
+      "colorIdentity": [
+        "B"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": true,
+      "edhrecRank": 11953,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856",
+        "small": "https://cards.scryfall.io/small/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856"
+      },
+      "backImage": null,
+      "artist": "Igor Kieryluk",
+      "banGroup": null,
+      "gameChangerCategories": [
+        "Resource Advantage"
+      ],
+      "announcement": {
+        "action": "unbanned",
+        "slug": "commander-banned-and-restricted-december-14-2026",
+        "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+        "date": "2026-12-14",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-2012-06",
+          "title": "Rules Committee banned list update – June 2012",
+          "date": "2012-06",
+          "url": "https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-banned-and-restricted-december-14-2026",
+          "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "sentence",
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list",
+          "date": null,
+          "url": "https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Griselbrand’s typical play pattern involves cheating it onto the battlefield early to draw an overwhelming number of cards. Its effect is amplified in Commander due to higher starting life totals, its constant availability as a commander, and by the fact that you get the cards in hand immediately after activating its ability."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Griselbrand",
+          "paragraphs": [
+            "Cheating out a Griselbrand and drawing an absurd number of cards was an incredibly powerful thing to do during the one-month window where it was legal—leading to quick action. Once in play, you tend to draw either 28 or 35 cards immediately, and the game often ends that turn. I can imagine a world in which Griselbrand returns for high-bracket players to enjoy, but I would say it is more likely than not Griselbrand permanently remains on the banned list."
+          ]
+        },
+        {
+          "slug": "commander-banned-and-restricted-february-9-2026",
+          "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+          "date": "2026-02-09",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026",
+          "kind": "banlist",
+          "heading": "Griselbrand",
+          "paragraphs": [
+            "If the other two are on the safer side, Griselbrand certainly is not. This premier reanimation target takes advantage of the 40-point life total in Commander to draw a good chunk of your deck and in many cases win the game on the spot. This card had to be banned extremely quickly for power-level reasons when it first premiered back in Avacyn Restored.",
+            "The card is a tremendous risk, giving people access to this game-winning draw engine. So, why even consider it?",
+            "Griselbrand is sweet. People love this card. It's worked its way into pretty much every format it's legal in and is a ton of fun to play. The games with this can be such a rush! In fact, it's so exciting that I've had to tell multiple people they have to remove it from their Commander decks because it's banned (much to their immediate disappointment).",
+            "And, yes, it's incredibly powerful—but at Bracket 3 and above, is it really out of the question? It could even open up something new at the cEDH level.",
+            "While the others are maybe not a huge risk, the reward is also much less for unbanning them. Freeing Griselbrand would unleash what would become an incredibly powerful and highly played card, but also one players really love—and in many ways, Commander is about letting people play the cards they love.",
+            "Do you have opinions about any of these three cards? Please tell us! Social media is fine, as always, or you can direct your notes to the channels in the official Magic: The Gathering Discord, where we'll have people watching and listening to take in feedback.",
+            "Finally, I would be remiss to not mention Jeweled Lotus anywhere in this article, because I know some of you will be wondering if we also discussed that card. We did, and we decided not to unban it here.",
+            "That's not to say that an unban in the future is impossible, but it is staying banned at this time, and much of what I said last year still applies.",
+            "If you're interested in our opinions on any other card currently on the banned list, feel free to check out that article as well. There's a large appendix at the end with a summarized opinion on currently banned cards."
+          ]
+        },
+        {
+          "slug": "commander-banned-and-restricted-december-14-2026",
+          "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026",
+          "kind": "banlist",
+          "heading": "Unbanned: Griselbrand",
+          "paragraphs": [
+            "Griselbrand was printed in May 2012, and immediately people began building quite powerful decks with it. Some tried putting it in the command zone and turboing into it with effects like Dark Ritual and Cabal Ritual, while others grabbed their Entombs and prepared to reanimate it. (Not unlike what competitive 60-card players began to do!) It was banned just one month later, in June of the same year, after seeing many of those decks play out, making it one of the fastest bans in Commander history.",
+            "And the reason why is simple: Commander is a 40-life format, meaning paying something like 21 life to draw 21 cards is just a routine move. Because you have a higher life total and the games take longer, it creates a situation Griselbrand can really thrive in. A resolved Griselbrand has been, and continues to be, extremely powerful.",
+            "So why are we unbanning it today?",
+            "We started talking about this card back in last year's summit. People took a year to think on it and reflect, and when approaching this year's summit, after a lot of conversations with people and even broaching the topic with the community earlier this year, the majority of the panel really had come around on unbanning it.",
+            "We'll acknowledge: Unbanning Griselbrand is our riskiest unban so far. The card is immensely powerful with a lot of history, and we wouldn't be surprised if it saw a good amount of play at every level where it's available. We can imagine a situation where we look back at this and find this call questionable.",
+            "However, sometimes you have to take risks when there is reward. I want us to be willing to take risks where there is a good reward on the other side. And there's no mistaking the reward: Griselbrand is beloved and a lot of fun.",
+            "To quote Rachel Weeks during our unban discussions: \"If there's ever been a format to use your eight-drop to pay 14 life and draw 14 cards, Commander's the place.\" The rush of a Griselbrand feels perfectly Commander, and it's so fun to make that deal and draw seven again and again.",
+            "Griselbrand is an iconic, beloved Demon that has seen play in practically all formats it's legal in. People pick it in Cube and hope to play it. People love their Eternal reanimator decks and even have fond memories of it in Standard. Letting cards people love to play live on in Commander is a great outcome for them, and while that in and of itself is not an acceptable rationale—a lot of people also love casting Tinker, and we aren't touching that one—it certainly doesn't hurt. Anecdotally, many of us, myself included, have seen people put Griselbrand into their Commander decks and had to tell them to take it out. It's just a card that screams Commander.",
+            "But aren't all of the same problems as before still true?",
+            "Well, a number of things are different.",
+            "First, life totals get knocked down faster now than ever before. There's a lot of table damage and strong early-game threats that weren't the case fourteen years ago. Griselbrand really needs a solid life cushion when it comes down, and being in your mid-20s when you cast it is a noticeable difference—especially in a format with three opponents who can threaten to remove it or attack and take you down.",
+            "Second, Griselbrand is still extremely strong, but the quality of eight-mana cards has gone up tremendously. Griselbrand is still among the strongest, but there is competition and not every black deck will just default to playing Griselbrand.",
+            "And third, the existence of brackets does a lot to help here. Not everybody uses brackets, so it can't be assumed to help in every scenario, but by making Griselbrand a Game Changer, it really curbs where and how often it shows up. Additionally, we're making Entomb a Game Changer today (as you can read about in the other Commander article), so if you want to run Entomb and Griselbrand in Bracket 3, that's two of your Game Changers gone right away. If your whole plan is to land Griselbrand and infinite combo somebody and draw your deck, that does not sound like a Bracket 3 deck. Brackets are a good guardrail here, and if we believe in our system, we have to have confidence to try things like this out knowing the system will help. At higher brackets, it's likely this is a feature people are excited to play, not a frustration.",
+            "So, we're taking a bigger swing here. Since we talked about it earlier this year, we've heard a lot of people talk about how much they would love to play with this card, and our data on this one also had about 75% of people in favor or neutral on an unban here. We think it's likely that the strongest thing to do with Griselbrand is run it in your 99 as a reanimation target, and I would expect it to see a lot of play as that.",
+            "This is one we're very interested in keeping an eye on to see what the reaction is and how it plays out, and we look forward to reading what you all think."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sylvan Primordial",
+      "oracleId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+      "scryfallId": "0483c869-38dc-4b0b-82f3-dd08a1ab985f",
+      "scryfallUri": "https://scryfall.com/card/gtc/136/sylvan-primordial?utm_source=api",
+      "manaCost": "{5}{G}{G}",
+      "cmc": 7,
+      "typeLine": "Creature — Avatar",
+      "colorIdentity": [
+        "G"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": true,
+      "edhrecRank": 18196,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
+        "small": "https://cards.scryfall.io/small/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755"
+      },
+      "backImage": null,
+      "artist": "Stephan Martiniere",
+      "banGroup": null,
+      "gameChangerCategories": [
+        "Resource Advantage"
+      ],
+      "announcement": {
+        "action": "unbanned",
+        "slug": "commander-banned-and-restricted-december-14-2026",
+        "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+        "date": "2026-12-14",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-2014-02",
+          "title": "Rules Committee banned list update – February 2014",
+          "date": "2014-02",
+          "url": "https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-banned-and-restricted-december-14-2026",
+          "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "sentence",
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list",
+          "date": null,
+          "url": "https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Sometimes considered an attempt to “fix” Primeval Titan, Sylvan Primordial ended up being just as bad and sometimes worse. It can only get Forests, but accelerates by 2-3 lands while knocking other players even further behind. Often flickered out to repeat the effect, the resulting “Mana Gap” is usually insurmountable, and Sylvan Primordial is yet another example of a card which looks fun for the builder but makes games repetitive."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Sylvan Primordial",
+          "paragraphs": [
+            "Speaking of blinking and land destruction, Sylvan Primordial puts you ahead while setting everybody else back and is a prime candidate to clone, blink, and flicker. It is not the most fun card, especially at more casual tables. This one I could see unbanned in the future as we adapt and evolve brackets, but we decided not to touch it for now."
+          ]
+        },
+        {
+          "slug": "commander-banned-and-restricted-december-14-2026",
+          "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026",
+          "kind": "banlist",
+          "heading": "Unbanned: Sylvan Primordial",
+          "paragraphs": [
+            "Released in Gatecrash in 2013, the Primordial met a ban a year later in 2014. At the time, it was an extremely strong top-end card and blink piece. If cheated into play early, Sylvan Primordial could completely dominate a game, putting you up three lands while blowing up three of your opponents'. Blinking this even once was a ton of value, and Deadeye Navigator was an extremely popular card that combined with this card in problematic ways. (At the time, Deadeye was often a card mentioned in ban discussions.)",
+            "A lot has happened in twelve years.",
+            "The power of seven-drops and reanimation targets is substantially greater than it once was. There's a lot of competition for that space. Primordial certainly isn't weak to cast. But is it stronger than Etali, Primal Conqueror; Hullbreaker Horror; Old Gnawbone; Nyxbloom Ancient; or Craterhoof Behemoth? In some cases, like if you're getting it down early or blinking it a bunch, the answer could be yes. But there are plenty of cards costing six or more mana that, if you repeatedly blink them, will send you to the moon on value and cause your opponents strife. A lot has to go right for you to get Sylvan Primordial onto the battlefield early and continue blinking it to keep your opponents from using spells.",
+            "At the same time, the format could use more ways to deal with noncreature permanents than ever. There are plenty of strong artifacts, enchantments, and nonbasic lands that could use answers in the form of incidental removal. A fairly cast Sylvan Primordial actually sounds like a positive for a decent number of Commander games … and it's a lot of fun to cast fairly! You get to ramp a bunch, get a big creature, and blow up a number of problematic artifacts and enchantments. That's well within the range of acceptable, and the kind of fun and splashy swing that is enjoyable in Commander.",
+            "Additionally, while brackets are still finding their shape and not everybody uses them, we do believe that this card will end up strongest in lower brackets. In Bracket 2, it's disallowed as a Game Changer; in Bracket 3, playing this as one of your Game Changers is a real cost. You have to really mean it if you're choosing this card over strong tutors or disruption.",
+            "In our research study, just under 75% of people would be happy or neutral about this card being unbanned. Now, it's fair to say that a lot of those players have probably never cast a Sylvan Primordial, but I still think it's useful to look at the player reaction here and feel good about trying this unban.",
+            "Now, I want to be clear: Unlike some other unbanned cards (I'm looking at you, Sway of the Stars), we expect this card to get played. It is still a creature that puts you up three lands and sets all of your opponents back. Absolutely. Some people will blink it and cheat it into play, and it can be powerful.",
+            "But a lot of cards can be powerful when that's what you're doing. And when it comes to banned cards in Commander, this card is simply not at the power or unfun play pattern threshold of many of the other cards on the banned list and has fair casts that are actively a net good for the game in many cases. And that's why we're taking it off the banned list today.",
+            "Many of you may have anticipated Sylvan Primordial—it's been talked about as a possibility in the community for a while, and I saw it on a lot of speculation threads. But the second one may come as more of a surprise."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Biorhythm",
+      "oracleId": "447de961-106c-4189-83ce-ca63d487e1cd",
+      "scryfallId": "17d1a10f-ce21-4914-9984-c7c559161230",
+      "scryfallUri": "https://scryfall.com/card/9ed/231/biorhythm?utm_source=api",
+      "manaCost": "{6}{G}{G}",
+      "cmc": 8,
+      "typeLine": "Sorcery",
+      "colorIdentity": [
+        "G"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 8701,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/1/7/17d1a10f-ce21-4914-9984-c7c559161230.jpg?1797246740",
+        "small": "https://cards.scryfall.io/small/front/1/7/17d1a10f-ce21-4914-9984-c7c559161230.jpg?1797246740",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/1/7/17d1a10f-ce21-4914-9984-c7c559161230.jpg?1797246740"
+      },
+      "backImage": null,
+      "artist": "Ron Spears",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "unbanned",
+        "slug": "commander-banned-and-restricted-february-9-2026",
+        "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+        "date": "2026-02-09",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-undated",
+          "title": "Early Rules Committee bans (date not recorded)",
+          "date": null,
+          "url": "https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-banned-and-restricted-february-9-2026",
+          "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+          "date": "2026-02-09",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "sentence",
+          "slug": "commander-brackets-beta-update-february-9-2026",
+          "title": "Commander Brackets Beta Update – February 9, 2026",
+          "date": "2026-02-09",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-february-9-2026"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "context",
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "As an eight-mana sorcery, Biorhythm can appear to deck builders as a fair and funny haymaker but the reality is that it usually results in a disappointing twist to the game, ignoring previous gameplay to wipe 100+ life off the board. Wrath effects are a core element of casual metagames, and most often Biorhythm results in the accidental elimination of players rather than a strategic payoff."
+          ]
+        },
+        {
+          "slug": "commander-banned-and-restricted-february-9-2026",
+          "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+          "date": "2026-02-09",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026",
+          "kind": "banlist",
+          "heading": "Unbanned: Biorhythm",
+          "paragraphs": [
+            "Biorhythm has the potential to be a powerful card. It can end the game on the spot for a player with no creatures, and you can set up board states where you can take out all three opponents in a single go.",
+            "We talked about this card a lot last year and ultimately decided to leave it on the banned list for the first go-around. Its potential strength and the disproportionate impact to the player to your right was something we noted and decided to hold off on.",
+            "While we respect those concerns about ending the game and sitting to the Biorhythm player's right as a big disadvantage, we have now successfully unbanned several expensive spells that radically warp or end the game: Worldfire (in the days before the Commander Format Panel), Sway of the Stars, and Coalition Victory. All of those have ultimately turned out just fine. While Biorhythm is stronger, easier to set up, and, yes, can make the game unsatisfyingly end, it takes enough setup and has enough counterplay that it's far from an auto-include. As a situational eight-mana sorcery, there are plenty of times where it's a weak draw.",
+            "We accept there is some risk here, but it's also a card with big moments that will generate some excitement. I personally can imagine a lot of games totally turned upside down in a memorable way as a Biorhythm resolves and suddenly the game is changed. It makes for a very memorable experience, as long as it isn't happening too often.",
+            "Like all of the previously unbanned cards, this will immediately be put on the Game Changers list as well, where it belongs. This card quite definitionally changes the game."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+          "kind": "brackets",
+          "heading": "Biorhythm",
+          "paragraphs": [
+            "This was unbanned earlier this year. And not only has it seemed fine and not been put into decks very often, but when it is cast, it has led to some memorable games and swings. The bar for what an eight-mana card can do these days is so high, and this is such a risky card to cast. Additionally, we generally want to focus the Game Changers on cheaper spells: Those are the ones that really change the game early; in the late game, all sorts of powerful spells can define the game. So, not unlike Sway of the Stars before it, we're taking it off the list."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lutri, the Spellchaser",
+      "oracleId": "158a6225-a246-4fd6-aa57-0df8067b4383",
+      "scryfallId": "fb1189c9-7842-466e-8238-1e02677d8494",
+      "scryfallUri": "https://scryfall.com/card/iko/227/lutri-the-spellchaser?utm_source=api",
+      "manaCost": "{1}{U/R}{U/R}",
+      "cmc": 3,
+      "typeLine": "Legendary Creature — Elemental Otter",
+      "colorIdentity": [
+        "R",
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 11950,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/f/b/fb1189c9-7842-466e-8238-1e02677d8494.jpg?1783931010",
+        "small": "https://cards.scryfall.io/small/front/f/b/fb1189c9-7842-466e-8238-1e02677d8494.jpg?1783931010",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/f/b/fb1189c9-7842-466e-8238-1e02677d8494.jpg?1783931010"
+      },
+      "backImage": null,
+      "artist": "Lie Setiawan",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "unbanned",
+        "slug": "commander-banned-and-restricted-february-9-2026",
+        "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+        "date": "2026-02-09",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-april-2020-rules-update",
+          "title": "April 2020 Rules Update",
+          "date": "2020-04-20",
+          "url": "https://mtgcommander.net/index.php/2020/04/20/april-2020-rules-update/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-banned-and-restricted-february-9-2026",
+          "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+          "date": "2026-02-09",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list",
+          "date": null,
+          "url": "https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Updated to Banned As Companion: 2026 Lutri is in a unique category of banned cards that interact poorly with the structure of the format. In general terms, companions encourage creative deckbuilding and reinforce the idea that self-imposed restrictions can be fun and novel. Lutri’s restriction is met by nearly all Commander decks, so it allows all decks with blue and red to have a 101st card in deck and 8th card in their hand."
+          ]
+        },
+        {
+          "slug": "rc-april-2020-rules-update",
+          "title": "April 2020 Rules Update",
+          "date": "2020-04-20",
+          "url": "https://mtgcommander.net/index.php/2020/04/20/april-2020-rules-update/",
+          "kind": "rc",
+          "heading": "Lutri, the Spellchaser",
+          "paragraphs": [
+            "That left Lutri. We hate the idea of banning a card prior to release. We gave serious consideration to announcing that the card would almost certainly be banned with Core 2021 and letting it be legal rather than break our stance that all cards should be given a chance.",
+            "The argument that finally won the day was that not everyone would see that announcement. Many people would buy a legal Lutri as it goes alongside every deck with red and blue in it. Knowing that it would certainly be banned, we were uncomfortable setting up those folks, who are in many ways our primary audience, for far greater disappointment. Better to bend our stance.",
+            "This is where we say that it was a one-time thing and we don’t expect it to happen again, but that might not be entirely accurate. Wizards is free to explore weird spaces, and, as demonstrated here, those spaces may occasionally do something really problematic. If another card comes along that also does something novel that is incompatible with the format, we’ll ban it immediately. Note that “stupidly powerful” is not novel; those cards will get their chance to prove themselves."
+          ]
+        },
+        {
+          "slug": "commander-banned-and-restricted-february-9-2026",
+          "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+          "date": "2026-02-09",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026",
+          "kind": "banlist",
+          "heading": "Unbanned: Lutri, the Spellchaser",
+          "paragraphs": [
+            "Lutri, the Spellchaser's banning has always been a quirk. I was there in the room the day we first discussed how Lutri would need to be banned in Commander immediately and how we'd have to talk to the Commander Rules Committee at the time to get that sorted out.",
+            "Lutri itself is far from too strong of a card in a game of Commander. However, the problem is that if Lutri is legal as a companion, every deck for the rest of time that has a blue-red color identity should have Lutri as a companion. There is absolutely no downside to doing so. We don't want blue-red decks to have access to an extra card in every game of Commander for all time (and it's not like it's a color combination that needs the help!) nor have players who don't have access to Lutri get told they \"have to\" play Lutri. It's a really undesirable outcome to add a card that shows up at that level of ubiquity.",
+            "However, Lutri has a lot going for it. Copying spells is fun! It's a cute otter! Since the day Lutri was revealed, players have been asking to play with the card in Commander—a request which has only risen in popularity post-Bloomburrow.",
+            "After much discussion, we decided to free the Otter. So, today we're creating a new designation: banned as a companion. It's exactly as it sounds. Lutri can't be used as a companion, but it can appear in your deck or be your commander.",
+            "Creating an additional list is something to be very careful about. There have been plenty of discussions in the past about the dangers of a banned-as-companion list: it's one more list you have to track and adds complexity, among other reasons. However, today we're largely okay doing it for Lutri for two big reasons.",
+            "First, if someone says they're going to have Lutri be their companion, it's the easiest thing to fix: you just say, \"Hey, did you know you can't do that?\" and it likely changes what their deck is doing very little. This is different from something being banned as a commander, where suddenly someone's entire deck is invalid. Second, unlike legends writ large, we aren't really planning to tap into the companion mechanic much more, and all the other ones we currently have are fine. It's not like you're going to need to monitor another list that oscillates. The list is and likely will remain forever just Lutri. And once again, if you companion it, it's very easy for a player to just point out it doesn't work. The failure case here is minimal.",
+            "Now, don't take this to mean we're likely to implement a banned-as-commander list in the future. This is a unique case and solution for an otter people have been waiting for.",
+            "Speaking of unique cases, we are breaking our normal protocol of moving cards from the banned list to the Game Changers list when they're unbanned for Lutri. Because the card was banned solely due to its strength as a companion and it doesn't apply here, there's no reason to gate it as a Game Changer.",
+            "Lutri is finally free. We hope you enjoy playing with the Spellchaser!",
+            "Additionally, there are three other cards we discussed quite heavily. These cards are not being unbanned today, but we welcome your feedback on whether you think they should be unbanned in the future."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Braids, Cabal Minion",
+      "oracleId": "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
+      "scryfallId": "27691efa-052d-4afe-b9ef-159858ca660f",
+      "scryfallUri": "https://scryfall.com/card/mh2/273/braids-cabal-minion?utm_source=api",
+      "manaCost": "{2}{B}{B}",
+      "cmc": 4,
+      "typeLine": "Legendary Creature — Human Minion",
+      "colorIdentity": [
+        "B"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": true,
+      "edhrecRank": 4510,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/2/7/27691efa-052d-4afe-b9ef-159858ca660f.jpg?1783926786",
+        "small": "https://cards.scryfall.io/small/front/2/7/27691efa-052d-4afe-b9ef-159858ca660f.jpg?1783926786",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/2/7/27691efa-052d-4afe-b9ef-159858ca660f.jpg?1783926786"
+      },
+      "backImage": null,
+      "artist": "Eric Peterson",
+      "banGroup": null,
+      "gameChangerCategories": [
+        "Disruption"
+      ],
+      "announcement": {
+        "action": "unbanned",
+        "slug": "commander-bans-and-restrictions-april-22-2025",
+        "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+        "date": "2025-04-22",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-2009-06",
+          "title": "Rules Committee banned list update – June 2009",
+          "date": "2009-06",
+          "url": "https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "2014-SEP (overall) Braids has a tendency to create fully locked down boardstates and ends games early in a remarkably unsatisfying way. Braids removes resources aggressively, meaning players are unable to keep the resources needed to remove it. First banned as a commander in 2009. When ‘Banned as a Commander’ was removed in 2014, Braids was moved to the general banlist."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Braids, Cabal Minion",
+          "paragraphs": [
+            "This card is a beloved character, and a card many are nostalgic for. When played as one of your 99 cards or later in the game, it is a totally reasonable effect with an appropriate impact on the game.",
+            "The most frustrating Braids games are when it's put out extremely quickly and people feel locked under it. However, as little as a single removal spell can really set that entire plan back. As Commander decks have become more efficient, with more targeted removal spells, and players have gotten better at identifying commanders they don't want to play against and having pregame conversations, so that gives us the confidence to bring back Braids.",
+            "A lot has changed since Braids was banned in 2009. We mostly believe people will know what they're signing up for in a game with Braids as a commander, and as a card in the 99, it is reasonable and acceptable."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Coalition Victory",
+      "oracleId": "e9e25800-9ee7-40c9-b22d-611c7281c125",
+      "scryfallId": "446824f7-dc42-42da-8bd5-6c37f3358d65",
+      "scryfallUri": "https://scryfall.com/card/tsb/91/coalition-victory?utm_source=api",
+      "manaCost": "{3}{W}{U}{B}{R}{G}",
+      "cmc": 8,
+      "typeLine": "Sorcery",
+      "colorIdentity": [
+        "B",
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 9268,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/4/4/446824f7-dc42-42da-8bd5-6c37f3358d65.jpg?1797246764",
+        "small": "https://cards.scryfall.io/small/front/4/4/446824f7-dc42-42da-8bd5-6c37f3358d65.jpg?1797246764",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/4/4/446824f7-dc42-42da-8bd5-6c37f3358d65.jpg?1797246764"
+      },
+      "backImage": null,
+      "artist": "Eric Peterson",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "unbanned",
+        "slug": "commander-bans-and-restrictions-april-22-2025",
+        "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+        "date": "2025-04-22",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-2007-03",
+          "title": "Rules Committee banned list update – March 2007",
+          "date": "2007-03",
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "context",
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Coalition Victory threatens a strongly negative experience largely out of nowhere for a casual table where the game is expected to go long enough that a spell such as Coalition Victory will be cast. In general, tapping out at a healthy life total against an opponent with nothing but any 5-color Commander in play shouldn’t cause you to lose the game unless you have signed up for that kind of experience (in which case Coalition Victory is far from your biggest problem.) Steering folks away from this kind of experience is at the heart of what the banlist is trying to accomplish."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Coalition Victory",
+          "paragraphs": [
+            "This card engendered a great deal of discussion. A lot of it boils down to how impactful and how much of an auto-include it is. In a deck with a five-color commander, it essentially reads, \"You win the game if you control your commander.\" That is not the most satisfying end to a game, and it does begin to become an auto-include for many decks. Is that an appropriate card to exist?",
+            "However, it can easily be interacted with. A single removal spell in response to your five-color commander means you spent eight mana to do nothing. You also need to untap with your commander and eight mana, and there are many expensive spells that will do something akin to ending the game in a five-color deck if you resolve them.",
+            "Additionally, for those engaging with Commander Brackets, it is within the timeframe of where we expect an \"I win\" combo to fall."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Cards That Stayed",
+          "paragraphs": [
+            "Coalition Victory: While expensive, it does still literally end the game if you control your five-color commander, which is the most powerful possible outcome. This is fresh off the ban list and, unlike Sway of the Stars, is easy to slot in to any five-color deck and have be effective. It could maybe come off some day, but we're leaving it today."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+          "kind": "brackets",
+          "heading": "Coalition Victory",
+          "paragraphs": [
+            "The concerns with this card being an auto-win and auto-include in five-color decks were many. And while it can come up, and it's not the most satisfying way for a game to end, it requires you to control your five-color commander and resolve an eight-mana sorcery without anybody disrupting it. This is easy enough to interact with and so over the top for the mana value that we don't feel it has a home on this list."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gifts Ungiven",
+      "oracleId": "58aec411-167d-4709-8560-793eaaed62c5",
+      "scryfallId": "cc950b6c-0346-4939-b36b-9f10a75f7a32",
+      "scryfallUri": "https://scryfall.com/card/2x2/51/gifts-ungiven?utm_source=api",
+      "manaCost": "{3}{U}",
+      "cmc": 4,
+      "typeLine": "Instant",
+      "colorIdentity": [
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": true,
+      "edhrecRank": 1465,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/c/c/cc950b6c-0346-4939-b36b-9f10a75f7a32.jpg?1783921916",
+        "small": "https://cards.scryfall.io/small/front/c/c/cc950b6c-0346-4939-b36b-9f10a75f7a32.jpg?1783921916",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/c/c/cc950b6c-0346-4939-b36b-9f10a75f7a32.jpg?1783921916"
+      },
+      "backImage": null,
+      "artist": "Chris Rallis",
+      "banGroup": null,
+      "gameChangerCategories": [
+        "Tutors"
+      ],
+      "announcement": {
+        "action": "unbanned",
+        "slug": "commander-bans-and-restrictions-april-22-2025",
+        "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+        "date": "2025-04-22",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-2009-06",
+          "title": "Rules Committee banned list update – June 2009",
+          "date": "2009-06",
+          "url": "https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Gifts’ low U investment makes it splashable, and the instant speed means you can use it at the most opportune time with lowered chance for countering or interaction. The ability to tutor for two combo pieces and two ways to recur them generally makes this a one-card game-ender, and even in the most casual play is a double tutor."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Gifts Ungiven",
+          "paragraphs": [
+            "This is a beloved card with a great history. Many of you out there have enjoyed casting this card in all sorts of formats. We're excited to return it to Commander. The previous concern had been the nature of this as a power tutor, the time-intensive casting process, and the combos enabled by this card.",
+            "We considered this within the structure of brackets and just regular pregame conversations. If your deck is trying to infinite combo people with this, they should often help sort out if you are playing in the right environment. On the other hand, a fair Gifts Ungiven is very fun and akin to Fact or Fiction in the politics and interplay between players it can create."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panoptic Mirror",
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93",
+      "scryfallId": "50e945b0-e919-41bb-9bc5-f71ad531e8f1",
+      "scryfallUri": "https://scryfall.com/card/dst/136/panoptic-mirror?utm_source=api",
+      "manaCost": "{5}",
+      "cmc": 5,
+      "typeLine": "Artifact",
+      "colorIdentity": [],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 9467,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1797246747",
+        "small": "https://cards.scryfall.io/small/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1797246747",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1797246747"
+      },
+      "backImage": null,
+      "artist": "Glen Angus",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "unbanned",
+        "slug": "commander-bans-and-restrictions-april-22-2025",
+        "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+        "date": "2025-04-22",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-2005",
+          "title": "Rules Committee banned list update – 2005",
+          "date": "2005",
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "added",
+          "source": "snapshot",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "context",
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Panoptic Mirror’s presence on the banned list serves to remind players that most things are fun in moderation. It was (and remains) banned because of the incidental, often accidental, uses which lead to repetitive, boring games. Beyond the obvious extra turns-combo, it’s a “trap” for casual deckbuilders because it seems like a fun value engine; however, too many different 4+ mana spells, when imprinted, will grind the game to a halt. Wraths, tutors, discard, even card draw can yield insurmountable advantage and lock up the game."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Panoptic Mirror",
+          "paragraphs": [
+            "I, personally, have been a Panoptic Mirror enjoyer since it was originally printed back in Darksteel. The promise of using a cool spell turn after turn is so fun! That's still true today. A value Mirror is a blast. There are two problems with it.",
+            "The first is imprinting an extra-turn spell. The game is over immediately. The second is imprinting something extremely repetitive, such as a board sweeper, so that the game cannot move forward.",
+            "The latter is something to be a lot less worried about in 2025: there are so many answers to artifacts in decks that, even if you're under a board lock, can get you out of it.",
+            "The first one is well addressed by bracketed play through the restrictions on combos and a lower overall density of extra-turn effects. And regardless of the bracket system, many tables have a good idea of whether they enjoy infinite combos appearing in their games and if that's something they want players to do in their decks.",
+            "Finally, it does take a full turn and a large mana investment, and people have several windows to respond to it in. They can kill it before you untap, in response to the ability, or after the ability resolves and your opponent is down a card.",
+            "These cards have not been legal in Commander for a long time (originally being banned between 2005 and 2009), and a lot has changed in both Magic and Commander since. We are not opposed to banning them again at some point in the future if they still prove problematic. However, these feel in line with our expectations and are okay to try given where the format is today. I know many of you out there will be excited to try them, and I look forward to reading about what you all come up with.",
+            "These changes are effective immediately in tabletop and will be reflected on Magic Online later today.",
+            "If you're interested in more background on the brackets, go read our other article up today."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Cards That Stayed",
+          "paragraphs": [
+            "Panoptic Mirror: We discussed removing this, but we wanted to give it a little more time as a Game Changer before seeing if we can pull it off entirely. Like Food Chain, the combo protection at lower brackets does a lot to shore it up as a concern, but it's only been unbanned for a short amount of time, so we're going to continue to monitor."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-december-14-2026",
+          "title": "Commander Brackets Beta Update – December 14, 2026",
+          "date": "2026-12-14",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+          "kind": "brackets",
+          "heading": "Panoptic Mirror",
+          "paragraphs": [
+            "We'll start with the clear thing: Yes, you can easily go infinite with this card using a Time Warp effect. But given that's governed by our rules around combos, this card is pretty fun and fair to play with and just put spells on. The scant times we have seen this card in play, it's actually done some pretty cool things. So we're interested in taking it off the list here.",
+            "Those are all the Game Changer updates for today. We've been trying to keep the number of updates small overall, and this is a little larger than last time, but we've spent a lot of time watching the brackets play out over this year, and these changes are a result of a lot of that.",
+            "That brings your list of all the Game Changers to the following:",
+            "Select a symbol to see a card list."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sway of the Stars",
+      "oracleId": "c4fccdd5-5b51-46b9-9937-9167c108743d",
+      "scryfallId": "5eb58d9e-d181-4167-8b80-64b238183bdb",
+      "scryfallUri": "https://scryfall.com/card/bok/54/sway-of-the-stars?utm_source=api",
+      "manaCost": "{8}{U}{U}",
+      "cmc": 10,
+      "typeLine": "Sorcery",
+      "colorIdentity": [
+        "U"
+      ],
+      "commanderLegality": "legal",
+      "gameChanger": false,
+      "edhrecRank": 17544,
+      "contentWarning": false,
+      "image": {
+        "normal": "https://cards.scryfall.io/normal/front/5/e/5eb58d9e-d181-4167-8b80-64b238183bdb.jpg?1783944203",
+        "small": "https://cards.scryfall.io/small/front/5/e/5eb58d9e-d181-4167-8b80-64b238183bdb.jpg?1783944203",
+        "artCrop": "https://cards.scryfall.io/art_crop/front/5/e/5eb58d9e-d181-4167-8b80-64b238183bdb.jpg?1783944203"
+      },
+      "backImage": null,
+      "artist": "Randy Gallegos",
+      "banGroup": null,
+      "gameChangerCategories": [],
+      "announcement": {
+        "action": "unbanned",
+        "slug": "commander-bans-and-restrictions-april-22-2025",
+        "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+        "date": "2025-04-22",
+        "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+      },
+      "history": [
+        {
+          "list": "banlist",
+          "action": "banned",
+          "source": "rc",
+          "slug": "rc-undated",
+          "title": "Early Rules Committee bans (date not recorded)",
+          "date": null,
+          "url": "https://mtgcommander.net/index.php/banned-list/"
+        },
+        {
+          "list": "banlist",
+          "action": "unbanned",
+          "source": "summary",
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025"
+        },
+        {
+          "list": "gameChangers",
+          "action": "removed",
+          "source": "list",
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
+        }
+      ],
+      "reasoning": [
+        {
+          "slug": "rc-banned-list",
+          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "date": null,
+          "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+          "kind": "rc",
+          "heading": "Rules Committee explanation",
+          "paragraphs": [
+            "Casting Sway of the Stars has the effect of completely negating the game that was in progress before its resolution. Sway adds time to the game and takes away action – you might as well shuffle up and play a new game."
+          ]
+        },
+        {
+          "slug": "commander-bans-and-restrictions-april-22-2025",
+          "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+          "date": "2025-04-22",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+          "kind": "banlist",
+          "heading": "Sway of the Stars",
+          "paragraphs": [
+            "A ten-mana way to reset the game akin to Worldfire, which was previously unbanned in Commander to little fanfare or play. There are some players who enjoy this effect. It is an impactful card but not very powerful. There are plenty of other spells that cost eight or more mana that have a far higher impact than Sway. Our guess is this will see little play, but the people who enjoy cards like these will now be able to play another one."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Cards That Stayed",
+          "paragraphs": [
+            "Coalition Victory: While expensive, it does still literally end the game if you control your five-color commander, which is the most powerful possible outcome. This is fresh off the ban list and, unlike Sway of the Stars, is easy to slot in to any five-color deck and have be effective. It could maybe come off some day, but we're leaving it today."
           ]
         }
       ]

@@ -1242,6 +1242,12 @@ html:not(.js) .loading-slot { display: none; }
 }
 .card-group-head p { flex-basis: 100%; color: var(--text60); }
 
+/* Cards that left the list: a little muted until hovered. */
+.card-group.former { margin-top: 4.5em; padding-top: 2.5em; border-top: 1px solid var(--hairline); }
+.card-group.former .mtg-tile img { filter: saturate(0.45) brightness(0.8); transition: filter var(--t-med) var(--ease-out); }
+.card-group.former .mtg-tile:hover img,
+.card-group.former .mtg-tile:focus-visible img { filter: none; }
+
 .chip.category { background: var(--text5); color: var(--text); }
 
 /* ----- Brackets ----- */
