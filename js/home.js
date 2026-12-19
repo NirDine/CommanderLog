@@ -183,9 +183,7 @@ try {
         })
         .join('');
       label.textContent = next ? 'Next scheduled update' : 'No further updates scheduled yet';
-      when.innerHTML = next
-        ? `${esc(next.end.toLocaleString('en-US', LONG))}<small>Expected time: Wizards gives only the date, and its announcements have gone up at 8:00 AM Pacific.</small>`
-        : '';
+      when.textContent = next ? next.end.toLocaleString('en-US', LONG) : '';
       box.classList.toggle('done', !next);
     }
     if (!next) return;
