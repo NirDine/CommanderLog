@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T09:41:13.195Z",
+  "builtAt": "2026-12-19T11:55:59.306Z",
   "scryfallSyncedAt": "2026-12-19T04:35:22.081Z",
   "count": 160,
   "cards": {
@@ -323,7 +323,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Chrome Mox, Grim Monolith, Mox Diamond, Mana Vault, Ancient Tomb: These are extremely powerful fast-mana pieces that accelerate the game."
+          ]
+        }
+      ]
     },
     "Assemble the Rank and Vile": {
       "name": "Assemble the Rank and Vile",
@@ -768,7 +780,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Smothering Tithe, Trouble in Pairs, Rhystic Study, The One Ring, Jeska's Will, Bolas's Citadel: These provide overwhelming resource advantage for their mana value and tend to cause a player to snowball with the game."
+          ]
+        }
+      ]
     },
     "Brago's Favor": {
       "name": "Brago's Favor",
@@ -1119,7 +1143,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Chrome Mox, Grim Monolith, Mox Diamond, Mana Vault, Ancient Tomb: These are extremely powerful fast-mana pieces that accelerate the game."
+          ]
+        }
+      ]
     },
     "Cleanse": {
       "name": "Cleanse",
@@ -1360,6 +1396,17 @@
           "heading": "Consecrated Sphinx",
           "paragraphs": [
             "This is a must-kill threat at most Commander tables. Untapping with a Sphinx and the six or more cards you've drawn by the time it gets back to your turn puts you dramatically ahead. Additionally, the gameplay of other players cloning it and then allowing them to each draw as many cards as the other will allow is not the best gameplay. This fits right in as a Game Changer."
+          ]
+        },
+        {
+          "slug": "commander-brackets-beta-update-october-21-2025",
+          "title": "Commander Brackets Beta Update – October 21, 2025",
+          "date": "2025-10-21",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+          "kind": "brackets",
+          "heading": "Cards That Stayed",
+          "paragraphs": [
+            "Consecrated Sphinx: In the discussions around removing the high-mana value Game Changers, Consecrated Sphinx was right on the bubble. There's a world of difference between six and seven. It can really dominate a game if not removed within a couple of triggers, and the strange clone interaction where two players can collude isn't the greatest. We could see it coming off in a future update pending how this update goes."
           ]
         },
         {
@@ -1938,7 +1985,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Enlightened Tutor, Mystical Tutor, Demonic Tutor, Vampiric Tutor, Imperial Seal, Survival of the Fittest: These are best-in-class tutors and tend to find combo pieces or just homogenize the game to play out similarly. While tutors are already mentioned in the bracket structure, these six are ones we wanted to call out specifically."
+          ]
+        }
+      ]
     },
     "Displacer Kitten": {
       "name": "Displacer Kitten",
@@ -2174,7 +2233,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Drannith Magistrate, Opposition Agent, Trinisphere, Glacial Chasm, The Tabernacle at Pendrell Vale: These efficiently lock out your opponents' ability to use their cards, often in frustrating ways."
+          ]
+        }
+      ]
     },
     "Echoing Boon": {
       "name": "Echoing Boon",
@@ -2382,7 +2453,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Enlightened Tutor, Mystical Tutor, Demonic Tutor, Vampiric Tutor, Imperial Seal, Survival of the Fittest: These are best-in-class tutors and tend to find combo pieces or just homogenize the game to play out similarly. While tutors are already mentioned in the bracket structure, these six are ones we wanted to call out specifically."
+          ]
+        }
+      ]
     },
     "Entomb": {
       "name": "Entomb",
@@ -2836,7 +2919,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Fierce Guardianship and Force of Will: Free counterspells were much debated. They are powerful and often protect your engine. Guardianship doesn't put you down a card to cast it, and Force of Will can counter anything, including commanders, and works on your turn, which often is used to protect your combos. Force of Negation was left alone, however, since it only counters noncreatures and only works on opponents' turns."
+          ]
+        }
+      ]
     },
     "Flash": {
       "name": "Flash",
@@ -3041,6 +3136,17 @@
       ],
       "reasoning": [
         {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Fierce Guardianship and Force of Will: Free counterspells were much debated. They are powerful and often protect your engine. Guardianship doesn't put you down a card to cast it, and Force of Will can counter anything, including commanders, and works on your turn, which often is used to protect your combos. Force of Negation was left alone, however, since it only counters noncreatures and only works on opponents' turns."
+          ]
+        },
+        {
           "slug": "commander-brackets-beta-update-april-22-2025",
           "title": "Commander Brackets Beta Update – April 22, 2025",
           "date": "2025-04-22",
@@ -3098,17 +3204,6 @@
         }
       ],
       "reasoning": [
-        {
-          "slug": "introducing-commander-brackets-beta",
-          "title": "Introducing Commander Brackets Beta",
-          "date": "2025-02-11",
-          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
-          "kind": "brackets",
-          "heading": "The Game Changers List",
-          "paragraphs": [
-            "Now, to be clear: most of these cards are unlikely to be banned. You shouldn't go trading away your Gaea's Cradles in concern. However, it is a clear signal for players to know that these cards indicate a different kind of play and that others might prefer not to play against them."
-          ]
-        },
         {
           "slug": "introducing-commander-brackets-beta",
           "title": "Introducing Commander Brackets Beta",
@@ -3367,7 +3462,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Drannith Magistrate, Opposition Agent, Trinisphere, Glacial Chasm, The Tabernacle at Pendrell Vale: These efficiently lock out your opponents' ability to use their cards, often in frustrating ways."
+          ]
+        }
+      ]
     },
     "Golos, Tireless Pilgrim": {
       "name": "Golos, Tireless Pilgrim",
@@ -3485,7 +3592,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
+          ]
+        }
+      ]
     },
     "Grim Monolith": {
       "name": "Grim Monolith",
@@ -3529,7 +3648,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Chrome Mox, Grim Monolith, Mox Diamond, Mana Vault, Ancient Tomb: These are extremely powerful fast-mana pieces that accelerate the game."
+          ]
+        }
+      ]
     },
     "Griselbrand": {
       "name": "Griselbrand",
@@ -4049,7 +4180,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Enlightened Tutor, Mystical Tutor, Demonic Tutor, Vampiric Tutor, Imperial Seal, Survival of the Fittest: These are best-in-class tutors and tend to find combo pieces or just homogenize the game to play out similarly. While tutors are already mentioned in the bracket structure, these six are ones we wanted to call out specifically."
+          ]
+        }
+      ]
     },
     "Imprison": {
       "name": "Imprison",
@@ -4469,7 +4612,7 @@
           "kind": "brackets",
           "heading": "Commander Bracket Q&A",
           "paragraphs": [
-            "Some Game Changers have shown up in recent preconstructed decks, like Jeska's Will. However, the preconstructed level of Core (Bracket 2) allows for zero Game Changers. How will this influence future preconstructed deck designs?"
+            "Smothering Tithe, Trouble in Pairs, Rhystic Study, The One Ring, Jeska's Will, Bolas's Citadel: These provide overwhelming resource advantage for their mana value and tend to cause a player to snowball with the game."
           ]
         }
       ]
@@ -4846,7 +4989,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
+          ]
+        }
+      ]
     },
     "Leovold, Emissary of Trest": {
       "name": "Leovold, Emissary of Trest",
@@ -5356,7 +5511,7 @@
           "kind": "brackets",
           "heading": "Commander Bracket Q&A",
           "paragraphs": [
-            "You are correct that it qualifies as fast mana and would otherwise be there next to cards like Mana Vault."
+            "Chrome Mox, Grim Monolith, Mox Diamond, Mana Vault, Ancient Tomb: These are extremely powerful fast-mana pieces that accelerate the game."
           ]
         }
       ]
@@ -5516,7 +5671,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Chrome Mox, Grim Monolith, Mox Diamond, Mana Vault, Ancient Tomb: These are extremely powerful fast-mana pieces that accelerate the game."
+          ]
+        }
+      ]
     },
     "Mox Emerald": {
       "name": "Mox Emerald",
@@ -5953,7 +6120,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Enlightened Tutor, Mystical Tutor, Demonic Tutor, Vampiric Tutor, Imperial Seal, Survival of the Fittest: These are best-in-class tutors and tend to find combo pieces or just homogenize the game to play out similarly. While tutors are already mentioned in the bracket structure, these six are ones we wanted to call out specifically."
+          ]
+        }
+      ]
     },
     "Nadu, Winged Wisdom": {
       "name": "Nadu, Winged Wisdom",
@@ -6367,7 +6546,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Drannith Magistrate, Opposition Agent, Trinisphere, Glacial Chasm, The Tabernacle at Pendrell Vale: These efficiently lock out your opponents' ability to use their cards, often in frustrating ways."
+          ]
+        }
+      ]
     },
     "Orcish Bowmasters": {
       "name": "Orcish Bowmasters",
@@ -6997,6 +7188,17 @@
       ],
       "reasoning": [
         {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Smothering Tithe, Trouble in Pairs, Rhystic Study, The One Ring, Jeska's Will, Bolas's Citadel: These provide overwhelming resource advantage for their mana value and tend to cause a player to snowball with the game."
+          ]
+        },
+        {
           "slug": "commander-banned-and-restricted-december-14-2026",
           "title": "Commander Banned and Restricted Announcement – December 14, 2026",
           "date": "2026-12-14",
@@ -7449,7 +7651,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Smothering Tithe, Trouble in Pairs, Rhystic Study, The One Ring, Jeska's Will, Bolas's Citadel: These provide overwhelming resource advantage for their mana value and tend to cause a player to snowball with the game."
+          ]
+        }
+      ]
     },
     "Sol Ring": {
       "name": "Sol Ring",
@@ -7779,7 +7993,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Enlightened Tutor, Mystical Tutor, Demonic Tutor, Vampiric Tutor, Imperial Seal, Survival of the Fittest: These are best-in-class tutors and tend to find combo pieces or just homogenize the game to play out similarly. While tutors are already mentioned in the bracket structure, these six are ones we wanted to call out specifically."
+          ]
+        }
+      ]
     },
     "Sway of the Stars": {
       "name": "Sway of the Stars",
@@ -8199,7 +8425,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
+          ]
+        }
+      ]
     },
     "Thassa's Oracle": {
       "name": "Thassa's Oracle",
@@ -8301,7 +8539,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Smothering Tithe, Trouble in Pairs, Rhystic Study, The One Ring, Jeska's Will, Bolas's Citadel: These provide overwhelming resource advantage for their mana value and tend to cause a player to snowball with the game."
+          ]
+        }
+      ]
     },
     "The Tabernacle at Pendrell Vale": {
       "name": "The Tabernacle at Pendrell Vale",
@@ -8345,7 +8595,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Drannith Magistrate, Opposition Agent, Trinisphere, Glacial Chasm, The Tabernacle at Pendrell Vale: These efficiently lock out your opponents' ability to use their cards, often in frustrating ways."
+          ]
+        }
+      ]
     },
     "Time Vault": {
       "name": "Time Vault",
@@ -8770,7 +9032,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Drannith Magistrate, Opposition Agent, Trinisphere, Glacial Chasm, The Tabernacle at Pendrell Vale: These efficiently lock out your opponents' ability to use their cards, often in frustrating ways."
+          ]
+        }
+      ]
     },
     "Trouble in Pairs": {
       "name": "Trouble in Pairs",
@@ -8823,7 +9097,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Smothering Tithe, Trouble in Pairs, Rhystic Study, The One Ring, Jeska's Will, Bolas's Citadel: These provide overwhelming resource advantage for their mana value and tend to cause a player to snowball with the game."
+          ]
+        }
+      ]
     },
     "Underworld Breach": {
       "name": "Underworld Breach",
@@ -9044,7 +9330,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
+          ]
+        }
+      ]
     },
     "Vampiric Tutor": {
       "name": "Vampiric Tutor",
@@ -9090,7 +9388,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Enlightened Tutor, Mystical Tutor, Demonic Tutor, Vampiric Tutor, Imperial Seal, Survival of the Fittest: These are best-in-class tutors and tend to find combo pieces or just homogenize the game to play out similarly. While tutors are already mentioned in the bracket structure, these six are ones we wanted to call out specifically."
+          ]
+        }
+      ]
     },
     "Vorinclex, Voice of Hunger": {
       "name": "Vorinclex, Voice of Hunger",
@@ -9263,7 +9573,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
+          ]
+        }
+      ]
     },
     "Worldknit": {
       "name": "Worldknit",
@@ -9485,7 +9807,19 @@
           "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025"
         }
       ],
-      "reasoning": []
+      "reasoning": [
+        {
+          "slug": "introducing-commander-brackets-beta",
+          "title": "Introducing Commander Brackets Beta",
+          "date": "2025-02-11",
+          "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+          "kind": "brackets",
+          "heading": "Commander Bracket Q&A",
+          "paragraphs": [
+            "Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, and Urza: We wanted to be very careful with the legendary creatures we hit, as it essentially knocks them out of Brackets 1 and 2. Additionally, your commander is the one thing you know before playing the game, so it gives you an easy way to say, \"Hey, I don't want to play against that commander.\" However, after a lot of discussion, we felt like these six were almost never used fairly when played as commanders. I've never seen the fun, enjoyable-for-everybody Grand Arbiter deck out there in the wild. There might be one person out there who has it, and to that person, feel free to try and convince the table—as mentioned earlier, Rule Zero still very much applies. But generally, these are commanders that have a certain pedigree of appearance and that most players don't want to play against at, say, Bracket 2. This does apply to the rest of your deck as well—while these cards can be a lot better within your 99, we didn't want an additional list distinguishing cards that are only Game Changers when used as commanders. But if you have any feedback on that, you can let us know!"
+          ]
+        }
+      ]
     }
   }
 }

@@ -54,6 +54,22 @@ function findSchedule(wizardsArticles) {
   return { source: null, dates: [] };
 }
 
+/** Cards a paragraph opens with, when it starts "Card A, Card B and Card C: …". */
+function leadingCards(p) {
+  if (!p.cards?.length) return [];
+  const colon = p.text.indexOf(': ');
+  if (colon < 0) return [];
+  let rest = p.text.slice(0, colon);
+  const hits = [];
+  for (const name of [...p.cards].sort((x, y) => y.length - x.length)) {
+    if (rest.includes(name)) {
+      hits.push(name);
+      rest = rest.split(name).join(' ');
+    }
+  }
+  return hits.length && /^[\s,;&/+]*(?:and[\s,;&/+]*)*$/i.test(rest) ? hits : [];
+}
+
 async function main() {
   const wizardsArticles = await loadArticles();
   const cards = await readJson(join(DATA, 'scryfall', 'cards.json'));
@@ -62,10 +78,17 @@ async function main() {
 
   // Exact name, then a double-faced card's front face, then a match that
   // ignores punctuation and case ("Emrakul, the Aeon's Torn" is printed
-  // "Emrakul, the Aeons Torn").
+  // "Emrakul, the Aeons Torn"), then a legend's short name ("Kinnan" for
+  // "Kinnan, Bonder Prodigy") when exactly one stored card has it.
   const loose = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
   const looseIndex = new Map(Object.keys(cards).map((n) => [loose(n), n]));
-  const resolve = (name) => (cards[name] ? name : lists.aliases[name] ?? looseIndex.get(loose(name)) ?? null);
+  const shortNames = new Map();
+  for (const n of Object.keys(cards)) {
+    const short = n.match(/^([^,]+),/)?.[1];
+    if (short) shortNames.set(short, shortNames.has(short) ? null : n);
+  }
+  const resolve = (name) =>
+    cards[name] ? name : lists.aliases[name] ?? looseIndex.get(loose(name)) ?? shortNames.get(name) ?? null;
   const unresolved = new Set();
   const nameOf = (raw) => {
     const n = resolve(raw);
@@ -129,10 +152,23 @@ async function main() {
         (reasoning[nameOf(raw)] ??= []).push({ ...ref(a), kind: a.kind, heading: s.heading, paragraphs: s.paragraphs.map((p) => p.text) });
       }
     }
+    // "Card A, Card B, and Card C: why…" explains each card it opens with, however
+    // many it names (the Brackets beta grouped its Game Changers this way).
+    for (const sec of a.sections) {
+      if (sec.perCard) continue;
+      for (const p of sec.paragraphs) {
+        const lead = leadingCards(p);
+        for (const name of lead)
+          (reasoning[nameOf(name)] ??= []).push({ ...ref(a), kind: a.kind, heading: sec.heading ?? a.title, paragraphs: [p.text] });
+      }
+    }
     // A changed card with no section of its own (e.g. Farewell, discussed under a
     // general "Game Changers" heading): use the paragraphs that talk about it.
     // Bare list items and paragraphs that only list many names are skipped.
-    const covered = new Set(a.sections.filter((s) => s.perCard).flatMap((s) => s.cards.map(nameOf)));
+    const covered = new Set([
+      ...a.sections.filter((s) => s.perCard).flatMap((s) => s.cards.map(nameOf)),
+      ...a.sections.flatMap((s) => (s.perCard ? [] : s.paragraphs.flatMap(leadingCards))).map(nameOf),
+    ]);
     for (const c of changes) {
       if (covered.has(c.card)) continue;
       for (const sec of a.sections) {
