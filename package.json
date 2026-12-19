@@ -1,0 +1,23 @@
+{
+  "name": "commanderlog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Central hub for Commander/EDH ban list, Game Changers and announcement history.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scrape": "node scripts/scrape-wizards.js",
+    "scrape:rc": "node scripts/scrape-rc.js",
+    "scryfall": "node scripts/sync-scryfall.js",
+    "build": "node scripts/build-data.js",
+    "serve": "node scripts/serve.js",
+    "serve:lan": "node scripts/serve.js --lan",
+    "update": "node scripts/scrape-wizards.js && node scripts/scrape-format.js && node scripts/sync-scryfall.js && node scripts/build-data.js",
+    "scrape:format": "node scripts/scrape-format.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

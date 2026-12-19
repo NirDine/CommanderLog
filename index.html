@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Commander (EDH) banned list and Game Changers, with every change and the reasoning behind it.">
+  <title>CommanderLog – Commander banned list and Game Changers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="js/boot.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Open+Sans:wght@400;600;700&display=optional">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mana-font@1.18.0/css/mana.min.css" integrity="sha384-Po2CHm++OCgaVvlpyZBUcFD3EXoL8+xT0i98ZY8rAaZqrJtKCZjpEhhaZ9Wgct75" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/structure.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0e1013">
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/home.js"></script>
+</head>
+<body>
+  <div id="progress"></div>
+  <div class="content-wrapper">
+    <header class="navbar"></header>
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Everything that changes in <span class="color-effect">Commander</span></h1>
+          <h5>The banned list, the Game Changers, and why each card is there.</h5>
+          <p>Every Commander banned list and Brackets announcement from Wizards of the Coast, gathered in one place and checked against Scryfall. Look up a card to see when it changed and what Wizards said about it.</p>
+          <div class="hero-cta">
+            <a href="banned.html" class="primary-button">See the banned list</a>
+            <a href="game-changers.html" class="secondary-link">Browse Game Changers →</a>
+          </div>
+        </div>
+        <div class="hero-showcase" id="showcase">
+          <div class="showcase-cards"></div>
+          <p class="showcase-caption"></p>
+        </div>
+      </section>
+
+      <section class="glance-section" aria-label="At a glance">
+        <div class="glance element">
+          <div class="glance-cell countdown" id="countdown">
+            <div class="cd-main">
+              <span class="glance-label countdown-label">Next scheduled update</span>
+              <strong class="glance-value countdown-clock" role="timer" aria-live="off">
+                <span><b data-unit="d">–</b><small>days</small></span>
+                <span><b data-unit="h">–</b><small>hours</small></span>
+                <span><b data-unit="m">–</b><small>min</small></span>
+                <span><b data-unit="s">–</b><small>sec</small></span>
+              </strong>
+              <span class="countdown-when">&nbsp;</span>
+            </div>
+            <div class="cd-schedule">
+              <div class="cd-schedule-head">
+                <span class="glance-label">Update schedule</span>
+                <a class="countdown-source" target="_blank" rel="noopener"></a>
+              </div>
+              <ol class="cd-track"></ol>
+            </div>
+          </div>
+          <a class="glance-cell" href="banned.html">
+            <span class="glance-label">Banned cards</span>
+            <strong class="glance-value" data-stat="banned">–</strong>
+            <span class="glance-sub">See the list →</span>
+          </a>
+          <a class="glance-cell" href="game-changers.html">
+            <span class="glance-label">Game Changers</span>
+            <strong class="glance-value" data-stat="gc">–</strong>
+            <span class="glance-sub">See the list →</span>
+          </a>
+          <a class="glance-cell" href="announcements.html">
+            <span class="glance-label">Latest announcement</span>
+            <strong class="glance-value glance-date" data-stat="last">–</strong>
+            <span class="glance-sub">Read the announcements →</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="latest">
+        <div class="part-heading">
+          <h2>Latest changes</h2>
+          <h5>From the most recent announcements.</h5>
+        </div>
+        <div class="latest element" id="latest-body"><p class="muted loading-slot">Loading…</p></div>
+      </section>
+
+      <section>
+        <div class="part-heading">
+          <h2>What's here</h2>
+        </div>
+        <div class="cardHolder">
+          <a class="card element" href="banned.html">
+            <h4>Banned list</h4>
+            <p>Every card you can't play in Commander, with the announcement and reasoning where Wizards published one.</p>
+            <span class="arrow-link">Open the banned list →</span>
+          </a>
+          <a class="card element" href="game-changers.html">
+            <h4>Game Changers</h4>
+            <p>The cards that push a deck into a higher bracket, when they joined the list, and why.</p>
+            <span class="arrow-link">Open Game Changers →</span>
+          </a>
+          <a class="card element" href="brackets.html">
+            <h4>Brackets</h4>
+            <p>The five Commander Brackets side by side: what each one expects and how many Game Changers it allows.</p>
+            <span class="arrow-link">Compare the brackets →</span>
+          </a>
+          <a class="card element" href="timeline.html">
+            <h4>Timeline</h4>
+            <p>Every ban, unban and Game Changer change as cards on a timeline, back to the Rules Committee era.</p>
+            <span class="arrow-link">Open the timeline →</span>
+          </a>
+          <a class="card element" href="announcements.html">
+            <h4>Announcements</h4>
+            <p>Every Commander banned list and Brackets announcement, with what changed and the reasoning given.</p>
+            <span class="arrow-link">Read the announcements →</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="faq-section" id="faq">
+        <div class="part-heading">
+          <h2>F.A.Q.</h2>
+          <h5>Because questions need answers.</h5>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </section>
+
+      <div class="footer element" id="footer"></div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,480 @@
+{
+  "slug": "commander-banned-and-restricted-december-14-2026",
+  "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026",
+  "kind": "banlist",
+  "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+  "date": "2026-12-14",
+  "parserVersion": 4,
+  "changes": [
+    {
+      "card": "Griselbrand",
+      "action": "unbanned",
+      "source": "summary"
+    },
+    {
+      "card": "Sylvan Primordial",
+      "action": "unbanned",
+      "source": "summary"
+    }
+  ],
+  "gameChangerSnapshot": null,
+  "mentionedCards": [
+    "Griselbrand",
+    "Sylvan Primordial",
+    "Deadeye Navigator",
+    "Etali, Primal Conqueror",
+    "Hullbreaker Horror",
+    "Old Gnawbone",
+    "Nyxbloom Ancient",
+    "Craterhoof Behemoth",
+    "Sway of the Stars",
+    "Dark Ritual",
+    "Cabal Ritual",
+    "Tinker",
+    "Entomb",
+    "Iona, Shield of Emeria",
+    "Sundering Titan",
+    "Jeweled Lotus",
+    "Black Lotus",
+    "Rhystic Study",
+    "Dack Fayden, Helping Hand",
+    "Radiant Solar",
+    "Hashaton, Scarab's Fist",
+    "Lion's Eye Diamond"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "level": 1,
+      "parent": null,
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Announcement date: December 14, 2026",
+          "cards": []
+        },
+        {
+          "text": "Commander",
+          "cards": []
+        },
+        {
+          "text": "Griselbrand is unbanned. Sylvan Primordial is unbanned.",
+          "cards": [
+            "Griselbrand",
+            "Sylvan Primordial"
+          ]
+        },
+        {
+          "text": "Effective date: December 14, 2026",
+          "cards": []
+        },
+        {
+          "text": "View the lists of all banned and restricted cards by format.",
+          "cards": []
+        },
+        {
+          "text": "Hello, everybody! This is Gavin Verhey on behalf of the Commander Format Panel. There's a lot going on today with Commander—starting with the two cards sitting right above here.",
+          "cards": []
+        },
+        {
+          "text": "First, in addition to these unbans, I want to mention there's more going on today with some tweaks to Commander Brackets and Game Changers. You can read about all of that in our other article, and I encourage you to do so. This article will focus solely on these unbans and a handful of other cards that have been mentioned around the ban list, but there's a lot in that other article worth checking out. If nothing else, you'll want to keep in mind the four dates we'll be checking in on Commander for next year.",
+          "cards": []
+        },
+        {
+          "text": "These unbans were reached after considerable discussion and thought from both the format panel and Commander Design team at Wizards. The Commander Summit we held a couple of months ago was great for crystallizing some of these discussions in person and aligning people on what we wanted to do here.",
+          "cards": []
+        },
+        {
+          "text": "Additionally, I like it when we can back up decisions with data. While data on Commander can be difficult to obtain because it has the largest player base with so many different kinds of players and so much of the play happens at home as opposed to being tracked somewhere, there are still things to learn, and we want to try to get what we can to assist directionally with our decisions. One of the things we did this year was tap into Wizards of the Coast's User Insights team. (A big thanks to them for their help!) We asked them to survey players from all over and many different slices of Commander play about some cards to see how they would feel about banning or unbanning them, trying to get a wide cross-section of Magic's player base. You'll see me reference this data throughout today's article as well.",
+          "cards": []
+        },
+        {
+          "text": "Let's talk about today's two unbans.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Unbanned: Sylvan Primordial",
+      "level": 2,
+      "parent": null,
+      "cards": [
+        "Sylvan Primordial"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "Released in Gatecrash in 2013, the Primordial met a ban a year later in 2014. At the time, it was an extremely strong top-end card and blink piece. If cheated into play early, Sylvan Primordial could completely dominate a game, putting you up three lands while blowing up three of your opponents'. Blinking this even once was a ton of value, and Deadeye Navigator was an extremely popular card that combined with this card in problematic ways. (At the time, Deadeye was often a card mentioned in ban discussions.)",
+          "cards": [
+            "Sylvan Primordial",
+            "Deadeye Navigator"
+          ]
+        },
+        {
+          "text": "A lot has happened in twelve years.",
+          "cards": []
+        },
+        {
+          "text": "The power of seven-drops and reanimation targets is substantially greater than it once was. There's a lot of competition for that space. Primordial certainly isn't weak to cast. But is it stronger than Etali, Primal Conqueror; Hullbreaker Horror; Old Gnawbone; Nyxbloom Ancient; or Craterhoof Behemoth? In some cases, like if you're getting it down early or blinking it a bunch, the answer could be yes. But there are plenty of cards costing six or more mana that, if you repeatedly blink them, will send you to the moon on value and cause your opponents strife. A lot has to go right for you to get Sylvan Primordial onto the battlefield early and continue blinking it to keep your opponents from using spells.",
+          "cards": [
+            "Etali, Primal Conqueror",
+            "Hullbreaker Horror",
+            "Old Gnawbone",
+            "Nyxbloom Ancient",
+            "Craterhoof Behemoth",
+            "Sylvan Primordial"
+          ]
+        },
+        {
+          "text": "At the same time, the format could use more ways to deal with noncreature permanents than ever. There are plenty of strong artifacts, enchantments, and nonbasic lands that could use answers in the form of incidental removal. A fairly cast Sylvan Primordial actually sounds like a positive for a decent number of Commander games … and it's a lot of fun to cast fairly! You get to ramp a bunch, get a big creature, and blow up a number of problematic artifacts and enchantments. That's well within the range of acceptable, and the kind of fun and splashy swing that is enjoyable in Commander.",
+          "cards": [
+            "Sylvan Primordial"
+          ]
+        },
+        {
+          "text": "Additionally, while brackets are still finding their shape and not everybody uses them, we do believe that this card will end up strongest in lower brackets. In Bracket 2, it's disallowed as a Game Changer; in Bracket 3, playing this as one of your Game Changers is a real cost. You have to really mean it if you're choosing this card over strong tutors or disruption.",
+          "cards": []
+        },
+        {
+          "text": "In our research study, just under 75% of people would be happy or neutral about this card being unbanned. Now, it's fair to say that a lot of those players have probably never cast a Sylvan Primordial, but I still think it's useful to look at the player reaction here and feel good about trying this unban.",
+          "cards": [
+            "Sylvan Primordial"
+          ]
+        },
+        {
+          "text": "Now, I want to be clear: Unlike some other unbanned cards (I'm looking at you, Sway of the Stars), we expect this card to get played. It is still a creature that puts you up three lands and sets all of your opponents back. Absolutely. Some people will blink it and cheat it into play, and it can be powerful.",
+          "cards": [
+            "Sway of the Stars"
+          ]
+        },
+        {
+          "text": "But a lot of cards can be powerful when that's what you're doing. And when it comes to banned cards in Commander, this card is simply not at the power or unfun play pattern threshold of many of the other cards on the banned list and has fair casts that are actively a net good for the game in many cases. And that's why we're taking it off the banned list today.",
+          "cards": []
+        },
+        {
+          "text": "Many of you may have anticipated Sylvan Primordial—it's been talked about as a possibility in the community for a while, and I saw it on a lot of speculation threads. But the second one may come as more of a surprise.",
+          "cards": [
+            "Sylvan Primordial"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Unbanned: Griselbrand",
+      "level": 2,
+      "parent": null,
+      "cards": [
+        "Griselbrand"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "Griselbrand was printed in May 2012, and immediately people began building quite powerful decks with it. Some tried putting it in the command zone and turboing into it with effects like Dark Ritual and Cabal Ritual, while others grabbed their Entombs and prepared to reanimate it. (Not unlike what competitive 60-card players began to do!) It was banned just one month later, in June of the same year, after seeing many of those decks play out, making it one of the fastest bans in Commander history.",
+          "cards": [
+            "Griselbrand",
+            "Dark Ritual",
+            "Cabal Ritual"
+          ]
+        },
+        {
+          "text": "And the reason why is simple: Commander is a 40-life format, meaning paying something like 21 life to draw 21 cards is just a routine move. Because you have a higher life total and the games take longer, it creates a situation Griselbrand can really thrive in. A resolved Griselbrand has been, and continues to be, extremely powerful.",
+          "cards": [
+            "Griselbrand"
+          ]
+        },
+        {
+          "text": "So why are we unbanning it today?",
+          "cards": []
+        },
+        {
+          "text": "We started talking about this card back in last year's summit. People took a year to think on it and reflect, and when approaching this year's summit, after a lot of conversations with people and even broaching the topic with the community earlier this year, the majority of the panel really had come around on unbanning it.",
+          "cards": []
+        },
+        {
+          "text": "We'll acknowledge: Unbanning Griselbrand is our riskiest unban so far. The card is immensely powerful with a lot of history, and we wouldn't be surprised if it saw a good amount of play at every level where it's available. We can imagine a situation where we look back at this and find this call questionable.",
+          "cards": [
+            "Griselbrand"
+          ]
+        },
+        {
+          "text": "However, sometimes you have to take risks when there is reward. I want us to be willing to take risks where there is a good reward on the other side. And there's no mistaking the reward: Griselbrand is beloved and a lot of fun.",
+          "cards": [
+            "Griselbrand"
+          ]
+        },
+        {
+          "text": "To quote Rachel Weeks during our unban discussions: \"If there's ever been a format to use your eight-drop to pay 14 life and draw 14 cards, Commander's the place.\" The rush of a Griselbrand feels perfectly Commander, and it's so fun to make that deal and draw seven again and again.",
+          "cards": [
+            "Griselbrand"
+          ]
+        },
+        {
+          "text": "Griselbrand is an iconic, beloved Demon that has seen play in practically all formats it's legal in. People pick it in Cube and hope to play it. People love their Eternal reanimator decks and even have fond memories of it in Standard. Letting cards people love to play live on in Commander is a great outcome for them, and while that in and of itself is not an acceptable rationale—a lot of people also love casting Tinker, and we aren't touching that one—it certainly doesn't hurt. Anecdotally, many of us, myself included, have seen people put Griselbrand into their Commander decks and had to tell them to take it out. It's just a card that screams Commander.",
+          "cards": [
+            "Griselbrand",
+            "Tinker"
+          ]
+        },
+        {
+          "text": "But aren't all of the same problems as before still true?",
+          "cards": []
+        },
+        {
+          "text": "Well, a number of things are different.",
+          "cards": []
+        },
+        {
+          "text": "First, life totals get knocked down faster now than ever before. There's a lot of table damage and strong early-game threats that weren't the case fourteen years ago. Griselbrand really needs a solid life cushion when it comes down, and being in your mid-20s when you cast it is a noticeable difference—especially in a format with three opponents who can threaten to remove it or attack and take you down.",
+          "cards": [
+            "Griselbrand"
+          ]
+        },
+        {
+          "text": "Second, Griselbrand is still extremely strong, but the quality of eight-mana cards has gone up tremendously. Griselbrand is still among the strongest, but there is competition and not every black deck will just default to playing Griselbrand.",
+          "cards": [
+            "Griselbrand"
+          ]
+        },
+        {
+          "text": "And third, the existence of brackets does a lot to help here. Not everybody uses brackets, so it can't be assumed to help in every scenario, but by making Griselbrand a Game Changer, it really curbs where and how often it shows up. Additionally, we're making Entomb a Game Changer today (as you can read about in the other Commander article), so if you want to run Entomb and Griselbrand in Bracket 3, that's two of your Game Changers gone right away. If your whole plan is to land Griselbrand and infinite combo somebody and draw your deck, that does not sound like a Bracket 3 deck. Brackets are a good guardrail here, and if we believe in our system, we have to have confidence to try things like this out knowing the system will help. At higher brackets, it's likely this is a feature people are excited to play, not a frustration.",
+          "cards": [
+            "Griselbrand",
+            "Entomb"
+          ]
+        },
+        {
+          "text": "So, we're taking a bigger swing here. Since we talked about it earlier this year, we've heard a lot of people talk about how much they would love to play with this card, and our data on this one also had about 75% of people in favor or neutral on an unban here. We think it's likely that the strongest thing to do with Griselbrand is run it in your 99 as a reanimation target, and I would expect it to see a lot of play as that.",
+          "cards": [
+            "Griselbrand"
+          ]
+        },
+        {
+          "text": "This is one we're very interested in keeping an eye on to see what the reaction is and how it plays out, and we look forward to reading what you all think.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Other Cards",
+      "level": 2,
+      "parent": null,
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Additionally, there are a variety of cards that are hot community topics or cards we brought up earlier this year that we want to circle back on.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Iona, Shield of Emeria",
+      "level": 3,
+      "parent": "Other Cards",
+      "cards": [
+        "Iona, Shield of Emeria"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "We mentioned Iona previously as something that could be unbanned and asked for your feedback. We were pretty close to unbanning this card and wanted your opinion.",
+          "cards": []
+        },
+        {
+          "text": "And I'm glad we did. The reaction to Iona was strongly negative, both in person and on social media and also in our data collection—an overwhelming almost 60% of people did not want Iona unbanned, and another 20% of people were neutral.",
+          "cards": []
+        },
+        {
+          "text": "After talking more and reconsidering, Iona, to me, is a good reminder that we always need to ask the question: \"What's the upside?\" Iona might be totally fine in Commander today, but it will seldom be a fun play experience. With Griselbrand, it's a blast to play and creates a huge rush, and even a fair Sylvan Primordial can be pretty cool and enjoyable as you clean up some permanents and ramp three times. With Iona, even in its most tame version, it shuts down some of your opponents from casting spells.",
+          "cards": [
+            "Griselbrand",
+            "Sylvan Primordial"
+          ]
+        },
+        {
+          "text": "While I'm not sure Iona would be banned today, and I could certainly imagine a world where feedback changes and it comes off, we've decided to cool off on talking about this card for now, and I wouldn't expect it to come off anytime soon.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Sundering Titan",
+      "level": 3,
+      "parent": "Other Cards",
+      "cards": [
+        "Sundering Titan"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "This card has very similar shades of Iona in its discussion, in that it's not the most fun card. I do think there is something large to say about how, in a world of greedy mana bases and the bracket system keeping an eye on land denial, Sundering Titan is more reasonable, though.",
+          "cards": [
+            "Sundering Titan"
+          ]
+        },
+        {
+          "text": "The reaction here was not as negative, but still not a great indicator that we should make a change. In-person anecdotal feedback, I would say, was mostly neutral to no, and our survey reflects that as well, with about 45% of respondents preferring that it remain banned.",
+          "cards": []
+        },
+        {
+          "text": "Sundering Titan is a card I think we'll continue to talk about some and look at, and I could imagine it coming off, especially as the brackets firm up and grow in adoption, but there's no huge rush to do so. And if you're a fan of Sundering Titan, please definitely share your thoughts with us.",
+          "cards": [
+            "Sundering Titan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Jeweled Lotus",
+      "level": 3,
+      "parent": "Other Cards",
+      "cards": [
+        "Jeweled Lotus"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "No card is more of a hot topic each time we get close to a banned and restricted cycle than Jeweled Lotus. So, I wanted to provide some transparency and clarity here. As probably the marquee card banned in the 2024 update, which culminated in community backlash and the format being handed to Wizards, it is a card with a lot of feelings around it and is very polarizing. I think a lot of people tend to believe \"the majority\" feels it should be clearly banned or clearly unbanned. Just to help dispel that, in that recent survey, most cards ended up with a lot of votes in the middle somewhere. By contrast, on a five-point scale, Jeweled Lotus had a very high concentration of fives and ones, in a way unlike any other card we mentioned. It really goes to show how strongly held the opinions on this card are.",
+          "cards": [
+            "Jeweled Lotus"
+          ]
+        },
+        {
+          "text": "Here is what we've discussed around the card. The card creates some highly problematic play patterns: It turbos out four- and five-mana commanders extremely early and can warp the game. It's certainly not an effect we want to print more of, and we've even called out fast mana as one of the top differentiators of warping games. We also recognize that, not unlike Griselbrand, it's an extremely fun rush to play. It's Black Lotus! We are doing a lot of work to call out fast mana and shape that in our bracket system, and how bracket adoption continues and how well our fast-mana gating works will help us understand whether there are appropriate guardrails to bring this card back. It's the kind of thing we'd want to feel very confident in, especially given all the strong feelings around this card.",
+          "cards": [
+            "Griselbrand",
+            "Black Lotus"
+          ]
+        },
+        {
+          "text": "What we do want to avoid is making it a hot topic every banned and restricted cycle like it is right now. So, I'll tell you outright that we will not talk about Jeweled Lotus again until our October 4 update of next year. (More on those updates in our other article today.) To be clear, I am not saying that we are planning to unban it at that time, but we'll check in on it then given how these bracket changes have gone over. Hopefully that can put the attention in other places until then and avoid the same cycle of seeing a bunch of new Jeweled Lotus content and speculation every few months.",
+          "cards": [
+            "Jeweled Lotus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rhystic Study",
+      "level": 3,
+      "parent": "Other Cards",
+      "cards": [
+        "Rhystic Study"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "If there is one card that can outshine Jeweled Lotus in volume of discussion, it's Rhystic Study. This card has been a hot topic in Commander for ages and has only been amplified at the top level by its warping role in cEDH.",
+          "cards": [
+            "Jeweled Lotus",
+            "Rhystic Study"
+          ]
+        },
+        {
+          "text": "When it comes to the threshold to ban a card in Commander, it must be extremely high and clear—especially for an entrenched, iconic card. Rhystic Study has many fans and people who enjoy casting it as a cornerstone of Commander. And while it's not everyone's cup of tea, the brackets do a great job helping people sort into games without Rhystic Study if they'd like.",
+          "cards": [
+            "Rhystic Study"
+          ]
+        },
+        {
+          "text": "You might be wondering if people really like Rhystic Study—I know some people have queried that in the past when we've brought that up. In our survey about unbanning cards, we also asked about banning Rhystic Study. And it pretty strongly came down on the side of no, with only about 30% of people feeling like we should ban the card. If you factor in the neutrals, that brings us to just a smidge over 50%. It would take a lot more confidence than that to ban one of the most iconic cards in the entire format.",
+          "cards": [
+            "Rhystic Study"
+          ]
+        },
+        {
+          "text": "You might wonder about cEDH's impact here, as many believe it is a negative to that format. I want to be clear: We're fine making bans focused on cEDH or Bracket 5 play if they have minimal impact on other brackets. (In fact, you'll hear more about that with the next card I want to talk about.) cEDH is a strong and passionate community, but overall a very tiny percentage of all Commander play. So, in the case of a card like Rhystic Study, which has such cachet for casual and social Commander, banning it with an eye toward cEDH is not weighing the player base of the Commander format appropriately.",
+          "cards": [
+            "Rhystic Study"
+          ]
+        },
+        {
+          "text": "If there were two different ban lists—one for social and casual Commander and one for competitive Commander—it would be a different story. However, we have heard time and time again from the majority of the cEDH community that they do not want a split ban list. If that changes or if people have different opinions, I encourage members of the cEDH community to let us know.",
+          "cards": []
+        },
+        {
+          "text": "To help curb the perennial discussion around this card, we want to make it clear that, unless we see a large change in the feedback or data at all levels of Commander to back up a possible ban, we have no plans to ban Rhystic Study at this time or in the near future.",
+          "cards": [
+            "Rhystic Study"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dack Fayden, Helping Hand",
+      "level": 3,
+      "parent": "Other Cards",
+      "cards": [
+        "Dack Fayden, Helping Hand"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "We'd like to take a moment to talk about a newcomer here: Dack Fayden, Helping Hand. This card showed up in Reality Fracture Commander and has immediately made a gigantic impact in cEDH. In conjunction with cards that blink your permanents or Fiend Hunter-style effects, it makes it easy to keep going and get out all of your creatures until eventually killing with something like Radiant Solar. While we knew of some of these strong interactions when we made the card, we certainly didn't expect this to become one of the best things to do in cEDH!",
+          "cards": [
+            "Dack Fayden, Helping Hand",
+            "Radiant Solar"
+          ]
+        },
+        {
+          "text": "It started with Dack in the command zone, and now many decks are \"secret Dack\" decks where they're doing something else and can also find Dack and combo kill your opponents. For example, at a recent event in Japan, a player piloted a Hashaton, Scarab's Fist commander deck that has lines that take away interaction entirely, like casting a split-second spell, using Lion's Eye Diamond to discard your hand, creating a Dack copy with Hashaton, and going through the combo to win the game—all while every other player remains under the restrictions of the split-second spell and can't react. Wild!",
+          "cards": [
+            "Hashaton, Scarab's Fist",
+            "Lion's Eye Diamond"
+          ]
+        },
+        {
+          "text": "In contrast with Rhystic Study, this is exactly the kind of case where we could imagine taking action with an eye toward cEDH. The card is only minimally played in casual and social Commander, and while the splash damage wouldn't be zero, in this case the power of it as a cEDH commander far outweighs the minor play it's receiving in the rest of the format.",
+          "cards": [
+            "Rhystic Study"
+          ]
+        },
+        {
+          "text": "With that said, we don't want to take action on this card yet—we're only a couple of months into the card existing and cEDH is still learning and adapting, and it's possible that the unban of Griselbrand ends up making an impact in the format that could change the metagame more. So, we'll monitor this card and talk plenty with our cEDH experts on the panel. And while it isn't as relevant for cEDH, it's also worth calling out that if nothing else it could also potentially end up as a Game Changer in the future, if we see it becoming a big part of bracketed play.",
+          "cards": [
+            "Griselbrand"
+          ]
+        },
+        {
+          "text": "If it ends up being a reasonable part of the cEDH metagame and helping check that people are playing creature removal, that's fine. If it ends up as a dominant deck in a problematic way, there's no problem on our end with taking action. But we just need to give it more time to play out. In these cases, more often than not, they end up sorting themselves and being an acceptable piece of the metagame, but we're keeping our eye on it.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Heading into 2027",
+      "level": 2,
+      "parent": null,
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Thanks to all of you for your continued feedback on the format. We made these decisions after hearing a lot of what you've shared with us over the past year, and even cards we didn't act on were informed by what you told us. (And there are several cards we didn't discuss today that we talked about as well, often referencing what you've told us.)",
+          "cards": []
+        },
+        {
+          "text": "Commander is a format trying to serve many people, and we recognize that some of you may or may not like these updates, but I hope above all that you can now understand where we're coming from with them.",
+          "cards": []
+        },
+        {
+          "text": "Finally, don't miss our other article from today here, where we tackle other major aspects of Commander discussion.",
+          "cards": []
+        },
+        {
+          "text": "If you have any feedback, I encourage you to share it with us. Feel free to message members on social media or post about this in the official Magic: The Gathering Discord. I know we'll all be reading and watching, and we'll talk with you again (officially) next on March 8. That's shortly after MagicCon: Detroit, where we'll see a lot of today's changes in action, and we look forward to watching tables and hearing from players there.",
+          "cards": []
+        },
+        {
+          "text": "Until then, on behalf of the Commander Format Panel, this is Gavin signing off!",
+          "cards": []
+        },
+        {
+          "text": "Alex HeyerBanditBen WheelerDecoIttetuJosh Lee KwaiLua StardustOlivia Gobert-HicksRachel WeeksRebell LilyTim WilloughbyToby ElliottTomer Abramovici",
+          "cards": []
+        }
+      ]
+    }
+  ],
+  "scrapedAt": "2026-12-19T05:28:30.494Z"
+}

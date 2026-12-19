@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Every Commander banned list and Brackets announcement, with the changes each one made.">
+  <title>Announcements – CommanderLog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="js/boot.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Open+Sans:wght@400;600;700&display=optional">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mana-font@1.18.0/css/mana.min.css" integrity="sha384-Po2CHm++OCgaVvlpyZBUcFD3EXoL8+xT0i98ZY8rAaZqrJtKCZjpEhhaZ9Wgct75" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/structure.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0e1013">
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/announcements.js"></script>
+</head>
+<body>
+  <div id="progress"></div>
+  <div class="content-wrapper">
+    <header class="navbar"></header>
+    <main>
+      <section>
+        <div class="page-heading part-heading">
+          <h1><span class="color-effect">Announcements</span></h1>
+          <p>Every Commander banned list and Brackets update, newest first: from Wizards of the Coast since September 2024, and from the Commander Rules Committee before that. Select a card to see why it changed.</p>
+        </div>
+        <div class="toolbar element">
+          <div class="filters" role="group" aria-label="Filter announcements">
+            <button class="filter" data-kind="all" aria-pressed="true">All</button>
+            <button class="filter" data-kind="banlist" aria-pressed="false">Banned list</button>
+            <button class="filter" data-kind="brackets" aria-pressed="false">Brackets and Game Changers</button>
+            <button class="filter" data-kind="rc" aria-pressed="false">Rules Committee era</button>
+          </div>
+        </div>
+        <div class="timeline" id="timeline"><p class="muted loading-slot">Loading…</p></div>
+      </section>
+      <div class="footer element" id="footer"></div>
+    </main>
+  </div>
+</body>
+</html>

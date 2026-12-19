@@ -1,0 +1,1320 @@
+{
+  "builtAt": "2026-12-19T04:38:31.683Z",
+  "scryfallSyncedAt": "2026-12-19T04:35:22.081Z",
+  "articles": [
+    {
+      "slug": "commander-brackets-beta-update-december-14-2026",
+      "title": "Commander Brackets Beta Update – December 14, 2026",
+      "date": "2026-12-14",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+      "kind": "brackets",
+      "changes": [
+        {
+          "card": "Griselbrand",
+          "action": "added",
+          "source": "sentence"
+        },
+        {
+          "card": "Sylvan Primordial",
+          "action": "added",
+          "source": "sentence"
+        },
+        {
+          "card": "Entomb",
+          "action": "added",
+          "source": "context"
+        },
+        {
+          "card": "Demonic Consultation",
+          "action": "added",
+          "source": "context"
+        },
+        {
+          "card": "Tainted Pact",
+          "action": "added",
+          "source": "context"
+        },
+        {
+          "card": "Displacer Kitten",
+          "action": "added",
+          "source": "context"
+        },
+        {
+          "card": "Mana Drain",
+          "action": "added",
+          "source": "context"
+        },
+        {
+          "card": "Gemstone Caverns",
+          "action": "added",
+          "source": "context"
+        },
+        {
+          "card": "Mox Amber",
+          "action": "added",
+          "source": "context"
+        },
+        {
+          "card": "Mox Opal",
+          "action": "added",
+          "source": "context"
+        },
+        {
+          "card": "Biorhythm",
+          "action": "removed",
+          "source": "context"
+        },
+        {
+          "card": "Coalition Victory",
+          "action": "removed",
+          "source": "context"
+        },
+        {
+          "card": "Consecrated Sphinx",
+          "action": "removed",
+          "source": "context"
+        },
+        {
+          "card": "Panoptic Mirror",
+          "action": "removed",
+          "source": "context"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "commander-banned-and-restricted-december-14-2026",
+      "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+      "date": "2026-12-14",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026",
+      "kind": "banlist",
+      "changes": [
+        {
+          "card": "Griselbrand",
+          "action": "unbanned",
+          "source": "summary"
+        },
+        {
+          "card": "Sylvan Primordial",
+          "action": "unbanned",
+          "source": "summary"
+        }
+      ],
+      "discussed": [
+        "Iona, Shield of Emeria",
+        "Sundering Titan",
+        "Jeweled Lotus",
+        "Rhystic Study",
+        "Dack Fayden, Helping Hand"
+      ]
+    },
+    {
+      "slug": "commander-brackets-beta-update-february-9-2026",
+      "title": "Commander Brackets Beta Update – February 9, 2026",
+      "date": "2026-02-09",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-february-9-2026",
+      "kind": "brackets",
+      "changes": [
+        {
+          "card": "Farewell",
+          "action": "added",
+          "source": "sentence"
+        },
+        {
+          "card": "Biorhythm",
+          "action": "added",
+          "source": "sentence"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "commander-banned-and-restricted-february-9-2026",
+      "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+      "date": "2026-02-09",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-february-9-2026",
+      "kind": "banlist",
+      "changes": [
+        {
+          "card": "Biorhythm",
+          "action": "unbanned",
+          "source": "summary"
+        },
+        {
+          "card": "Lutri, the Spellchaser",
+          "action": "unbanned",
+          "source": "summary"
+        }
+      ],
+      "discussed": [
+        "Sundering Titan",
+        "Iona, Shield of Emeria",
+        "Griselbrand"
+      ]
+    },
+    {
+      "slug": "commander-brackets-beta-update-october-21-2025",
+      "title": "Commander Brackets Beta Update – October 21, 2025",
+      "date": "2025-10-21",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025",
+      "kind": "brackets",
+      "changes": [
+        {
+          "card": "Expropriate",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Jin-Gitaxias, Core Augur",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Sway of the Stars",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Vorinclex, Voice of Hunger",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Kinnan, Bonder Prodigy",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Urza, Lord High Artificer",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Winota, Joiner of Forces",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Yuriko, the Tiger's Shadow",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Deflecting Swat",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Food Chain",
+          "action": "removed",
+          "source": "list"
+        },
+        {
+          "card": "Gifts Ungiven",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Braids, Cabal Minion",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Coalition Victory",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Panoptic Mirror",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Trouble in Pairs",
+          "action": "removed",
+          "source": "snapshot"
+        },
+        {
+          "card": "Trinisphere",
+          "action": "removed",
+          "source": "snapshot"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "commander-brackets-beta-update-april-22-2025",
+      "title": "Commander Brackets Beta Update – April 22, 2025",
+      "date": "2025-04-22",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-april-22-2025",
+      "kind": "brackets",
+      "changes": [
+        {
+          "card": "Teferi's Protection",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Humility",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Narset, Parter of Veils",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Intuition",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Consecrated Sphinx",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Necropotence",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Orcish Bowmasters",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Notion Thief",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Deflecting Swat",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Gamble",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Worldly Tutor",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Crop Rotation",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Seedborn Muse",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Natural Order",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Food Chain",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Aura Shards",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Field of the Dead",
+          "action": "added",
+          "source": "list"
+        },
+        {
+          "card": "Mishra's Workshop",
+          "action": "added",
+          "source": "list"
+        }
+      ],
+      "discussed": [
+        "Force of Will",
+        "Tooth and Nail",
+        "Sol Ring"
+      ]
+    },
+    {
+      "slug": "commander-bans-and-restrictions-april-22-2025",
+      "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+      "date": "2025-04-22",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-bans-and-restrictions-april-22-2025",
+      "kind": "banlist",
+      "changes": [
+        {
+          "card": "Gifts Ungiven",
+          "action": "unbanned",
+          "source": "summary"
+        },
+        {
+          "card": "Sway of the Stars",
+          "action": "unbanned",
+          "source": "summary"
+        },
+        {
+          "card": "Braids, Cabal Minion",
+          "action": "unbanned",
+          "source": "summary"
+        },
+        {
+          "card": "Coalition Victory",
+          "action": "unbanned",
+          "source": "summary"
+        },
+        {
+          "card": "Panoptic Mirror",
+          "action": "unbanned",
+          "source": "summary"
+        }
+      ],
+      "discussed": [
+        "Balance",
+        "Flash",
+        "Griselbrand",
+        "Primeval Titan",
+        "Sylvan Primordial"
+      ]
+    },
+    {
+      "slug": "introducing-commander-brackets-beta",
+      "title": "Introducing Commander Brackets Beta",
+      "date": "2025-02-11",
+      "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta",
+      "kind": "brackets",
+      "changes": [
+        {
+          "card": "Drannith Magistrate",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Enlightened Tutor",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Serra's Sanctum",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Smothering Tithe",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Trouble in Pairs",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Cyclonic Rift",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Expropriate",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Force of Will",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Fierce Guardianship",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Rhystic Study",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Thassa's Oracle",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Urza, Lord High Artificer",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Mystical Tutor",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Jin-Gitaxias, Core Augur",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Bolas's Citadel",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Demonic Tutor",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Imperial Seal",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Opposition Agent",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Tergrid, God of Fright // Tergrid's Lantern",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Vampiric Tutor",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Ad Nauseam",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Jeska's Will",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Gaea's Cradle",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Underworld Breach",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Survival of the Fittest",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Vorinclex, Voice of Hunger",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "The One Ring",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Trinisphere",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Chrome Mox",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Grim Monolith",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Lion's Eye Diamond",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Mox Diamond",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Mana Vault",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Ancient Tomb",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Glacial Chasm",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "The Tabernacle at Pendrell Vale",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Kinnan, Bonder Prodigy",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Yuriko, the Tiger's Shadow",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Winota, Joiner of Forces",
+          "action": "added",
+          "source": "snapshot"
+        },
+        {
+          "card": "Grand Arbiter Augustin IV",
+          "action": "added",
+          "source": "snapshot"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "commander-banned-and-restricted-announcement-september-23-2024",
+      "title": "Commander Banned and Restricted Announcement – September 23, 2024",
+      "date": "2024-09-23",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-announcement-september-23-2024",
+      "kind": "banlist",
+      "changes": [
+        {
+          "card": "Dockside Extortionist",
+          "action": "banned",
+          "source": "summary"
+        },
+        {
+          "card": "Jeweled Lotus",
+          "action": "banned",
+          "source": "summary"
+        },
+        {
+          "card": "Mana Crypt",
+          "action": "banned",
+          "source": "summary"
+        },
+        {
+          "card": "Nadu, Winged Wisdom",
+          "action": "banned",
+          "source": "summary"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-september-2021-quarterly-update",
+      "title": "September 2021 Quarterly Update",
+      "date": "2021-09-13",
+      "url": "https://mtgcommander.net/index.php/2021/09/13/september-2021-quarterly-update/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Golos, Tireless Pilgrim",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-july-2021-update",
+      "title": "July 2021 Update",
+      "date": "2021-07-12",
+      "url": "https://mtgcommander.net/index.php/2021/07/12/july-2021-update/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Hullbreacher",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-rc-statement-on-wizards-removal-of-inappropriate-cards",
+      "title": "RC statement on Wizards’ removal of inappropriate cards",
+      "date": "2020-06-14",
+      "url": "https://mtgcommander.net/index.php/2020/06/14/rc-statement-on-wizards-removal-of-inappropriate-cards/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Cleanse",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Crusade",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Imprison",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Invoke Prejudice",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Jihad",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Pradesh Gypsies",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Stone-Throwing Devils",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-april-2020-rules-update",
+      "title": "April 2020 Rules Update",
+      "date": "2020-04-20",
+      "url": "https://mtgcommander.net/index.php/2020/04/20/april-2020-rules-update/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Flash",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Lutri, the Spellchaser",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "commander-banned-list-and-philosophy-update-2019-07-08",
+      "title": "Commander Banned List and Philosophy Update",
+      "date": "2019-07-09",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-banned-list-and-philosophy-update-2019-07-08",
+      "kind": "banlist",
+      "changes": [],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2019-07",
+      "title": "Rules Committee banned list update – July 2019",
+      "date": "2019-07",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Iona, Shield of Emeria",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Paradox Engine",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2017-04",
+      "title": "Rules Committee banned list update – April 2017",
+      "date": "2017-04",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Leovold, Emissary of Trest",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2016-01",
+      "title": "Rules Committee banned list update – January 2016",
+      "date": "2016-01",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Prophet of Kruphix",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2014-09",
+      "title": "Rules Committee banned list update – September 2014",
+      "date": "2014-09",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Erayo, Soratami Ascendant // Erayo's Essence",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Rofellos, Llanowar Emissary",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2014-02",
+      "title": "Rules Committee banned list update – February 2014",
+      "date": "2014-02",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Sylvan Primordial",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2013-04",
+      "title": "Rules Committee banned list update – April 2013",
+      "date": "2013-04",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Trade Secrets",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2012-09",
+      "title": "Rules Committee banned list update – September 2012",
+      "date": "2012-09",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Primeval Titan",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2012-06",
+      "title": "Rules Committee banned list update – June 2012",
+      "date": "2012-06",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Griselbrand",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Sundering Titan",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2011-09",
+      "title": "Rules Committee banned list update – September 2011",
+      "date": "2011-09",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Shahrazad",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2010-12",
+      "title": "Rules Committee banned list update – December 2010",
+      "date": "2010-12",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Emrakul, the Aeons Torn",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2010-06",
+      "title": "Rules Committee banned list update – June 2010",
+      "date": "2010-06",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Channel",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Tolarian Academy",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2009-06",
+      "title": "Rules Committee banned list update – June 2009",
+      "date": "2009-06",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Fastbond",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Braids, Cabal Minion",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Gifts Ungiven",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2009-03",
+      "title": "Rules Committee banned list update – March 2009",
+      "date": "2009-03",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Tinker",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2008-12",
+      "title": "Rules Committee banned list update – December 2008",
+      "date": "2008-12",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Time Vault",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2008-09",
+      "title": "Rules Committee banned list update – September 2008",
+      "date": "2008-09",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Karakas",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2008-06",
+      "title": "Rules Committee banned list update – June 2008",
+      "date": "2008-06",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Limited Resources",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2008-02",
+      "title": "Rules Committee banned list update – February 2008",
+      "date": "2008-02",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Recurring Nightmare",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2007-03",
+      "title": "Rules Committee banned list update – March 2007",
+      "date": "2007-03",
+      "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Coalition Victory",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2006-05",
+      "title": "Rules Committee banned list update – May 2006",
+      "date": "2006-05",
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Yawgmoth's Bargain",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-2005",
+      "title": "Rules Committee banned list update – 2005",
+      "date": "2005",
+      "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Panoptic Mirror",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    },
+    {
+      "slug": "rc-undated",
+      "title": "Early Rules Committee bans (date not recorded)",
+      "date": null,
+      "url": "https://mtgcommander.net/index.php/banned-list/",
+      "kind": "rc",
+      "changes": [
+        {
+          "card": "Ancestral Recall",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Balance",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Black Lotus",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Chaos Orb",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Falling Star",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Library of Alexandria",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Mox Emerald",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Mox Jet",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Mox Pearl",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Mox Ruby",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Mox Sapphire",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Time Walk",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Upheaval",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Biorhythm",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Sway of the Stars",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Amulet of Quoz",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Bronze Tablet",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Contract from Below",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Darkpact",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Demonic Attorney",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Jeweled Bird",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Rebirth",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Tempest Efreet",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Timmerian Fiends",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Adriana's Valor",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Advantageous Proclamation",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Assemble the Rank and Vile",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Backup Plan",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Brago's Favor",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Double Stroke",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Echoing Boon",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Emissary's Ploy",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Hired Heist",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Hold the Perimeter",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Hymn of the Wilds",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Immediate Action",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Incendiary Dissent",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Iterative Analysis",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Muzzio's Preparations",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Natural Unity",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Power Play",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Secret Summoning",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Secrets of Paradise",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Sentinel Dispatch",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Sovereign's Realm",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Summoner's Bond",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Unexpected Potential",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Weight Advantage",
+          "action": "banned",
+          "source": "rc"
+        },
+        {
+          "card": "Worldknit",
+          "action": "banned",
+          "source": "rc"
+        }
+      ],
+      "discussed": []
+    }
+  ]
+}

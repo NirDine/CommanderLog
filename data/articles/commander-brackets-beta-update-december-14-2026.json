@@ -1,0 +1,1246 @@
+{
+  "slug": "commander-brackets-beta-update-december-14-2026",
+  "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+  "kind": "brackets",
+  "title": "Commander Brackets Beta Update – December 14, 2026",
+  "date": "2026-12-14",
+  "parserVersion": 4,
+  "changes": [
+    {
+      "card": "Griselbrand",
+      "action": "added",
+      "source": "sentence"
+    },
+    {
+      "card": "Sylvan Primordial",
+      "action": "added",
+      "source": "sentence"
+    },
+    {
+      "card": "Entomb",
+      "action": "added",
+      "source": "context"
+    },
+    {
+      "card": "Demonic Consultation",
+      "action": "added",
+      "source": "context"
+    },
+    {
+      "card": "Tainted Pact",
+      "action": "added",
+      "source": "context"
+    },
+    {
+      "card": "Displacer Kitten",
+      "action": "added",
+      "source": "context"
+    },
+    {
+      "card": "Mana Drain",
+      "action": "added",
+      "source": "context"
+    },
+    {
+      "card": "Gemstone Caverns",
+      "action": "added",
+      "source": "context"
+    },
+    {
+      "card": "Mox Amber",
+      "action": "added",
+      "source": "context"
+    },
+    {
+      "card": "Mox Opal",
+      "action": "added",
+      "source": "context"
+    },
+    {
+      "card": "Biorhythm",
+      "action": "removed",
+      "source": "context"
+    },
+    {
+      "card": "Coalition Victory",
+      "action": "removed",
+      "source": "context"
+    },
+    {
+      "card": "Consecrated Sphinx",
+      "action": "removed",
+      "source": "context"
+    },
+    {
+      "card": "Panoptic Mirror",
+      "action": "removed",
+      "source": "context"
+    }
+  ],
+  "gameChangerSnapshot": null,
+  "mentionedCards": [
+    "Griselbrand",
+    "Sylvan Primordial",
+    "Entomb",
+    "Demonic Tutor",
+    "Demonic Consultation",
+    "Tainted Pact",
+    "Thassa's Oracle",
+    "Displacer Kitten",
+    "Mana Drain",
+    "Mox Opal",
+    "Mox Amber",
+    "Gemstone Caverns",
+    "Chrome Mox",
+    "Biorhythm",
+    "Sway of the Stars",
+    "Coalition Victory",
+    "Consecrated Sphinx",
+    "Bolas's Citadel",
+    "Farewell",
+    "Panoptic Mirror",
+    "Time Warp",
+    "Drannith Magistrate",
+    "Enlightened Tutor",
+    "Humility",
+    "Serra's Sanctum",
+    "Smothering Tithe",
+    "Teferi's Protection",
+    "Cyclonic Rift",
+    "Fierce Guardianship",
+    "Force of Will",
+    "Gifts Ungiven",
+    "Intuition",
+    "Mystical Tutor",
+    "Narset, Parter of Veils",
+    "Rhystic Study",
+    "Ad Nauseam",
+    "Braids, Cabal Minion",
+    "Imperial Seal",
+    "Necropotence",
+    "Opposition Agent",
+    "Orcish Bowmasters",
+    "Tergrid, God of Fright",
+    "Vampiric Tutor",
+    "Gamble",
+    "Jeska's Will",
+    "Underworld Breach",
+    "Crop Rotation",
+    "Gaea's Cradle",
+    "Natural Order",
+    "Seedborn Muse",
+    "Survival of the Fittest",
+    "Worldly Tutor",
+    "Aura Shards",
+    "Grand Arbiter Augustin IV",
+    "Notion Thief",
+    "Ancient Tomb",
+    "Field of the Dead",
+    "Glacial Chasm",
+    "Grim Monolith",
+    "Lion's Eye Diamond",
+    "Mana Vault",
+    "Mishra's Workshop",
+    "Mox Diamond",
+    "The One Ring",
+    "The Tabernacle at Pendrell Vale",
+    "Ral Zarek",
+    "Twincast",
+    "Sol Ring"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "level": 1,
+      "parent": null,
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Hello, everybody! This is Gavin Verhey on behalf of the Commander Format Panel.",
+          "cards": []
+        },
+        {
+          "text": "It's been a little while since we last talked. We've been watching a lot of different aspects of the format, getting data, and discussing this year, and today we have a lot to roll out.",
+          "cards": []
+        },
+        {
+          "text": "The big news is that we are unbanning two cards, Griselbrand and Sylvan Primordial—and you can read the article about those unbans for more information. But we're also making a number of tweaks to how the brackets work based on your feedback and our data and discussion.",
+          "cards": [
+            "Griselbrand",
+            "Sylvan Primordial"
+          ]
+        },
+        {
+          "text": "Let's first get into what we've been seeing and what we're trying to address today, then we'll walk through the changes.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "State of Brackets",
+      "level": 2,
+      "parent": null,
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Earlier this year, the Commander Format Panel met for a Commander Summit at Wizards of the Coast headquarters in Seattle. It was a great three days of providing feedback, talking over hot issues, and giving presentations to one another. But brackets and refining the bracket system were among the hottest topics on everyone's minds.",
+          "cards": []
+        },
+        {
+          "text": "Here's the gist.",
+          "cards": []
+        },
+        {
+          "text": "In general, brackets are really working! For something that came into effect just last year, the adoption has been great. From some surveys we've run at Wizards, 69% of Commander players are engaging with the bracket system and using it to regularly help match up their games. This is excellent and is doing a lot of work toward providing better pregame conversation tools. One of our largest goals here was to give people more language to guide pregame conversations, and even if they don't use brackets exactly, terms like Game Changers have still been helpful in creating those discussions. We want to do more of that.",
+          "cards": []
+        },
+        {
+          "text": "Something being adopted at this level in such a short time, when it's been one of the largest challenges Commander has faced for years, is really impressive and useful. It doesn't mean that we can assume every Commander game uses brackets (which was never the goal) or that players make all decisions based on them, but it's a huge step in creating a shared framework. I want to give a huge thank-you to the Commander Format Panel for their work on refining these.",
+          "cards": []
+        },
+        {
+          "text": "Directionally, the five brackets have been good for getting people sorted. If we kept this same system forever, it would still be useful and good. However, despite the above, there are still several pain points we hear repeatedly. I'd say the four major ones are:",
+          "cards": []
+        },
+        {
+          "text": "One: Bracket 3 is too broad.",
+          "cards": []
+        },
+        {
+          "text": "This is one of the overwhelmingly consistent notes. Right now, a lot of decks drift into Bracket 3. Our hope with some prior changes was to pull people a bit more into Bracket 2, and while that's helped some, it hasn't been enough. While it's nowhere near as bad as the old \"my deck is a 7,\" it is still consistently the default, so we should try to tweak it a little. A lot of people have started to use nomenclature like \"high threes\" or \"Bracket 3.5,\" which tells me that this is something we need to work on.",
+          "cards": []
+        },
+        {
+          "text": "Two: Brackets 4 and 5 are too similar.",
+          "cards": []
+        },
+        {
+          "text": "Brackets 4 and 5 are only distinguished right now by metagame. This is sensible, and cEDH is an important part of the Commander ecosystem. However, it's not clear it needs its own dedicated bracket, especially when cEDH players are already excellent at self-identifying and finding games. This has led to plenty of confusion around the difference between Brackets 4 and 5, which we want to help clarify.",
+          "cards": []
+        },
+        {
+          "text": "Three: Specifics like \"chaining extra turns\" and \"no two-card combos before turn six\" lack clarity.",
+          "cards": []
+        },
+        {
+          "text": "There are so many constant questions about these and what they mean, and about the intent behind them. While a lot of them are corner cases, Commander is also a format full of corner cases! We'd like to help clarify some of those and make it clearer.",
+          "cards": []
+        },
+        {
+          "text": "Four: Not all Game Changers are made equal!",
+          "cards": []
+        },
+        {
+          "text": "The Game Changers list has a number of cards, but it's certainly fair that some are more powerful than others. While we don't want to move to something like a points system, it's worth trying to identify what some of these power outliers are and maybe crafting something in our matchmaking around that.",
+          "cards": []
+        },
+        {
+          "text": "A lot of the changes we're making today are meant to help with these topics. But before we do, I want to remind everybody of one very important thing: The bracket system will never be able to categorize a deck perfectly. It's a bit of science, a bit of art. There are very powerful decks I can build that follow the rules of Bracket 2, and very silly decks I can build that contain cards you'd only see at Bracket 4.",
+          "cards": []
+        },
+        {
+          "text": "Ultimately, it is on you to use your best judgment to determine what you're building for and where you should play a deck. Don't just compare your deck to the requirements without looking at the associated expectations, and don't just run it through an online tool. Those can be helpful toward guiding you, but making sure what you're trying to do matches up with the philosophy rests on you. It's about what kind of game you expect your deck to create, because in the end it's on all of us to best communicate what kinds of games we want to play with one another.",
+          "cards": []
+        },
+        {
+          "text": "With all of that said, let's get into some of the modifications being made today, starting with some updates to Game Changers!",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Game Changer Updates and Categorization",
+      "level": 2,
+      "parent": null,
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "After watching how the current Game Changers list has played out for most of this year, there are some updates we would like to make. One piece of that is adding and removing cards, and another piece is categorizing them to help talk about them.",
+          "cards": []
+        },
+        {
+          "text": "First, let's get into the changes. We'll start with some additions.",
+          "cards": []
+        },
+        {
+          "text": "Griselbrand and Sylvan Primordial are now on the Game Changers list. It is normal for a card to move to the Game Changers list after it is unbanned. I would be highly surprised if Griselbrand ever left it. Sylvan Primordial could end up falling off (we'll have to see how it turns out), but for now I would expect it to be on the Game Changers list. For more on these unbans, you can read this article.",
+          "cards": [
+            "Griselbrand",
+            "Sylvan Primordial"
+          ]
+        },
+        {
+          "text": "There are eight other additions besides the two unbanned cards. They are as follows:",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Entomb",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [
+        "Entomb"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "Many of the game's strongest tutors are on the Game Changers list. Yes, Entomb tutors into the graveyard, but with all the effects and recursion available, it is fairly routine to make this card close to a Demonic Tutor for one mana. It now sits alongside Griselbrand, meaning that if you want to Entomb for Griselbrand quickly in Bracket 3, it will require two of your Game Changer slots. Entomb is among the game's strongest tutors and deserves a spot as a Game Changer.",
+          "cards": [
+            "Entomb",
+            "Demonic Tutor",
+            "Griselbrand"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Demonic Consultation and Tainted Pact",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [
+        "Demonic Consultation",
+        "Tainted Pact"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "These two go together. Besides being very strong tutors and card selection, these cards are primarily used to combo with Thassa's Oracle. So why touch them if Thassa's Oracle is already a Game Changer, since they probably aren't seeing much Bracket 2 play? Well, we wanted arguably the strongest two-card combo in Commander to take up additional Game Changer slots, especially with the bracket changes we're making to Bracket 4 (more on that later). People weren't really playing these in Bracket 2, but putting them here taxes you a bit more for including them at Bracket 3.",
+          "cards": [
+            "Thassa's Oracle"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Displacer Kitten",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [
+        "Displacer Kitten"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "The chaining of this card not only fuels infinite combos quickly but also creates very repetitive and powerful board states—all while protecting itself and your other permanents. It's not the most fun to play against, and it gets out of hand quickly. This is often a card that demands to be killed on sight … and if someone leaves up a spell to protect it, that makes killing it very difficult. It's strong with any enters effect on any kind of permanent, planeswalkers using their abilities in Magic a second time, and so on. There's very little in Magic like this, and it's exactly the kind of card that means business at a level that indicates you're playing at a higher bracket.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Mana Drain",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [
+        "Mana Drain"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "This has been an on-the-bubble exclusion since the inception of the Game Changers list. We almost had it on, then left it off, and every time since, we have talked about maybe putting it back on. The community has also asked for this many times. After watching it play out, we've decided to put it on the list. It's a card that can create some epic moments, but the huge mana swing tends to really change the game, and its pedigree as a card is immense. We're happy adding this to the list.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Mox Opal, Mox Amber, and Gemstone Caverns",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [
+        "Gemstone Caverns",
+        "Mox Amber",
+        "Mox Opal"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "These are very strong pieces of fast mana, and fast mana really impacts the kind of Commander game you're playing. While not every deck is a Mox Opal deck, in the ones that are, a Mox Opal is not that different from a Mox. Gemstone Caverns in 75% of games is a Chrome Mox. We're adding these due to some other notes around fast mana you'll hear about later.",
+          "cards": [
+            "Mox Opal",
+            "Gemstone Caverns",
+            "Chrome Mox"
+          ]
+        },
+        {
+          "text": "Additionally, here are four cards coming off the list:",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Biorhythm",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [
+        "Biorhythm"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "This was unbanned earlier this year. And not only has it seemed fine and not been put into decks very often, but when it is cast, it has led to some memorable games and swings. The bar for what an eight-mana card can do these days is so high, and this is such a risky card to cast. Additionally, we generally want to focus the Game Changers on cheaper spells: Those are the ones that really change the game early; in the late game, all sorts of powerful spells can define the game. So, not unlike Sway of the Stars before it, we're taking it off the list.",
+          "cards": [
+            "Sway of the Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Coalition Victory",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [
+        "Coalition Victory"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "The concerns with this card being an auto-win and auto-include in five-color decks were many. And while it can come up, and it's not the most satisfying way for a game to end, it requires you to control your five-color commander and resolve an eight-mana sorcery without anybody disrupting it. This is easy enough to interact with and so over the top for the mana value that we don't feel it has a home on this list.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Consecrated Sphinx",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [
+        "Consecrated Sphinx"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "This is an immensely powerful card that can take over the game if unchecked—no doubt about it. The list didn't start with this card on it, but we included it shortly after in a large update that added eighteen cards. Since then, we've acknowledged that we probably added a few too many and have been slowly chipping the more expensive cards off the list—six-mana cards are kind of the point in Commander where strong things at this level can start to happen. We believe Sphinx is strong and toward the upper bound of power, but not necessarily Game Changer worthy. We're going to peel this one back here. It's worth noting that the only two cards over five mana remaining are Bolas's Citadel—extremely powerful and difficult to interact with—and Farewell, likely the strongest (and most game-resetting) board wipe to play against in all of Commander. That's the pedigree a card has to clear to be a six-mana Game Changer, and Consecrated Sphinx is under that bar.",
+          "cards": [
+            "Bolas's Citadel",
+            "Farewell",
+            "Consecrated Sphinx"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Panoptic Mirror",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [
+        "Panoptic Mirror"
+      ],
+      "perCard": true,
+      "paragraphs": [
+        {
+          "text": "We'll start with the clear thing: Yes, you can easily go infinite with this card using a Time Warp effect. But given that's governed by our rules around combos, this card is pretty fun and fair to play with and just put spells on. The scant times we have seen this card in play, it's actually done some pretty cool things. So we're interested in taking it off the list here.",
+          "cards": [
+            "Time Warp"
+          ]
+        },
+        {
+          "text": "Those are all the Game Changer updates for today. We've been trying to keep the number of updates small overall, and this is a little larger than last time, but we've spent a lot of time watching the brackets play out over this year, and these changes are a result of a lot of that.",
+          "cards": []
+        },
+        {
+          "text": "That brings your list of all the Game Changers to the following:",
+          "cards": []
+        },
+        {
+          "text": "Select a symbol to see a card list.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "White",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "White Drannith Magistrate Enlightened Tutor Farewell Humility Serra's Sanctum Smothering Tithe Teferi's Protection",
+          "cards": [
+            "Drannith Magistrate",
+            "Enlightened Tutor",
+            "Farewell",
+            "Humility",
+            "Serra's Sanctum",
+            "Smothering Tithe",
+            "Teferi's Protection"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Blue",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Blue Cyclonic Rift Displacer Kitten Fierce Guardianship Force of Will Gifts Ungiven Intuition Mana Drain Mystical Tutor Narset, Parter of Veils Rhystic Study Thassa's Oracle",
+          "cards": [
+            "Cyclonic Rift",
+            "Displacer Kitten",
+            "Fierce Guardianship",
+            "Force of Will",
+            "Gifts Ungiven",
+            "Intuition",
+            "Mana Drain",
+            "Mystical Tutor",
+            "Narset, Parter of Veils",
+            "Rhystic Study",
+            "Thassa's Oracle"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Black",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Black Ad Nauseam Bolas's Citadel Braids, Cabal Minion Demonic Consultation Demonic Tutor Entomb Griselbrand Imperial Seal Necropotence Opposition Agent Orcish Bowmasters Tainted Pact Tergrid, God of Fright Vampiric Tutor",
+          "cards": [
+            "Ad Nauseam",
+            "Bolas's Citadel",
+            "Braids, Cabal Minion",
+            "Demonic Consultation",
+            "Demonic Tutor",
+            "Entomb",
+            "Griselbrand",
+            "Imperial Seal",
+            "Necropotence",
+            "Opposition Agent",
+            "Orcish Bowmasters",
+            "Tainted Pact",
+            "Tergrid, God of Fright",
+            "Vampiric Tutor"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Red",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Red Gamble Jeska's Will Underworld Breach",
+          "cards": [
+            "Gamble",
+            "Jeska's Will",
+            "Underworld Breach"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Green",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Green Crop Rotation Gaea's Cradle Natural Order Seedborn Muse Survival of the Fittest Sylvan Primordial Worldly Tutor",
+          "cards": [
+            "Crop Rotation",
+            "Gaea's Cradle",
+            "Natural Order",
+            "Seedborn Muse",
+            "Survival of the Fittest",
+            "Sylvan Primordial",
+            "Worldly Tutor"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Multicolor",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Multicolor Aura Shards Grand Arbiter Augustin IV Notion Thief",
+          "cards": [
+            "Aura Shards",
+            "Grand Arbiter Augustin IV",
+            "Notion Thief"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Colorless",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Colorless Ancient Tomb Chrome Mox Field of the Dead Gemstone Caverns Glacial Chasm Grim Monolith Lion's Eye Diamond Mana Vault Mishra's Workshop Mox Amber Mox Diamond Mox Opal The One Ring The Tabernacle at Pendrell Vale",
+          "cards": [
+            "Ancient Tomb",
+            "Chrome Mox",
+            "Field of the Dead",
+            "Gemstone Caverns",
+            "Glacial Chasm",
+            "Grim Monolith",
+            "Lion's Eye Diamond",
+            "Mana Vault",
+            "Mishra's Workshop",
+            "Mox Amber",
+            "Mox Diamond",
+            "Mox Opal",
+            "The One Ring",
+            "The Tabernacle at Pendrell Vale"
+          ]
+        },
+        {
+          "text": "So, what was that about categorization?",
+          "cards": []
+        },
+        {
+          "text": "One huge success of the Commander Brackets system has been providing more nomenclature for people to describe what kind of games they want to play. The Game Changers list, for example, is an excellent way to reference cards. Until now, they've all been sorted by color—which is somewhat helpful when deck building but not really indicative of the reasons they're there.",
+          "cards": []
+        },
+        {
+          "text": "So, we wanted to sort them all into categories of cards so you can talk about them. This will be relevant for a piece of the brackets I'll get into later, and we could also imagine it helping create conversations like \"I'm playing Bracket 3, but no Game Changer tutors, please\" or \"I'm playing a bunch of denial cards—is that all right with you?\" If it has that effect, great! If not, they serve as extra ways you can talk about your cards.",
+          "cards": []
+        },
+        {
+          "text": "The five categories are:",
+          "cards": []
+        },
+        {
+          "text": "Disruption: These either make it difficult to interact with you or make it difficult for others to play their game.",
+          "cards": []
+        },
+        {
+          "text": "Tutors: These cards search your library for one or more cards and increase consistency.",
+          "cards": []
+        },
+        {
+          "text": "Resource Advantage: These give you a tremendous resource advantage, either immediately or snowballing over time.",
+          "cards": []
+        },
+        {
+          "text": "Permanent Fast Mana: These are permanents that accelerate how much mana you have access to.",
+          "cards": []
+        },
+        {
+          "text": "Combo Pieces: These are cards whose primary function is being a part of a combo, often leading to an extreme advantage or ending the game.",
+          "cards": []
+        },
+        {
+          "text": "Click on a category below to see which cards fall into that list.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Disruption Tutors Resource Advantage Permanent Fast Mana Combo Pieces",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": []
+    },
+    {
+      "heading": "Disruption",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Disruption Aura Shards Braids, Cabal Minion Cyclonic Rift Drannith Magistrate Farewell Fierce Guardianship Force of Will Glacial Chasm Grand Arbiter Augustin IV Humility Narset, Parter of Veils Notion Thief Opposition Agent Orcish Bowmasters Teferi's Protection Tergrid, God of Fright The Tabernacle at Pendrell Vale",
+          "cards": [
+            "Aura Shards",
+            "Braids, Cabal Minion",
+            "Cyclonic Rift",
+            "Drannith Magistrate",
+            "Farewell",
+            "Fierce Guardianship",
+            "Force of Will",
+            "Glacial Chasm",
+            "Grand Arbiter Augustin IV",
+            "Humility",
+            "Narset, Parter of Veils",
+            "Notion Thief",
+            "Opposition Agent",
+            "Orcish Bowmasters",
+            "Teferi's Protection",
+            "Tergrid, God of Fright",
+            "The Tabernacle at Pendrell Vale"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Tutors",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Tutors Crop Rotation Demonic Consultation Demonic Tutor Enlightened Tutor Entomb Gamble Gifts Ungiven Imperial Seal Intuition Mystical Tutor Natural Order Survival of the Fittest Tainted Pact Vampiric Tutor Worldly Tutor",
+          "cards": [
+            "Crop Rotation",
+            "Demonic Consultation",
+            "Demonic Tutor",
+            "Enlightened Tutor",
+            "Entomb",
+            "Gamble",
+            "Gifts Ungiven",
+            "Imperial Seal",
+            "Intuition",
+            "Mystical Tutor",
+            "Natural Order",
+            "Survival of the Fittest",
+            "Tainted Pact",
+            "Vampiric Tutor",
+            "Worldly Tutor"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Resource Advantage",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Resource Advantage Bolas's Citadel Field of the Dead Griselbrand Jeska's Will Mana Drain Necropotence Rhystic Study Seedborn Muse Smothering Tithe Sylvan Primordial The One Ring",
+          "cards": [
+            "Bolas's Citadel",
+            "Field of the Dead",
+            "Griselbrand",
+            "Jeska's Will",
+            "Mana Drain",
+            "Necropotence",
+            "Rhystic Study",
+            "Seedborn Muse",
+            "Smothering Tithe",
+            "Sylvan Primordial",
+            "The One Ring"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Permanent Fast Mana",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Permanent Fast Mana Ancient Tomb Chrome Mox Gaea's Cradle Gemstone Caverns Grim Monolith Lion's Eye Diamond Mana Vault Mishra's Workshop Mox Amber Mox Diamond Mox Opal Serra's Sanctum",
+          "cards": [
+            "Ancient Tomb",
+            "Chrome Mox",
+            "Gaea's Cradle",
+            "Gemstone Caverns",
+            "Grim Monolith",
+            "Lion's Eye Diamond",
+            "Mana Vault",
+            "Mishra's Workshop",
+            "Mox Amber",
+            "Mox Diamond",
+            "Mox Opal",
+            "Serra's Sanctum"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Combo Pieces",
+      "level": 3,
+      "parent": "Game Changer Updates and Categorization",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Combo Pieces Ad Nauseam Displacer Kitten Thassa's Oracle Underworld Breach",
+          "cards": [
+            "Ad Nauseam",
+            "Displacer Kitten",
+            "Thassa's Oracle",
+            "Underworld Breach"
+          ]
+        },
+        {
+          "text": "These are the five categories we divided everything into. Not every category is perfect—Tainted Pact is both a tutor and a combo piece, and Teferi's Protection is only partly a disruption card—but this generally categorizes the kinds of effects that go on this list and creates ways for people to talk about them.",
+          "cards": [
+            "Tainted Pact",
+            "Teferi's Protection"
+          ]
+        },
+        {
+          "text": "This is also very relevant for some changes we're making to the bracket system. Let's get into that next.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Bracket Updates",
+      "level": 2,
+      "parent": null,
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "As mentioned at the top, it's clear Bracket 3 is too wide. Today, we have some changes aimed at helping exactly that and moving around what falls into which brackets.",
+          "cards": []
+        },
+        {
+          "text": "Before I get into the literal changes, I want to stress the same thing I always stress here: The brackets are not a list of rules and constraints. They are descriptions of expectations for the average player in each bracket. Of course, there are decks that technically match the card restrictions of Bracket 2 that play at the level of a Bracket 4 deck, and a deck full of Game Changers that plays like a Bracket 2. If your deck is one of the exceptions to the expectations, discuss it with your table before playing. You can read about the philosophy of each bracket here.",
+          "cards": []
+        },
+        {
+          "text": "Here's a way to think about it that I think would serve many players well. Right now, I see a lot of people build their decks then try to figure out what bracket each one is. They want to build the deck and know what it competes with. This leads to a lot of justification and a lot of \"well, here's what the rules said.\"",
+          "cards": []
+        },
+        {
+          "text": "I think more people would be better off figuring out what bracket they want a deck to play in before building it, then building a deck targeted for that bracket. That way the philosophy of the bracket is your guiding light rather than a sorting system you try to drop your deck into later, because brackets are much stronger as directional pillars for different kinds of gameplay than they are as perfect sorters. Something to consider.",
+          "cards": []
+        },
+        {
+          "text": "There are two other new things you'll see here that I want to walk you through before looking at the brackets.",
+          "cards": []
+        },
+        {
+          "text": "The first has to do with extra turns.",
+          "cards": []
+        },
+        {
+          "text": "Previously, we called out chaining extra turns in our brackets. That led to a lot of discussion over what that meant and how it worked. What is chaining an extra turn anyway? What counts? Can I take an extra turn every other turn? And is Ral Zarek not legal because he could theoretically take up to five additional turns even though it's quite unlikely he'll ever ultimate? If you include a Time Warp in your deck and Gonti someone's Twincast and copy it, does that mean you're breaking the rules?",
+          "cards": [
+            "Ral Zarek",
+            "Time Warp",
+            "Twincast"
+          ]
+        },
+        {
+          "text": "It's tough because one extra turn can be fun, but taking multiple extra turns in a game can be frustrating. We could simply say no extra turns at all in lower brackets, but cutting that off entirely doesn't feel correct.",
+          "cards": []
+        },
+        {
+          "text": "So, we wanted to try something new. And our new metric is this question: Do you intend to take more than one additional turn?",
+          "cards": []
+        },
+        {
+          "text": "This means including a single Time Warp is still fine. Including two Time Warps, or a single Time Warp in your deck that contains a lot of ways to recur instants and sorceries, is not fine. Including Ral Zarek on his own? Sure, it's pretty unlikely you'll get there. Getting a second turn because your cards and your opponents' cards interacted strangely in ways you didn't build for? Fine—you didn't plan for that.",
+          "cards": [
+            "Time Warp",
+            "Ral Zarek"
+          ]
+        },
+        {
+          "text": "This means you really shouldn't have more than one flat extra-turn effect per deck, and you should avoid them in decks where you plan to recur them—they tend to be the best thing to bring back and do again. While this system certainly requires you to apply some intent, we hope this is clearer than questions about what exactly chaining extra turns means.",
+          "cards": []
+        },
+        {
+          "text": "If you find you're having trouble applying this heuristic, following the rule of no more than one extra-turn card per deck will generally get you there.",
+          "cards": []
+        },
+        {
+          "text": "Second, there's something new we're calling out: permanent fast mana.",
+          "cards": []
+        },
+        {
+          "text": "We looked at a lot of decklists labeled Brackets 3 and 4 to try to pull apart major differentiators, which Game Changers people were choosing to run, and which decks tended to feel most miscategorized. I want to give a huge shoutout here to Rebell, who did a ton of work sifting through thousands of Commander decks' worth of data.",
+          "cards": []
+        },
+        {
+          "text": "One of the largest indicators within the brackets that tends to make games imbalanced is when one player has a substantial burst of fast mana early. And it's not just drawing one piece; it's that each of these pieces compounds. Once you have some fast mana, you want to play more fast mana, and that leads to decks that are focused on doing that and that deploy their powerful six-mana cards while you're still on turn two or three.",
+          "cards": []
+        },
+        {
+          "text": "Game Changers are all powerful in their own right, but we know some of them are more powerful in some contexts than others, like Farewell in lower brackets versus Imperial Seal in cEDH. The most consistent and common signal of a deck acting out of its bracket involved fast-mana Game Changers, like Ancient Tomb or Chrome Mox. The reality is that almost every deck has strong cards that cost five or six mana, and if you get there all around the same time or even a couple of turns off it's likely to be okay. But when somebody casts a lot of fast mana and starts snowballing an advantage early, it can be both not very fun and hard to come back from.",
+          "cards": [
+            "Farewell",
+            "Imperial Seal",
+            "Ancient Tomb",
+            "Chrome Mox"
+          ]
+        },
+        {
+          "text": "So, from the categorization of Game Changers above, we want to use the \"Permanent Fast Mana\" category. You'll see how we use this below, but that's where this comes from.",
+          "cards": []
+        },
+        {
+          "text": "Now, the obvious first question: Will Sol Ring be on this list? We talked about it a lot and certainly recognize that Sol Ring is stronger than several of the cards on the list. We talked about solutions, such as allowing \"one piece of fast mana per deck\" to help the Sol Ring make sense, which would let each deck choose its own piece of fast mana. However, the idea of someone in Bracket 2 trading out Sol Ring for Gaea's Cradle or similar felt so wrong and seemed to contradict safeguarding you from certain cards in the brackets. We thought we'd just stick with what we all know and most Commander players love: Every Commander deck gets a Sol Ring. It's iconic and beloved. The reality of fast mana is that it all compounds and a Sol Ring in each deck is something we're okay with given that it's only a single card.",
+          "cards": [
+            "Sol Ring",
+            "Gaea's Cradle"
+          ]
+        },
+        {
+          "text": "You'll see how this is all used below.",
+          "cards": []
+        },
+        {
+          "text": "One more point of clarity I want to touch on is about two-card combos. In each bracket that bars two-card combos, the implication there is that you intended for those combos to happen. Not unlike some of the extra-turn aspects above, you will often end up in situations where a two-card combo is possible either because of a card you took from someone else, an unintended effect, or just not realizing it was possible in your deck. (We've all been there!) You should strive not to have these in your deck at those brackets and replace them if you do find them, but running into a two-card combo that is possible with your opponent's cards isn't barred. (I would personally suggest that good etiquette is to simply not win with a two-card combo when you accidentally discover you put one in your own deck at Brackets 1, 2, and 3.)",
+          "cards": []
+        },
+        {
+          "text": "With all of that said, let's run through the bracket updates. At the end, I'll share an updated infographic as well.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Bracket 1: Exhibition",
+      "level": 3,
+      "parent": "Bracket Updates",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "This bracket remains pretty much as is. Those who play it enjoy it, and it's great to have this level around for those who really want a thematic-first experience. And that's the biggest part of Bracket 1 to emphasize: the commitment to theme.",
+          "cards": []
+        },
+        {
+          "text": "At Bracket 1, you can expect flexible format rules guided by the rule of cool as agreed upon by the table, and thematic decks that are guided not by power but by flavor, novelty, and entertainment. It's a great bracket for flexible format rules. Strange commanders that aren't legal? Unglued cards? Unknown playtest cards? This is a great place to try to include them.",
+          "cards": []
+        },
+        {
+          "text": "Let's look at some bracket restrictions!",
+          "cards": []
+        },
+        {
+          "text": "In this bracket, unless players agree or specify otherwise (which can certainly happen when you're building around unusual themes), you can expect the following:",
+          "cards": []
+        },
+        {
+          "text": "Around nine turns of setup before losing",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No Game Changers",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No intent to take multiple extra turns",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No two-card combos",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No mass land denial",
+          "cards": [],
+          "item": true
+        }
+      ]
+    },
+    {
+      "heading": "Bracket 2: Battlecruiser",
+      "level": 3,
+      "parent": "Bracket Updates",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "The first thing you may notice: We have a fresh name. We are trying to rename the brackets in some places to better convey what we're going for. When we started the bracket system, Bracket 2 was tied to preconstructed-level decks, and that's no longer true. A lot of people enjoy traditional Commander \"battlecruiser\" Magic, with games that go longer and are more incremental, and that's what we're trying to capture here. We think many people will have decks that fall into this bracket.",
+          "cards": []
+        },
+        {
+          "text": "That certainly doesn't mean Bracket 2 is necessarily weak: I would still expect decks to have a focused game plan here. But when it comes to what to expect, there's generally low early-game pressure, and the wins will be more incremental and set up over several turns.",
+          "cards": []
+        },
+        {
+          "text": "In this bracket, unless players agree otherwise, you should expect the following:",
+          "cards": []
+        },
+        {
+          "text": "Around eight turns of setup before losing",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No Game Changers",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No intent to take multiple extra turns",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No two-card combos",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No mass land denial",
+          "cards": [],
+          "item": true
+        }
+      ]
+    },
+    {
+      "heading": "Bracket 3: Clash",
+      "level": 3,
+      "parent": "Bracket Updates",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "There are also a lot of changes happening with the third bracket. First, like Bracket 2, I'll call out the new name. \"Upgraded\" was a bit misleading, especially because that term is most commonly used in reference to upgrading preconstructed decks. Our goal is to shift some of these decks to Bracket 2 without Game Changers and shift others to Bracket 4 to help better classify the gameplay experience people are looking for.",
+          "cards": []
+        },
+        {
+          "text": "At Bracket 3, you can expect a lot more disruption, consistency, and power. You also begin seeing Game Changers at this bracket.",
+          "cards": []
+        },
+        {
+          "text": "What has changed is that cards labeled Permanent Fast Mana on the Game Changers list are not allowed here. Those are reserved for Bracket 4 and above. Those games operate at a much faster pace, and this helps separate them out.",
+          "cards": []
+        },
+        {
+          "text": "Additionally, Bracket 3 now preserves the \"no two-card combos\" rule. Gone is the \"before turn six\" phrasing—we found that was mostly confusing and led people to think that if they held their combo they could deploy it on their sixth turn. If you want two-card combos, you need to move up to Bracket 4.",
+          "cards": []
+        },
+        {
+          "text": "In this bracket, unless players agree otherwise, you should expect the following:",
+          "cards": []
+        },
+        {
+          "text": "Around seven turns of setup before losing",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "Up to three Game Changers",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No fast-mana Game Changers",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No intent to take multiple extra turns",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No two-card combos",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No mass land denial",
+          "cards": [],
+          "item": true
+        }
+      ]
+    },
+    {
+      "heading": "Bracket 4: High-Power",
+      "level": 3,
+      "parent": "Bracket Updates",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "We want to call this bracket what it is: high-power. A lot of people were calling their Bracket 4 or \"3.5\" decks high-power already, and this solidifies that a bit.",
+          "cards": []
+        },
+        {
+          "text": "This is the bracket that removes many of the restrictions. These are meant to be explosive and powerful decks that are well tuned. They aren't the absolute strongest Commander decks you can possibly build, but if you want to cast really powerful spells and have access to a lot of Game Changers, this is where a lot of games will live. Extra turns and combos are fully allowed here, and you get more Game Changers, including some fast-mana ones. This creates a clearer step between Brackets 3 and 5.",
+          "cards": []
+        },
+        {
+          "text": "At this bracket, unless players agree otherwise, you should expect the following:",
+          "cards": []
+        },
+        {
+          "text": "Around five turns of setup before losing",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "Up to six Game Changers, and up to three of them can be fast mana",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "No mass land denial",
+          "cards": [],
+          "item": true
+        }
+      ]
+    },
+    {
+      "heading": "Bracket 5: Unlimited",
+      "level": 3,
+      "parent": "Bracket Updates",
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Previously, Bracket 5 was solely meant for cEDH. It was identical to the previous bracket, just with metagame as the only differentiating factor.",
+          "cards": []
+        },
+        {
+          "text": "It's important we have a clear bracket that cEDH plays at. However, cEDH players are already very good at distinguishing themselves—in a way, cEDH is the clearest pregame conversation. So, our new Bracket 5 includes cEDH but is not limited to cEDH. This is about building the strongest possible decks you can, prioritizing victory over everything. The decks are fast and can end games very quickly. And some of these are cEDH decks, but not all of Bracket 5 is cEDH metagame. (Though I would expect decks at this level to at least be able to hang in a cEDH pod.)",
+          "cards": []
+        },
+        {
+          "text": "At this level, there are no restrictions whatsoever. The expectation is that you're trying to win!",
+          "cards": []
+        },
+        {
+          "text": "There's a graphic that captures all of this in one place:",
+          "cards": []
+        },
+        {
+          "text": "Click here to download this file for printing.",
+          "cards": []
+        },
+        {
+          "text": "I know that's a lot to all browse through and spot the differences, so let's recap the major changes:",
+          "cards": []
+        },
+        {
+          "text": "The current Brackets 4 and 5 have been combined into a new Bracket 5. This carves off a place for the upper end of Bracket 3, creating a new space. Bracket 5 is inclusive of cEDH, but not all Bracket 5 play is cEDH.",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "Bracket 3 no longer allows permanent fast mana on the Game Changers list or two-card combos.",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "Bracket 4 allows up to six Game Changers and up to three from the \"Permanent Fast Mana\" category.",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "The wording around extra turns, instead of being about chaining, is as follows, \"Do you intend to take more than one additional turn?\" A good basic heuristic for this is whether you have more than one extra-turn card in your deck.",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "These changes will take a little getting used to, but it's not that different from where we already were. Hopefully this helps sort things a little better and get people into more games that match what they're looking for.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "Future Updates",
+      "level": 2,
+      "parent": null,
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "There's a lot to take in here along with two unbans! Heading into next year, there are a couple more process-level things I'd like the panel to cover.",
+          "cards": []
+        },
+        {
+          "text": "First, I want to talk about check-ins. The panel talks constantly, but you don't see all of that and what we're doing. I think we could have published more consistent updates. It's not fair to all of you to question when you'll hear from us next or feel like the largest format in Magic is silent on official communications. So, next year, we're doing what other formats do with their regular banned and restricted announcements: setting up regular check-in dates where you can hear from us and learn what's on our minds. These will not be aligned with the regular banned and restricted dates, since Commander has so many other pieces to discuss, like philosophy and bracket changes, and we want to give those topics their own space and focus.",
+          "cards": []
+        },
+        {
+          "text": "Now, to set expectations, many of these will be on the shorter end, or just cover common community topics. They won't all be bracket changes or bans and unbans, though those could happen here. However, I think setting up this regular cadence will allow you to hear from us more often. The dates for next year are as follows:",
+          "cards": []
+        },
+        {
+          "text": "March 8, 2027",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "June 21, 2027",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "October 4, 2027",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "December 13, 2027",
+          "cards": [],
+          "item": true
+        },
+        {
+          "text": "You can circle those dates and expect to hear updates, big or small, from us then.",
+          "cards": []
+        },
+        {
+          "text": "I also want to talk about something we have seen requests for: a repository to hold all of the information about Commander and brackets. Especially when you search online, it's not clear whether you're getting to the right place. There's also a lot of Commander philosophy about playing the format that should be preserved somewhere but currently isn't.",
+          "cards": []
+        },
+        {
+          "text": "You can find everything about brackets at the Commander format page, though updates may not be current as of this announcement. In the future, we hope to provide a proper landing page for you. Once the brackets are out of beta, you can expect a permanent page and/or article with all of the information. In the meantime, the Commander format page should have all of the information you need.",
+          "cards": []
+        },
+        {
+          "text": "As far as philosophy goes, we plan to write that down and publish it on this website in the next year.",
+          "cards": []
+        },
+        {
+          "text": "Finally, you may wonder about Commander Format Panel rotation, which normally happens around this time of year. We'll still rotate some team members, but we're holding off six months on the next rotation. We've spent a lot of this last year setting up plans and doing research, which is all now coming to fruition, and I think it's important to keep the group consistent while we see this roll out and make changes accordingly.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "heading": "The Next Evolution",
+      "level": 2,
+      "parent": null,
+      "cards": [],
+      "perCard": false,
+      "paragraphs": [
+        {
+          "text": "Watching and reviewing Commander in 2026 has been such a treat. I love seeing so many cool and original decks, people talking about what they've built, and the excitement around the format in general. And we on the panel are so happy to see the brackets come so far in such a short time. Whether at a MagicCon or at a local game store, I hear people finding games using brackets and Game Changers so often. I'm glad to see it's working—and I look forward to seeing how all of these changes play out.",
+          "cards": []
+        },
+        {
+          "text": "We're eager to hear your feedback, and we'll also be watching plenty of this play out in person at MagicCon: Detroit. Feel free to send us your thoughts. You're welcome to reach out to us on social media or post your thoughts in the official Magic: The Gathering Discord.",
+          "cards": []
+        },
+        {
+          "text": "Have a great rest of your year, everyone, and have fun building with a couple of new cards and some revamped brackets. We'll talk with you again in 2027.",
+          "cards": []
+        },
+        {
+          "text": "On behalf of the entire Commander Format Panel, this is Gavin signing off!",
+          "cards": []
+        },
+        {
+          "text": "Alex HeyerBanditBen WheelerDecoIttetuJosh Lee KwaiLua StardustOlivia Gobert-HicksRachel WeeksRebell LilyTim WilloughbyToby ElliottTomer Abramovici",
+          "cards": []
+        }
+      ]
+    }
+  ],
+  "scrapedAt": "2026-12-19T05:28:30.462Z"
+}

@@ -1,0 +1,1365 @@
+{
+  "syncedAt": "2026-12-19T04:35:15.814Z",
+  "url": "https://mtgcommander.net/index.php/category/rules/",
+  "posts": [
+    {
+      "slug": "faq",
+      "url": "https://mtgcommander.net/index.php/2019/12/20/faq/",
+      "title": "Frequently asked Questions",
+      "date": "2019-12-20",
+      "paragraphs": [
+        "Questions",
+        "What does it mean for these to be the “official rules?”",
+        "Who makes the official rules?",
+        "What is “Rule Zero?” Can I break the official rules?",
+        "What is the Social Contract?",
+        "How can I contact the RC or CAG to ask questions?",
+        "Why does hybrid mana work the way it does?",
+        "Why can’t all planeswalkers be commanders?",
+        "Why is infect still 10 instead of doubling, like life totals are?",
+        "Does Commander have a wishboard?",
+        "Are silver/gold-bordered or proxy cards allowed?",
+        "Is mass land destruction (MLD) allowed in Commander? Are counterspells allowed in Commander? Is hand disruption allowed in Commander? Are life-total setting cards (Sorin, Magister Sphinx) allowed in Commander?",
+        "Can I play card X, which sort of looks like a legendary creature, as my commander?",
+        "Can my deck have a Companion in Commander?",
+        "How should I run a Commander tournament?",
+        "Answers",
+        "What does it mean for these to be the “official rules”?",
+        "These are the rules that are used by most of the Commander community, including WotC, CommandFests, and other major events. More important than what “official” means is what the “rules” are. Commander is both a format and a philosophy; while not everyone plays the same way, the format exists to help people find other players who are looking for the same kind of game. The rules exist to provide a useful reference when discussing “what kind of magic do you want to play?”",
+        "Who makes the official rules?",
+        "The rules for Commander are set by the Commander Rules Committee (“the RC” or “CRC”) and updated approximately every 3 months, if needed. The RC receives input from the Commander Advisory Group (the CAG), a team of community leaders with diverse opinions and extensive contacts, who represent a breadth of perspectives on the format, while sharing the RC’s vision for Commander.The membership of both RC and CAG is public, with current and past members documented online here.",
+        "What is “Rule Zero”? Can I break the official rules?",
+        "Rule Zero is a longstanding tradition in many games. It is the philosophy that each group is best at deciding what is most fun for them, and are encouraged to change the rules within their group to make that happen.",
+        "Commander does not have an enforcement arm. Nobody is going to break into your playspace and take away your Commander privileges if you decide to ban some more cards or start at a different life total.",
+        "Rule Zero does not allow a player to unilaterally announce rules changes. It stems from a group consensus and discussion. If you sit down with a group you have not previously played with, be prepared to have that discussion and undo your proposed changes if they are not comfortable with them.",
+        "What is the Social Contract?",
+        "The social contract is a commonly-used nickname for a fundamental philosophy of Commander. It can be summed up as “Don’t play games that you don’t want to.” By extension, “Players should collectively be encouraging a game where everyone has fun.” Winning is good, but prioritizing a collective positive experience is the secret to Commander’s enduring success.",
+        "The social contract is often implemented/interpreted as the importance of the players having a conversation before each game starts to make sure everyone understands each player’s expectations about their desired experience. Communicate what you enjoy about Commander, what you’re hoping (or not) to see in that game (such as specific cards, length of games, or general strategies), then change plans a bit if necessary. Sometimes that’s pulling a few cards, sometimes swapping a deck, sometimes changing tables or deciding not to play. A thirty-second conversation can sometimes save everyone at the table a lot of disappointment. We’re aware this isn’t always possible; it’s also easier than you might think.",
+        "One place where the Social Contract breaks down quickly is when there are prizes determined by who survives the longest; Commander does poorly in that kind of environment.",
+        "How can I contact the RC or CAG to ask questions?",
+        "Contact information for all members of the Commander leadership are available on the “Rules Committee” link above, and we’re always willing to listen to, and answer, earnest questions. You can also catch most of us on the Commander RC Discord server. If you’re raising a concern about the format, please try to offer constructive feedback.",
+        "Why does hybrid mana work the way it does?",
+        "In Commander, a Hybrid mana symbol contributes all of its colours to the colour identity of the card, so Spitting Image can only go in decks whose commander is blue AND green.",
+        "REASON: Costs containing hybrid mana symbols can be paid for with either colour, but they contribute both colours to the card they appear on. This isn’t Commander specific. The aforementioned Spitting Image can be countered with Red Elemental Blast, and can’t target a creature with protection from green.",
+        "A card’s Colour Identity is similar to its Colour, but slightly different. When the rules for Commander (née EDH) were formed, the decision was made to make colour identity more strict than colour (it includes the colour of mana symbols in the text box), to restrict the card pool and encourage diversity in deckbuilding.",
+        "The RC feels that relaxing the definition of colour identity to allow hybrid to ignore a symbol on the card would make the rule more complex, and decrease deck diversity, for very little gain. We do not expect this definition of colour identity to ever change.",
+        "Why can’t all planeswalkers be commanders?",
+        "Planeswalkers have names and epithets, but they are not creatures and do not function the same way as creatures. They are not allowed as commanders.",
+        "There would be both pros and cons to allowing planeswalkers as commanders:",
+        "PROs:",
+        "Many of our favourite MTG characters are represented as planeswalkers, and an increasing number are showing up that way as time progresses.",
+        "Red and white are considered weaker colours in Commander, on account of the decreased effectiveness of direct damage (given the 40 point start life total) and the decreased effectiveness of aggressive creatures (in multiplayer games). Planeswalkers as commanders would make burn, haste, and Oblivion Ring-style effects more valuable.",
+        "CONs:",
+        "Commander is a format which aims to give players more time to interact with each other and execute their game plan. Planeswalkers thrive on having more time so as commanders they would be extremely powerful. The RC believes that, if legal, over time a large portion of the metagame would shift to using planeswalkers as commanders, and the set of viable creature commanders would be substantially reduced.",
+        "While there are some planeswalkers which do interesting things, many fall into the same mould: defend against opposing creatures, slowly gain value, release a game-winning effect. They do not provide quirky build-around abilities due to the limitations of the card type. If they could be replayed repeatedly as a commander, this would amplify the repetitious downsides.",
+        "Planeswalkers can’t be interacted with in the same ways as creatures; in fact, many of the best ways to interact with a creature commander don’t work at all on a planeswalker. The suite of answers each deck needed would wider, the suite of “general” removal more narrow, and the end result is less deck-building diversity.",
+        "Planeswalker commanders need to be protected with more creature removal and defensive creatures, which leads to even longer, grindier play styles. Commander games are already long and don’t need to get longer.",
+        "Making a large portion of the commanders played immune to mass creature destruction would further weaken Red and White.",
+        "Based on our experience, the RC feels using planeswalkers as commanders make for longer, less interactive, more repetitive games. These outcomes run contrary to our goals for the format.",
+        "Why is infect still 10 instead of 20, analogous to life totals doubling?",
+        "Poison as a strategy is not very strong at 10 life, and would be completely unviable were it raised. As such there is no value to an additional format-specific rule.",
+        "Poison is a reasonably viable strategy for taking out a single opponent, but suffers from the same problem as other similar glass-cannon strategy; once the first opponent has been killed, there isn’t enough strength to take out the remaining players. Additionally, it is a strategy that does not build on what the other players are doing, requiring the infect player to do all the work themselves.",
+        "Does Commander have a wishboard?",
+        "No; cards or effects which bring other cards in from outside the game, commonly known as “Wishes” do not function in Commander. Examples include Living Wish or Karn, the Great Creator.",
+        "The rules of Magic provide very little guidance on how wishes work outside of a tournament. No boundaries is problematic and leads to arguments. The best approach is to set the default to non-functional and allow groups to agree on parameters if they want to use them.",
+        "Including a competitive construct such as a wishboard would force all players to include one, even if they didn’t have plans to use it (as they might gain control of a spell or permanent with this type of effect). It also violates the exactly-100-cards premise of Commander, and encourages players to run narrow, powerful answers to popular strategies that might not be worth running in the main deck.",
+        "Are silver/gold-bordered cards or physical proxies allowed in Commander?",
+        "Magic is a collectible card game and only official Magic the Gathering cards produced by Wizards of the Coast should be used in games. Cards intended for play in normal games of magic have black or white borders; gold bordered collectors-edition cards and mystery-booster style playtest cards are intended for display purposes, not for use in games.Silver-bordered cards, while sometimes amusing, are also not intended for use in normal games of magic. While occasional exceptions to this can be fun, when used regularly they often make games less interesting for most players, and are not allowed without prior approval.",
+        "Is mass land destruction (MLD) allowed in Commander?Counterspells?How about hand disruption?Life-setting cards?",
+        "“Yes, but.”",
+        "All of these strategies are a good idea in moderation.",
+        "If an opponent’s deck can combo off without warning, then permission and hand disruption are a must-have.",
+        "If your opponent plays high powered lands, point land destruction is a good idea.",
+        "If you expect opponents to gain large amounts of life, cards like Sorin Markov can help rein them in.",
+        "If your opponent’s deck has no defense, but instead builds to an unstoppable death machine, then mid- and early-game threats which force them to respond, or exploit their lack of defenses, are entirely appropriate.",
+        "Taken to the extreme, strategies like “Draw Go” or MLD, which aim to restrict opponents’ ability to act at all, aren’t forbidden in Commander, but they aren’t very popular. Most people don’t find them fun to play against, and one of the tenets of Commander is the shared play experience. If your deck isn’t fun to play against, people won’t want to play against it and you can’t force someone to play Commander with you. As a result, these strategies are fairly unpopular.",
+        "That said, there are some places where any strategy is acceptable. Some games are played at a high power level, “no holds barred”; if your potential opponents like that kind of game, great! Just recognize that most Commander players aren’t looking for that, and will choose not to play against it, so it’s a good idea to let people know what you’re planning before the game starts. Ask if they’re ok with it, and be prepared to play something else if they’re not.",
+        "Can I play card X, which sort of looks like a legendary creature, as my commander?",
+        "The rules for Commander draw a clear, easy-to-understand line between what can be a commander, and what can’t: cards which can be cast as a legendary creature.There are a bunch of cards which fall close to, but short of, that line, and people frequently ask if they can be played as commanders:",
+        "Elbrus, the Binding Blade",
+        "Westvale Abbey",
+        "The Nephilim",
+        "Kamigawa Flip-legends",
+        "Krark’s Thumb",
+        "Gaea’s Cradle",
+        "The short answer is “No, unless everyone else in the game says otherwise.” Some people feel these cards would be interesting and should be legal, most people don’t. From a rule-setting perspective, what matters is whether most players willa) enjoy playing “against” itb) understand the baseline expectations easily.The current rule is the best balance of the two, so if you’d like to play any of those cards as your commander, you’ll need to get approval from everyone else in the game, and be prepared to play something else if they don’t.",
+        "Can my deck have a Companion in Commander?",
+        "The short answer is yes. Since companions bring themselves (not other cards) in from outside the game you can play a companion assuming your deck meets the criteria. The companions criteria applies to all 100 cards of your deck, including your commander who must also fit their demands. There are two companions who cannot be played as a companion in commander: – Lutri, the Spellchaser – Yorion, Sky Nomad Lutri is banned and therefore cannot be used at all, while commander has a fixed deck size of 100, meaning it is not possible to build a legal commander deck that satisfies the companion requirements of Yorion, Sky Nomad. Yorion however can still be used as a commander or card in your deck. (Thanks to Tom Coleman for the copy)",
+        "How should I run a Commander tournament?",
+        "Commander is a multiplayer format predicated on the idea that you should never be required to participate in a game you don’t want to play, which makes it badly designed for tournaments or more formally structured play. We don’t recommend this.",
+        "If you want to run a Commander event, the best approach we’ve found is to simply provide space for folks to self-aggregate and let them join in with groups where they think they’ll have fun. Encourage them to have social contract conversations to make better matches, but don’t force it. Initially there may be a lot of watching of games and people figuring out where they belong, but that will eventually turn players who don’t know each other into trusted groups.",
+        "Prizing also introduces problematic incentives and should be kept as random as possible so that players aren’t encouraged to try to farm them. Whimsical prizes (“X gets the cool chair next week”) can introduce fun elements as long as players aren’t really worried about it. Prizes for winning puts the focus on winning rather than play, which is suboptimal for a format about the play."
+      ]
+    },
+    {
+      "slug": "new-site-is-live",
+      "url": "https://mtgcommander.net/index.php/2019/12/24/new-site-is-live/",
+      "title": "New site is almost ready!",
+      "date": "2019-12-24",
+      "paragraphs": [
+        "Expected deployment from beta is early January 2020."
+      ]
+    },
+    {
+      "slug": "january-2020-rules-update",
+      "url": "https://mtgcommander.net/index.php/2020/01/20/january-2020-rules-update/",
+      "title": "January 2020 Rules Update",
+      "date": "2020-01-20",
+      "paragraphs": [
+        "With a busy year in the books, we open 2020 all quiet on the B&R front.",
+        "The format continues to grow in all its forms, but there’s been a lot of good discussion about ways to improve and capitalize on opportunities. With the introduction of Commander-focused premier events, the number of games played outside local playgroups is rising. Similarly, more games are being played between friends, in stores and homes, than ever before.",
+        "In terms of cards, there were no consensus threats to players’ enjoyment and we’re not making any changes at this time. We continue to emphasize the importance of pre-game discussions as an important part of finding enjoyable games.",
+        "Oh, and we’re releasing a new website.",
+        "In addition to hosting the rules, banned list, and leadership contact information, members of the rules committee will be posting regular content here. The new site also aims to help players find interesting content about the format, from across the web.",
+        "The RC would like to thank Andrew “Shoe” Lee for his assistance with site construction and coding. To provide feedback on the site, message Gavin."
+      ]
+    },
+    {
+      "slug": "april-2020-rules-update",
+      "url": "https://mtgcommander.net/index.php/2020/04/20/april-2020-rules-update/",
+      "title": "April 2020 Rules Update",
+      "date": "2020-04-20",
+      "paragraphs": [
+        "Companion",
+        "When we first saw the companion mechanic, our immediate reaction was “well, this is cool; it won’t work in Commander.” But, looking at the mechanic, there was nothing problematic about it. It was actually the kind of thing we really like to encourage. Brew with restrictions! Since we want the rules of Commander to match up to Magic where possible and healthy for the format, we took a second look.",
+        "We still don’t think Wishes and the other get-other-cards-from-outside-the-game are something we want in Commander. We outline our stance on wishes in the FAQ and none of the concerns we have with them applied here. The only issue was that the mechanic referred to outside the game. If the companion started in the Command Zone or Exile, it would have been fine. Since that’s clearly an arbitrary mechanical distinction, how could we adjust the rules to reflect this?",
+        "It turns out that it was easy. The problem with all prior mechanics which used outside-the-game was their open-endedness. They brought cards in from a giant unbounded set. All we had to do was change one word in Rule 11:",
+        "11: Abilities which bring other card(s) you own from outside the game into the game (such as Living Wish; Spawnsire of Ulamog; Karn, the Great Creator) do not function in Commander.",
+        "Companion now works within the framework of Commander – it’s bringing itself in – and nothing else changes. Similar mechanics will be fine in the future as long as they remain self-contained (though if we think they’re problematic, we’ll obviously take another look and ask ourselves why).",
+        "We recognize that this does let you go past the 100 card rule that is iconic to Commander. However, a single extra card you have to jump through serious hoops to get is philosophically okay in the same way that a tiny number of cards (like Relentless Rats) are able to violate the even-more-important singleton rule.",
+        "Lutri",
+        "That left Lutri. We hate the idea of banning a card prior to release. We gave serious consideration to announcing that the card would almost certainly be banned with Core 2021 and letting it be legal rather than break our stance that all cards should be given a chance.",
+        "The argument that finally won the day was that not everyone would see that announcement. Many people would buy a legal Lutri as it goes alongside every deck with red and blue in it. Knowing that it would certainly be banned, we were uncomfortable setting up those folks, who are in many ways our primary audience, for far greater disappointment. Better to bend our stance.",
+        "This is where we say that it was a one-time thing and we don’t expect it to happen again, but that might not be entirely accurate. Wizards is free to explore weird spaces, and, as demonstrated here, those spaces may occasionally do something really problematic. If another card comes along that also does something novel that is incompatible with the format, we’ll ban it immediately. Note that “stupidly powerful” is not novel; those cards will get their chance to prove themselves.",
+        "Flash",
+        "Speaking of exceptional decisions, we are banning Flash (the card, not the mechanic). Enough cEDH players who we trust have convinced us that it is the only change they need for the environment they seek to cultivate. Though they represent a small fraction of the Commander playerbase, we are willing to make this effort for them. It should not be taken as a signal that we are considering any kind of change in how we intend to manage the format; this is an extraordinary step, and one we are unlikely to repeat.",
+        "We use the banlist to guide players in how to approach the format and hope Flash’s role on the list will be to signal “cheating things into play quickly in non-interactive ways isn’t interesting, don’t do that.”",
+        "We believe Commander is still best as a social-focused format and will not be making any changes to accommodate tournament play. Taking responsibility for your and your opponents’ fun, including setting expectations with your group, is a fundamental part of the Commander philosophy. Organizers who want to move towards more untrusted games should consider adding additional rules or guidance to create the Commander experience they want to offer."
+      ]
+    },
+    {
+      "slug": "18-may-2020-update",
+      "url": "https://mtgcommander.net/index.php/2020/05/18/18-may-2020-update/",
+      "title": "18 May 2020 Update",
+      "date": "2020-05-18",
+      "paragraphs": [
+        "You may have noticed there’s a small line missing from banned list page today. We’ve eliminated the line “Commander is played with Vintage-legal cards.” While the idea has been a useful shortcut for years, it wasn’t really a philosophical foundation, it was merely a convenience. We’ve long been proponents that Commander isn’t alt-Vintage, so it makes sense given the two formats’ divergence to decouple the wording.",
+        "The upshot is that between yesterday and today, nothing has changed for us. The exact same cards remain legal (specifically, Lurrus of the Dream-Den is not banned). We’ve clarified the legality language a bit, but none of the descriptions result in specific cards being banned or unbanned. We’ll have our normally-scheduled update in the next cycle, currently slated for 22 June.",
+        "We normally reserve changes for the regular schedule; we felt as though the clarification here warranted providing an update out-of-cycle update."
+      ]
+    },
+    {
+      "slug": "rc-patreon-and-discord-are-live",
+      "url": "https://mtgcommander.net/index.php/2020/05/24/rc-patreon-and-discord-are-live/",
+      "title": "RC Patreon and Discord are Live",
+      "date": "2020-05-24",
+      "paragraphs": [
+        "We’ve reached Affiliate on Twitch, and the Commander RC Patreon, Twitch channel, and Discord are now all available. Patreon tiers grant additional Discord channel access. You can link to them here:",
+        "Patreon: https://www.patreon.com/CommanderRC",
+        "Twitch: https://www.twitch.tv/subs/commanderrc",
+        "Discord: https://discord.gg/x5Q5PVg",
+        "You can also make a one-time donation via PayPal to [email protected]."
+      ]
+    },
+    {
+      "slug": "rc-statement-on-companion-change",
+      "url": "https://mtgcommander.net/index.php/2020/06/01/rc-statement-on-companion-change/",
+      "title": "RC Statement on Companion Change",
+      "date": "2020-06-01",
+      "paragraphs": [
+        "You’ve seen the changes to companion (you can check them out here). As far as Commander goes, we find no additional changes necessary before our next regular update, scheduled on 29 June. Companion will operate in Commander similarly to other formats (meaning you’ll have to pay the 3, etc.), save that it will not come from a sideboard."
+      ]
+    },
+    {
+      "slug": "june-7-announcement-on-dies-triggers",
+      "url": "https://mtgcommander.net/index.php/2020/06/07/june-7-announcement-on-dies-triggers/",
+      "title": "June 7 Announcement on Dies Triggers",
+      "date": "2020-06-07",
+      "paragraphs": [
+        "As you may have heard on the CommandFest charity stream, we’re changing how commanders go to the command zone, effective with the quarterly Commander announcement for Core Set 2021. The short version of it is:",
+        "If a commander has an ability which triggers on it dying or going to exile, it will trigger before heading to the command zone.",
+        "The long version (including how we got there and the technical details) is below.",
+        "First, new rules (specifically, a new state-based action):",
+        "If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, its owner may put it into the command zone.",
+        "If a commander would be put into its owner’s hand or library from anywhere, its owner may put it into the command zone instead. This replacement effect may apply more than once to the same event.",
+        "Commander death triggers are a subject that came up over the years, but didn’t get much traction. It’s not that any of us objected, it’s that none of us felt all that strongly about it. The current system worked fine and was elegant. We were happy with it and obvious possible changes had a lot of downsides. There were people out there who thought it was a good idea, and people out there who thought it was a bad idea, and no groundswell for change. You’ll find us defending positions we feel strongly are correct (like hybrid mana color identity during deck construction), but we generally didn’t engage much on Commander death triggers beyond pointing out that the rules to make it happen weren’t nearly as simple as people thought they were. We just didn’t have strong feelings either way.",
+        "The tipping point came last October when a CAG member was talking about their Elenda, the Dusk Rose deck and we had to break it to them that it didn’t work the way they thought it did. Turns out a portion of the CAG didn’t understand that commanders dying didn’t trigger death triggers and were quite passionate about the subject. That was motivation to see if we could do something with them that wasn’t a mess.",
+        "We came up with a lot of possibilities. Each had various levels of impact on the game. We had a list of a bunch of notable cards so that we could consider the implications of each approach, including Rest in Peace, It That Betrays, Oblivion Ring, Banishing Light, Grave Betrayal, even Skullbriar! If it had a weird interaction with a zone change, we probably talked about it.",
+        "In the end, we presented eight options to the CAG for discussion, all of which had different plusses and minuses:",
+        "Do nothing",
+        "Redefine the term “dies”",
+        "Inherent trigger on the commander",
+        "State trigger on a commander in a graveyard",
+        "State-based action (mandatory)",
+        "State-based action (optional)",
+        "Special action",
+        "A really crazy one where the Commander made a token copy of itself that went to the graveyard.",
+        "And then we talked a bunch. How much weirdness was acceptable? How much were we willing to change core Commander game play? Was not being able to leave your Commander in the graveyard acceptable for a very clean state trigger? For example, the special action (essentially “0: put your Commander into the Command Zone. Activate only in the graveyard, exile or library”) meant it was usually correct to have your commander in the graveyard when it wasn’t on the battlefield. Redefining “dies” to mean “is put into the graveyard or command zone from the battlefield” was super-clean, but meant that blinking a commander would trigger death triggers. Everything had tradeoffs.",
+        "After a lot of discussion, we proposed to Wizards the following state-based action:",
+        "If a commander is in a library, graveyard or exile, and doesn’t have a choice counter on it, it’s owner may put it into the command zone. If they do not, put a choice counter on it.",
+        "That worked intuitively with basically everything (shhhh, Skullbriar).",
+        "Rules Manager Eli Shiffrin (because he’s smart and good with the rules) pointed out that we could steal a little technology from, of all things, Deathtouch, to avoid using a counter (yay, Skullbriar):",
+        "If a commander is in a graveyard, library or in exile and that card was put into that zone since the last time state-based actions were checked, its owner may put it into the command zone.",
+        "We loved this, but there was one small problem. Could this apply in a hidden zone, especially with the existence of Chaos Warp? Chaos Warp targeting a Commander would put the commander into the library, shuffle it, then reveal the top card. Tracking the commander through all of that is stretching the Magic rules, and while I think we could have made it work, it was tricky both rules-wise and physically. In the end, we left the replacement effect in place for hidden zones (hand and library) and now use the state-based action for graveyard and exile. Commanders that go to hand rarely want to be moved, and commanders going to the library is a rare event; wanting to take further action before the State-based Action kicks in is rarer still. Those events working differently won’t matter most of the time.",
+        "And that’s how we ended up with the final rules above. Note that the Commander still has to go to the graveyard in order for a dies ability to trigger. If that is replaced by some other effect (such as Rest in Peace), it won’t happen, just as it wouldn’t happen on any other creature.",
+        "We’ll obviously be keeping an eye on some of the more powerful commanders with death triggers – looking at you Kokusho and Child of Alara! – but think it will be OK and opens up a few more interesting options. And Elendra the Dusk Rose now works like the CAG and a bunch of other people think it does."
+      ]
+    },
+    {
+      "slug": "rc-statement-on-wizards-removal-of-inappropriate-cards",
+      "url": "https://mtgcommander.net/index.php/2020/06/14/rc-statement-on-wizards-removal-of-inappropriate-cards/",
+      "title": "RC statement on Wizards’ removal of inappropriate cards",
+      "date": "2020-06-14",
+      "paragraphs": [
+        "Effective June 10th, 2020, Wizards of the Coast is removing seven cards from all their constructed formats. We support the message they are sending through this action, and stand with them in attempts to foster a more inclusive and positive culture. We will be following suit in Commander."
+      ]
+    },
+    {
+      "slug": "july-2020-update",
+      "url": "https://mtgcommander.net/index.php/2020/06/29/july-2020-update/",
+      "title": "July 2020 Update",
+      "date": "2020-06-29",
+      "paragraphs": [
+        "It’s been a busy few months in Commander, so let’s start with the easy bit: there are no changes to the Banned list this quarter.",
+        "We know that, for many players, keeping up with rapid changes can be frustrating. A number of other things have changed since our last quarterly update, so we’ll recap those events below and strive to stick with scheduled updates in the future. The world is in flux though and Magic is no exception; we’ll continue to monitor the experiences of Commander players and adapt if necessary.",
+        "Two events which don’t impact the format but we hope will be of benefit to the community are",
+        "The introduction of regularly streamed games by the RC (http://twitch.com/CommanderRC) where we chat with the audience and play games on camera. We play every Thursday evening (8pm EDT), with pickup games throughout the week as time permits. The primary focus is to increase visibility and two-way communication with the player base, talking about how and why we do the things we do. We also host special guests from Wizards of the Coast and the Commander community.",
+        "The creation of a Commander RC Patreon through which players can contribute funds towards both the costs of running the format, and a number of great 3rd-party content creators.",
+        "Both are part of our 2020 focus on building connections between the RC, the CAG, and you… the players who make Commander the great format it is!",
+        "Rules changes since April 1st, 2020:",
+        "Commanders now “die” like other creatures.",
+        "TL;DR – Commanders being put into the graveyard from the battlefield trigger “dies” abilities.",
+        "Previously, the “Commanders go the command zone when they die” was handled using a replacement effect — a piece of MTG technology which entirely replaces one event with another. A side effect of that rule was that cards like Grave Pact wouldn’t trigger if someone’s commander was destroyed. This was played incorrectly by many players, so we’d been looking for a way for commanders to behave “more normally” for many years. It turns out the templating for that rule was tricky… more-so than 99.9% of us realized. Fortunately, the RC’s Toby Elliott and WotC’s Eli Shiffrin are really good at clear, clean rules and working with Sheldon Menery (at the time with a foot in both worlds), they found a way to make “dies” triggers work correctly without any significant corner cases.",
+        "Technically speaking, the solution is a stated-based action (SBA), the things the game does to “clean up” each time someone would get priority, like exiling a token from the graveyard or destroying creatures which have lethal damage. The new SBA now says “if a commander is in a graveyard or exile, and was put there since the last time SBAs were checked, its owner may choose to put it in the Command zone.”",
+        "This means a commander first goes to the graveyard, triggering abilities (of itself or other cards which say “Whenever X dies”), then goes to the command zone.",
+        "Some clarifications",
+        "The owner only gets to make this choice once… if your Commander is being exiled “temporarily” (e.g. by Oblivion Ring) you have to choose immediately if it is going to the CZ or staying in exile, in hopes of being brought back by whatever card put it there.",
+        "The replacement effect remains in effect for zones like the hand or library, so the commander will never arrive.",
+        "Commander no longer uses the Vintage banned list as a basis for our banned list.",
+        "TL;DR – Lurrus is still legal, nothing else changed.",
+        "The Companion mechanic has made waves in every format, and Commander was no exception. When they were first released, we removed Lutri because its lack of additional deck building restriction made it a “free card”. As sad as it made us, we hoped that would be the end of it. Unfortunately, Companion was so impactful on Vintage that it resulted in the Wizards banning a card in that format for a combination of mechanical and power-level reasons, something which hasn’t happened in more than a decade.",
+        "While it’s a big deal for Vintage, Lurrus is just fine in Commander. In fact, it’s probably one of the stronger handicaps in a format with an average mana cost near 4, so it doesn’t make sense for it to be banned in the format. That raised the question of whether we should continue using the Vintage banned list as the basis for Commander, with other cards banned over-and-above.",
+        "Historically, The Vintage (nee Type I) banned list has been used as a shorthand for “Cards which aren’t viable because of practical, physical-world considerations.” With the addition of Lurrus this wasn’t true anymore so we needed to make a philosophical decision. Where possible, we prefer to let people to play their cards in Commander, so we decided to sever Commander from its Vintage roots and instead explicitly call out:",
+        "All oversized cards",
+        "All cards which don’t have black or white borders",
+        "All cards which mention the Ante Mechanic",
+        "All subgame and conspiracy cards",
+        "Shortly thereafter, Wizards removed some culturally offensive cards from constructed magic.",
+        "There are some cards which just shouldn’t be played around, or by, friends — they can be unnecessarily, even if accidentally, hurtful. Wizards of the Coast took a look at the message some of its cards were sending, and decided Magic would be a better game if those cards just weren’t around anymore.",
+        "Perhaps even more than tournament formats, Commander is about social connections so it only made sense for us to follow WotC’s lead and remove those cards from our format.",
+        "The full list of excluded cards is:",
+        "Invoke Prejudice",
+        "Cleanse",
+        "Stone-Throwing Devils",
+        "Pradesh Gypsies",
+        "Jihad",
+        "Imprison",
+        "Crusade",
+        "As with other cards on the Banned List, we encourage players to avoid these cards, and any others which make your group unhappy."
+      ]
+    },
+    {
+      "slug": "gavins-format-of-the-month-july-2020-augment-all-the-things",
+      "url": "https://mtgcommander.net/index.php/2020/07/02/gavins-format-of-the-month-july-2020-augment-all-the-things/",
+      "title": "Gavin’s Format of the Month – July 2020: Augment All The Things",
+      "date": "2020-07-02",
+      "paragraphs": [
+        "This is going to be the first of an occasional “series” discussing ways to use Silver-bordered “Uncards” in Commander games, for fun and value. Please let me know in the comments if you try this out and what happens for your group.",
+        "During a recent game with the other RC members I posited that, while it wouldn’t fly to make Un-cards legal all the time, there are a lot of fun mechanics buried in silver-bordered land. Toby has been killed on stream by his own Baron Von Count (twice, in the same game) and I enjoy getting chat involved with “bystander” cards. Splashing silly cards into a deck can introduce novelty, which is one of the ingredients for creating humour.",
+        "We’re not just looking for a balanced solution, we’re looking for something we can easily convince other players is balanced.",
+        "One such mechanic was the Unhinged mechanic Augment, which was really interesting in draft. Augment was a spiritual precursor to Ikoria’s Mutate mechanic (in a future variant, I’ll explore synergies between them), but the cards were somewhere between Mutate and Auras. Augments could",
+        "1) Only target a creature with the Host supertype. Each host was a small creature with a single ETB ability.",
+        "2) Provide an alternate means to trigger that ETB again.",
+        "3) Add a small buff* to the host’s power and toughness.",
+        "4) Stay in the owner’s hand* if the target became illegal in response.",
+        "5) Not augment a creature which was already augmented.",
+        "Unfortunately, there aren’t really enough Augment (or Host) cards to build a Commander deck around. So, I went looking for ways to pad out the mechanic’s card pool. I figured I won’t have any difficulty finding people willing to allow it if I did it in a way which was fun and interesting, and don’t play it too often.",
+        "The basic idea",
+        "All of the host creatures in Unstable were simply costed creatures with a single ETB ability… in fact, many of them have a black-bordered analogues which are costed the same:",
+        "+1/+1 to all your creatures for a turn (Shaggy Camel vs Civic Stalwart)",
+        "-1/-1 to target creature until EOT (Stinging Scorpion vs Cultbrand Cinder)",
+        "Create a 1/1 creature (Gnome-made Engine vs Iron League Steed)",
+        "Raise Dead with a restriction (Labro bot vs Gravedigger or Corpse Cur)",
+        "We can also see most of those effects are pretty small, so Host creatures weren’t anything special; they were just visual cues as to which creatures had ETB abilities, separating the trigger condition (ETB) from the effect. Given that, it seems reasonable that we can redefine “Host” as any creature with a single ETB ability.",
+        "What if we redefine “Host” as any creature with a single ETB ability.",
+        "Each Augment card then reads:",
+        "Does this work?",
+        "It’s silver-bordered land, so you’re always going to need to apply some creative interpretation occasionally, but for the most part the rules implications are no worse than normal cards. The creature’s ETB ability triggers, but it didn’t actually leave the battlefield or enter it again. That means:",
+        "Other cards’ abilities won’t trigger.",
+        "Effects which would replace entering the battlefield (like arriving with additional counters or making choices “as” it enters) don’t happen.",
+        "You can use Panharmonicon as a rules reference for what happens when the ability triggers/is activated.",
+        "The cards are combined, so anything which exiles the creature exiles both cards (just like Meld or Mutate).",
+        "We could have treated the cards more like Auras which sit “on” the creature, but IMO Meld/Mutate are better matches for the flavour intent of the cards.",
+        "All things considered, Augment was a very well designed mechanic.",
+        "Is this fair?",
+        "Our new ersatz-flickerforms aren’t quite the same as a flicker because they can’t be used to dodge removal, but can be used to exile multiple targets with e.g. Banisher Priest. We’re in the the same neighbourhood though, so it’s worth asking whether this idea is (a) too powerful or (b) unsellable? There’s a reason Flickerform costs four mana to activate. Fortunately, all of the augments take time or resources to use:",
+        "At the end of each turn, if an opponent lost three life…",
+        "Whenever you’re dealt damage…",
+        "Whenever a non-token creature enters the battlefield…",
+        "Whenever you attack with two or more creatures…",
+        "Whenever a non-token creature you control dies…",
+        "Whenever this creature deals combat damage to a player…",
+        "Whenever this creature blocks…",
+        "At the beginning of each end step, if you ETB’d an artifact…",
+        "Whenever a land enters the battlefield under your control…",
+        "Pay {5}: …",
+        "{2B}, exile a creature card from your graveyard: …",
+        "Pretty vanilla black-bordered magic stuff, and nothing which is easy to “go off” with. All things considered, Augment was a very well designed mechanic.",
+        "Will other players allow this?",
+        "Pros:",
+        "It’s a very clean rule… easy to explain.",
+        "Lots of interesting applications.",
+        "Cons:",
+        "There are some pretty powerful ETB creatures in Commander.",
+        "In theory, the existence of powerful ETB abilities shouldn’t be a show-stopper… like an aura, Augments are easy to kill, expensive to lose, and we have to resolve the creature first to get its ETB ability anyway. Having a Zombified Craterhoof Behemoth isn’t going to win the game any faster than the first trigger did. A Bat-Terastodon is splashy but hardly quick once you’re into the late-game.",
+        "Nevertheless, there are some scary combinations possible; stuff like Monkey-Baloth Null would yield an hard-to-kill regrowth engine, and a Half-squirrel, Half-Kederekt Leviathan would elicit many groans. Even if most of that power comes from the non-Augment half of the combo (Kederekt Leviathan + Baloth Null is already saucy), the blame will fall on the formerly “illegal” part. The fact that your Monkey Baloth recurring nightmare cost 6GGB and two cards might be enough to convince some people it’s ok, but 6GUU for Squirrel-Leviathan isn’t going to save you any friends.",
+        "There are lots of things you can do which will leave you unable to ever play your deck again.",
+        "In practice, even if the power level isn’t higher than “real” cards in the format, potential for abuse can be deal breaker when proposing an alternative format. Many potential opponents are going to (quite rightly) be conservative about what they allow in the way of rules-twisting. They’re going to think about worst-case scenario and assume that, with some planning, you can make it even worse… spoilers: you can. There are things you can do with such a rule which will leave you unable to ever play your deck again.",
+        "As such, it’s important to remember that, if you’re going to muck with the rules, you’re not just looking for a balanced solution, you’re looking for something you can easily convince other players is balanced. Depending how much they trust you, that might be a big gap so play it safe. Reveal your deck to everyone beforehand… the surprise will still come, but the lack of huge ETB abilities will go a long way getting your deck a chance to shine.",
+        "The secret to making this work will be to tell a good story with what you do.",
+        "Let’s Brew!",
+        "Surgeon General Commander or Dr Julius Jumblemorph are the two obvious places to start an Augment deck, but the former has too many colours and the latter doesn’t have enough. Karador is an old favourite for creature-heavy decks, and lets me get creatures back from our graveyard, which will be useful. Unfortunately, I can’t cast the augments from the graveyard, even though they’re “Creature” cards, because they don’t have a mana cost, but he’ll make sure I always have hosts available.",
+        "Keen eyes will note that I’ve included most of the relevant Hosts from Unstable, even though there are certainly better ETB cards. This is a concession to the aforementioned rhetorical challenge of convincing people to play against the deck… if I skip the “real” hosts, it moves the deck away from a theme and towards just “min maxing.” I’ve also excluded any Human creatures, as a hat-tip to Mutate’s non-human host restriction.",
+        "Karador, Ghost Chieftain",
+        "Bat-",
+        "Half-Kitten, Half-",
+        "Half-Squirrel, Half-",
+        "Humming-",
+        "Monkey-",
+        "Ninja",
+        "Rhino-",
+        "Serpentine",
+        "Steam-Powered",
+        "Zombified",
+        "Acidic Slime",
+        "Adorable Kitten",
+        "Aegis Angel",
+        "Affectionate Indrik",
+        "Agent of Erebos",
+        "Angel of Despair",
+        "Angel of Finality",
+        "Angel of Sanctions",
+        "Angelic Rocket",
+        "Baloth Null",
+        "Big Boa Constrictor",
+        "Brutalizer Exarch",
+        "Dirty Rat",
+        "Doomwake Giant",
+        "Dr. Julius Jumblemorph",
+        "Dreadbringer Lampads",
+        "Eidolon of Blossoms",
+        "Entomber Exarch",
+        "Faceless Butcher",
+        "Gnome-Made Engine",
+        "Labro Bot",
+        "Mother Kangaroo",
+        "Nylea’s Colossus",
+        "Ordinary Pony",
+        "Rotfeaster Maggot",
+        "Rune-Scarred Demon",
+        "Shriekmaw",
+        "Siege Rhino",
+        "Solemn Simulacrum",
+        "Stinging Scorpion",
+        "Strutting Turkey",
+        "Teacher’s Pet",
+        "Terastodon",
+        "Voracious Vacuum",
+        "Wild Crocodile",
+        "Wood Elves",
+        "Abzan Banner",
+        "Spectral Searchlight",
+        "Indatha Crystal",
+        "Thaumatic Compass",
+        "Clever Combo",
+        "Find // Finality",
+        "Morbid Plunder",
+        "Urborg Uprising",
+        "Asceticism",
+        "Swiftfoot Boots",
+        "Darksteel Plate",
+        "Ready // Willing",
+        "Profane Procession",
+        "Mythos of Nethroi",
+        "Eerie Ultimatum",
+        "Duneblast",
+        "Bonders’ Enclave",
+        "Castle Locthwain",
+        "Command Tower",
+        "Fabled Passage",
+        "Fetid Heath",
+        "Golgari Rot Farm",
+        "Indatha Triome",
+        "Krosan Verge",
+        "Murmuring Bosk",
+        "Myriad Landscape",
+        "Nurturing Peatland",
+        "Opal Palace",
+        "Orzhov Basilica",
+        "Prismatic Vista",
+        "Rogue’s Passage",
+        "Sandsteppe Citadel",
+        "Selesnya Sanctuary",
+        "Swarmyard",
+        "Temple of Malady",
+        "Temple of Plenty",
+        "Twilight Mire",
+        "Vault of the Archangel",
+        "Volrath’s Stronghold",
+        "Winding Canyons",
+        "Wooded Bastion",
+        "Yavimaya Hollow",
+        "4 Forest",
+        "4 Plains",
+        "4 Swamp",
+        "So, there we have it… a Timmy-Johnny monstrosity-creation-machine ready to shuffle up and induce all sorts of hilarity. There’s enough value engines to keep us in the fight, even with all the removal in a long multiplayer game.",
+        "It’s definitely not optimal, even discounting power levels… I should either have more non-creature enchantments, or cut the enchantment-creature subtheme. Some of the smaller hosts are probably unnecessary, but hopefully the payoff for building such a menagerie is worth it.",
+        "I’ll try to play this against the other RC members in an upcoming stream, so be sure to tune in on Thursday evenings to kibitz and cheer for team monsters!"
+      ]
+    },
+    {
+      "slug": "gavins-format-of-the-month-august-2020-sideboards",
+      "url": "https://mtgcommander.net/index.php/2020/08/01/gavins-format-of-the-month-august-2020-sideboards/",
+      "title": "Gavin’s Format of the Month – August 2020: Sideboards",
+      "date": "2020-08-01",
+      "paragraphs": [
+        "From the inception of the Commander rules website until about 2011, there was a section for “optional rules” which the RC felt were interesting to some, but didn’t have enough common appeal. One rule which I was always a fond of was the use of sideboards for more high-powered games.",
+        "There wasn’t much in the vein of cEDH back then; a few groups in Ottawa and Paris played cutthroat games; but there were plenty people at the next tier down and I always felt that the use of sideboards (even in one-game “matches”) made those games much more interesting. If the other players all agree (in advance), playing with sideboards is viable variation of the core rules.",
+        "There’s nothing wrong with a Fencing match, but there’s no room for a broadsword.",
+        "To explain why, we need to dig into the RC’s stance on “answers” in Commander decks. Specifically, what do we consider reasonable expectations on a deck builder?",
+        "Should you play “answers” in your deck?",
+        "Yes. Obviously.",
+        "Interactivity is fundamental to any interesting Commander game. Even if your deck’s plan is an all-out blitz, you’re still looking to thwart your opponents’ plans by taking away their time. Most of the time, interactivity comes from cards which answer or preempt an opponent’s threats… removal, hand disruption, counterspells are obvious. Bigger creatures block attackers, flying creatures obviate a control deck’s blockers. The cycle goes on, but it is the interactions between our cards and our opponent’s game state which make Magic interesting.",
+        "That’s to to say that answers have to be singular in focus. Much of the interactivity in EDH games comes from cards which answer a threat and leave some resource behind: Stomping Indrik or Flame-tongue Kavu or Contagion Engine. That’s because longer games are more likely to resolve through attrition, and answers which trade 1-for-1 are inherently dangerous in a multiplayer environment. The term “Coup fourré” refers to an answer which immediately presents a threat… arguably the best kind of answer.",
+        "The downside to flexible answers is that they’re costed appropriately… the aforementioned “killer Kavu” is 4 mana, where Flame Slash costs 1. Creature-based answers are always sorcery speed… and as decks get more faster, the window to answer threats gets smaller. Draining Whelk is great in a 10-turn slugfest, and unplayable if someone is going to combo off by turn 6-8.",
+        "In higher powered, faster, games your answers must be more (mana) efficient… but those answers do nothing else.",
+        "In higher powered games, answers must be more (mana) efficient but efficient answers usually don’t advance your plan. They don’t enrich the ensuing game state as much as an expensive answer would (albeit, they enrich the ensuing game state more than an ineffective answer which doesn’t stop the game from ending). They’re a necessary evil sometimes; moreso as the power level rises.",
+        "How many [good] answers is enough?",
+        "The second problem with “answer” cards is that you have to draw them in time… “There are no wrong threats” and all that. With a 100 card singleton deck, the frequency with which you[1] draw any particular answer is low, which means that you need to put several in your deck to reliably have one when a threat arises. (I’m discounting the efficacy of answers against specific threats, and starting with the simple model of “every answer completely negates a particular threat”… later we’ll talk about different types of answers for different types of threats).",
+        "Counterplay is the idea that you can increase your chances to win by foiling an opponents’ plans, as well as advancing your own, and the interesting decisions which arise from balancing the two.",
+        "Unfortunately, putting too many answers in a deck is usually a bad thing, from both strategic and entertainment perspectives. Too many efficient answers and you’re not DOING anything to advance your position… too many expensive answers and you’re probably not doing anything at all.",
+        "So, how many answers fit in that goldilocks zone? It depends on how likely the threat is to occur. If you’re going to face a particular danger multiple times every game (say, a big creatures) then you want to have answers consistently… 10-20 creatures of your own, or targeted removal, etc. “Wide” creature strategies are also pretty common, so board wipes are popular… but you don’t need to have them nearly so often. 5-10 ways to deter a creature swarm: a mix of resilient blockers, sweepers, or a good crackback threat can be enough.",
+        "There are other types of cards which can threaten to take over the game along other “axes”… graveyard recursion, enchantments (From Omnipotence to Vicious Shadows), Artifacts, strategies which don’t win by attacking, etc. Perhaps the most prevalent is Land Ramp[2]… but that’s a topic for another day.",
+        "These “off-axis” threats require more specific answers… counterspells to stop infinite mana, disenchants to get rid of non-creature stax pieces. Stopping reanimator requires Bojuka Bog or Faerie Macabre, and indestructible or hexproof creatures can’t be answered by every removal spell.",
+        "Fortunately, those threats are less common… so in most Commander games we can:",
+        "Hope they don’t show up at all.",
+        "Assume they show up late enough that we can play less efficient answers which also serve to advance our board state.",
+        "Play a small number of efficient answers and hope that other players do the same, such that at least one person has an answer to an early problem.",
+        "#1 is sometimes viable, but you shouldn’t be salty when you let an opponent go unchecked (and most of us don’t like flipping coins so you’ll need to find other opportunities for skill play if counterplay isn’t your thing).",
+        "But what happens when resilient or niche threats show up regularly and repeatedly in the early game? That’s what we’re talking about when we say “high powered environment.”",
+        "What happens when we play enough answers for every type of threat?",
+        "The risk (as the RC sees it) with cut-throat EDH is that, to be reliably interactive in an environment with regular, early-game, game-ending threats a deck needs to contain a very large “critical mass” of narrow and efficient answers. To make sure you’ve got lands and at least one of the “right answers” before turn 3-4, a deck needs to play 40+ narrow answers, leaving very little room for cards which advance the game and do proactive, opportunity-for-interaction things. Instead, these decks play a small set of highly reliable, hard-to-interact with threats which take up fewer slots.",
+        "The risk with cut-throat EDH is that, to be interactive in an environment with regular, early, game-ending threats a deck needs to contain a “critical mass” of narrow answers.",
+        "Moreover, because of the math of drawing a small hand from a large deck, the number of answers that must be in the deck to reliably draw at least one means that you’ll usually draw more than one.",
+        "The result is games are a tight-knit “fencing” match of counterplay, seeing who can thread the needle of opposing answers to land a threat. This contrasts with the “broadsword” or “claymore” style of swordplay that most people look for in Commander game. There’s nothing intrinsically wrong with a “fencing matches”… they’re elegant and skill testing in the extreme. Leaning on the metaphor a bit, they’re harder for the audience to understand though and there isn’t as much room for creative expression as there is in a high-variance format[3].",
+        "The RC generally feels that creatures are central enough to Commander that players can be expected to play a reasonable number of answers to “normal” creatures… but must-answer enchantments and artifacts, indestructible creatures, and graveyard strategies are less frequent. Expecting players to pack 5-10 answers to every threat type is undesirable.",
+        "How should sideboards work? Do they help?",
+        "Hopefully, it’s obvious by this point why sideboards could make the game more interesting. By allowing game-time flexibility in deck composition, high-powered players can cut irrelevant answers and play more proactive cards[4]. The questions which arise are:",
+        "1) What’s the downside?",
+        "Regular readers[5] know that I believe every variant has a downside to go with its upside, and sideboards are no exception. The most important one is sideboards let people play cards with large caveats while often avoiding them. As long as everyone has the same opportunity that’s (probably) ok… but sideboards only work if everyone has a sideboard.",
+        "Another downside to sideboarding is that the narrow “silver bullets” which become playable are often feel-bad cards. Chill, Choke, and even Leyline of the Void can be groan-inducing when they land well… and that’s why Sideboards aren’t part of the core Commander rules. The RC doesn’t think that they enhance most playgroup’s fun quotient.",
+        "2) How would sideboards work in single-game matches?",
+        "TL;DR – sideboard after revealing all commanders.",
+        "To make a sideboard useful (see question 4), you need to know something about your opponent’s deck. I messed with the idea of allowing mid-game sideboards, but the games which need more answer specificity need it sooner not later. Fortunately, the pregame procedure for Commander has a perfect opportunity… an opponent’s commander tells us a lot about their deck (especially in focused metagames with Tiered commanders). If we know someone is playing a graveyard deck, pulling in even 2-3 silver bullets substantially decreases the chances anyone goes off with Hermit Druid on turn",
+        "3) How big should sideboards be in Commander?",
+        "Back in the days where sideboards were listed on the website, sideboards were 10 cards… I don’t actually remember where that number came from. For simplicity’s and consistency’s sake though, 15 cards is the right number. If you’re playing a game where silver bullets are allowed and needed, that gives you 3-5 cards in each of 3-5 categories, which (assuming you have 3 opponents and a few maindeck answers each) increases the chances of someone having an answer in the opening turns to a reasonable 80%+ range.",
+        "Unlike other formats , you still have to sideboard out one card for each card you bring in. Commander has a maximum deck size as well as a minimum.",
+        "4) If I’ve got a sideboard, do wishes work?",
+        "Wishes (cards which bring other cards into the game from outside) are an interesting piece of templating technology which first arose in Odyssey block… and with the rising popularity of 1-game matches for Standard (thank to Arena) they’re seeing a surge of popularity in newer sets. Unfortunately, they come with all the same caveats that sideboards do… they drastically lower the cost for feel-bad silver bullets. That’s part of why the RC doesn’t want to see wishes in Commander, and it raises the question of whether Wishboards should be a thing in games with sideboards.",
+        "Given the time restrictions on competitive games, my inclination is that wishes are probably too slow… but I’ve leery of how burning wish was so powerful in Vintage, usually fetching Yawgmoth’s Will to end the game. Wishes, like Tutors, get around the singleton nature of Commander… and tutors factor quite heavily into cEDH games. Wishes are generally more expensive than the (best) tutors. I would probably not allow opponents to play with wishes even if we were sideboarding, but YMMV and I’m really not knowledgeable enough to decide without more testing.",
+        "5) Can we use sideboards for casual/mid-power games?",
+        "[Keeping in mind that this is still a variant, and requires permission from every opponent before it applies]",
+        "Contrary to everything I’ve said above, yes you can… but everyone (starting with you) needs to obey the same kind of social contract which makes Commander work in the first place. Use your sideboard to make the game more interesting for everyone… and that means starting with a conversation about what they find intersting. Include answers which slow your opponents down, but don’t shut them out.",
+        "Better yet, bring in answers which capitalize on opponent’s predictability, and use them to do interesting things. If you tell them you’re doing so, it will have the collateral benefit of encouraging them to be less predictable!",
+        "Footnotes",
+        "[1] Granted, one of the advantages of a multiplayer is that you can be saved by other players in a sort of diplomacy/prisoner’s dilemma way. Unfortunately, it’s a tragedy of the uncommons… the person who spends a resource to stop a threat rarely comes out ahead of the other opponents who didn’t. (Again, that’s why Draining Whelk and the like are popular, because answers which put you ahead avoid this trap). Worse, the multiplayer nature can also become a race to the bottom… relying on other players to break up combos or Path to Exile an early monster means you can put more threats in your own deck.",
+        "[2] Unfortunately, there really aren’t a lot of good answers to land ramp, short of Armageddon effects which reset everyone back to square zero and make the ensuing game much less interactive. There are a few, but it’s one of the things we hope to see more of from future magic sets.",
+        "[3] As it turns out, real broadsword fighting between experts actually involves a lot of counterplay and is extremely skill-testing. The difference is that broadsword matches between casual competitors is at least interesting… fencing between amateurs is boring for everyone.",
+        "[4] They can also play more relevant answers… again, there’s nothing wrong with playing control decks if that’s what everyone wants. But at least there’s more room to think.",
+        "[5] I’m not convinced such a thing exists, but grant me the rhetorical device :)."
+      ]
+    },
+    {
+      "slug": "september-2020-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2020/09/21/september-2020-quarterly-update/",
+      "title": "September 2020 quarterly update",
+      "date": "2020-09-21",
+      "paragraphs": [
+        "It has been a quiet quarter for Commander, and we are going to keep it that way. We don’t have any changes to the Rules or Banned list this time around. We will continue to monitor the format, player experience, and so forth.",
+        "As always, we’re interested in your feedback. You can pop around to the free RC Discord server and be pretty likely to run into an RC or CAG member in a chat (or four).",
+        "We are making one small change regarding our announcements.\nThis is the last quarter in which our regular announcements will take place on\nthe Monday after a new expansion’s prerelease weekend. Starting in January 2021,\nquarterly Commander announcements will happen the Monday before a new\nexpansion’s prerelease weekend. The reasons are two-fold:",
+        "Since new sets are legal in Commander as of the\nprerelease, it only makes sense that any announcement take place before then.",
+        "This will get any possible bannings/unbannings\nand rules changes out of the way prior to the prerelease. Commander players can\nattend their prerelease (well…someday), acquire cards, and not be worried about\nrules changes the following Monday.",
+        "The Rules Committee, some of the Commander Advisory group,\nand a few “friends of the format” have been playing a format variant for the\nlast 4 month. Dubbed the “EDH Boxing League,” it has proven itself to be a very\ndifferent, fun way to play Commander.",
+        "The short version is:",
+        "Each player opens a booster box or a normal\nrelease expansion or Core set cards.",
+        "Players build their Commander deck from this\npool.",
+        "Starting each subsequent week, each player can\nopen 6 boosters of another set and add those cards to their pool. They can’t\nselect a set for which they have already opened boosters in that league.",
+        "All Commander Rules are in effect (including\nbanned cards).",
+        "There’s a full write up of the rules here. There’s also a dedicated channel for it on the Discord server.",
+        "If you’d like to see the format in action, join us on the RC\nTwitch channel (http://twitch.com/CommanderRC)\non Thursdays at 8PM EDT and Sundays at 2PM EDT.",
+        "2020 has been a challenging year for everyone. Our hope is\nthat Commander has provided some small sense of relief from the crazy over the\nlast 6 months. See you again in January!"
+      ]
+    },
+    {
+      "slug": "rc-statement-on-secret-lair-the-walking-dead",
+      "url": "https://mtgcommander.net/index.php/2020/10/02/rc-statement-on-secret-lair-the-walking-dead/",
+      "title": "RC Statement on secret lair: the walking dead",
+      "date": "2020-10-02",
+      "paragraphs": [
+        "We’re not going to bury the lede here. We’re not banning the cards from Secret Lair: The Walking Dead. We understand that this won’t sit well with some folks; we have spent a lot of the last few days listening to a wide variety of opinions, and we want to thank everyone for taking the time to share their thoughts. It was, at times, quite overwhelming. It’s clear that this is an issue that many people are passionate about.",
+        "Our decision doesn’t reflect an endorsement of these cards, but what we believe is best for Commander in the long run. If you’d like to understand how we arrived at this decision, we encourage you to read on.",
+        "We identified three major concerns during the course of these discussions, and we’ll address each and how they relate to Commander below. They are:",
+        "The availability of these cards is problematic",
+        "The existence of non-Magic IPs on cards should be discouraged",
+        "Negan is a dubious character.",
+        "There’s no support in the Commander Philosophy Document for banning these cards. They certainly present no mechanical difficulties, and taken simply as cards, don’t come close to fitting any criteria we have for banning. However, as we are always seeking to improve the document, we discussed whether banning these cards could fit under new philosophical criteria and whether using the banlist in this way was appropriate.",
+        "CARD AVAILABILITY",
+        "A concern of many players is that these cards would not be widely available, and for some countries, only available through third-party sellers. They worry that this model will be repeated in the future. We’ve heard you loud and clear on this issue. Because the cards are mechanically unique, this is the major problem most folks have. We wish that all of our friends around the globe had access to these cards. However, the RC of its own accord can’t solve that problem. What we can do—what we already have done—is add our voice to yours. Since this issue broke, we’ve been in contact with well-placed people at Wizards of the Coast to make sure that they understand your displeasure and where it comes from, as well as urging that they work towards a solution.",
+        "While we understand why people are concerned about such limited availability, we don’t believe that the problem applies to Commander in the same way it does to tournament formats. Successful tournament formats require generally equal and complete access to cards. But, one of the themes that we’ve reiterated since the earliest days of the format is that you don’t need access to every card in order to have fun playing Commander. The focus of Commander being on non-tournament play, plus the enormous cardpool available where almost everything goes, means that unique cards floating around don’t present the same kind of problem. The stakes in a Commander game is the fun of the participants, and that doesn’t require all the cards.",
+        "A problem we see with adopting a ban philosophy based on card availability is explaining it down the road. If, a year from now, someone stumbles across a copy of one of these cards, tries to use it and discovers that it is banned in Commander, they will ask why. And the explanation is unsatisfactory: people didn’t like how they were allocated. This does not make a lot of sense to the person who is holding the card, and who doesn’t own many other cards that may be out of reach for them. We want people to be able to play the cards they own, and only resort to bans when it’s problematic for the health of the format, not the wider ecosystem.",
+        "These cards are in no way a threat to the health of Commander. In fact, we see it just the opposite. We’re the only format that could bear the weight of this kind of experimentation. This is the format in which Crab Tribal is just as valid as Blood Pod. Adding a few quirky cards that aren’t ubiquitously available doesn’t threaten that.",
+        "One of the calls from the community was that we should ban these cards to “send a signal” to Wizards of the Coast for a “blatantly commercial act”. First of all, we don’t think it’s appropriate to tell them how to run their business; that’s way outside the scope of our charter. Second, the banned list isn’t the appropriate vehicle to voice our displeasure over something, nor is using it as punishment. The banned list is an abstract construct to corporate decision-makers. The right path to walk is the one we’ve gone down: real change happens from having real conversations with real people, which we have been doing since the news broke. Finally, attempting to send such a signal would be doomed to failure. It will not have the effect that people hope. The primary goal of these cards is almost certainly new-player acquisition. Wizards hopes to lure some Walking Dead fans into Magic and any interest from Commander players is just a small bonus. Banning the cards until functional reprints are available doesn’t do much either.",
+        "NON-MAGIC IP",
+        "Some folks simply don’t like the idea of The Walking Dead crossing over into Magic, a modern IP breaking an immersion barrier. We understand that feeling (none of us care at all about The Walking Dead), but also realize that almost everyone has some universe for which they’ve dreamed of having Magic cards. We don’t think it’s productive to try to gatekeep that. If you dislike it, we support you not playing with the cards. Introduction of a different IP opens Commander to audiences who might not have ever heard of Magic or the format; we welcome the new friends we haven’t yet met.",
+        "NEGAN",
+        "We’ve also heard some displeasure over the Negan character being on a card, given his (fictional) history of terrible actions. We are sympathetic to this, and did give some consideration to banning just that card. We chose not to because Negan is a villain, plain and simple. There’s no implied endorsement, sanitation or glorification of his actions. In that, he’s no different than other villains already in the Magic universe, even though as portrayed by an actor it seems closer to “real world” discomfort. No one is suggesting that by putting him on a card he should be idealized, any more so than Nicol Bolas or Yawgmoth. We will use this as an opportunity to remind each other to respect other players’ boundaries. Being empathic and accommodating is vital for a healthy gaming community; being considerate of other players makes us all better.",
+        "IN CONCLUSION",
+        "The community outcry over these cards did not go unheard. We used our relationship with people inside Wizards of the Coast to have an honest conversation about how and why so many of you felt betrayed by this process. One of the outcomes of that conversation is that they were supportive of whatever decision we made. We believe that conversation has had influence and they clearly understand the concerns. Thank you to everyone who has weighed in with their thoughts. We tried very hard to keep up with all of them, even as the Discord became overwhelming."
+      ]
+    },
+    {
+      "slug": "commander-legends-previews",
+      "url": "https://mtgcommander.net/index.php/2020/10/26/commander-legends-previews/",
+      "title": "Commander legends previews",
+      "date": "2020-10-26",
+      "paragraphs": [
+        "Thanks to our friends from Wizards of the Coast for these free previews from #CMRLegends.",
+        "You can chat about them with the good folks on the Commander RC Discord server, in the #official-previews channel."
+      ]
+    },
+    {
+      "slug": "legendary-mdfcs",
+      "url": "https://mtgcommander.net/index.php/2021/01/07/legendary-mdfcs/",
+      "title": "Legendary MDFCs",
+      "date": "2021-01-07",
+      "paragraphs": [
+        "If a Modal Double-Faced card has a legendary creature on its front face, the card can be your commander. You may cast either face from the command zone. Command tax is applicable to the card itself, regardless of which face you cast. For example, if you cast Valki, God of Lies and it then dies, casting Tibalt, Cosmic Impostor will cost 7BR and recasting Valki will cost 3B. If both faces are creatures, both faces will deal commander damage in combat."
+      ]
+    },
+    {
+      "slug": "2021-january-update",
+      "url": "https://mtgcommander.net/index.php/2021/01/25/2021-january-update/",
+      "title": "2021 January Update",
+      "date": "2021-01-25",
+      "paragraphs": [
+        "CARDS",
+        "No changes.",
+        "RULES",
+        "Clarified Rule 11.",
+        "Parts of abilities which bring other card(s) you own from outside the game into the game (such as Living Wish; Spawnsire of Ulamog; Karn, the Great Creator) do not function in Commander.",
+        "We’ve had some questions about Karn, the Great Creator’s -2 ability and whether the parts of it that don’t refer to outside the game work. They do, so we added a couple of words to remove any ambiguity from the rule. The goal is to set the default space for outside the game to empty and let playgroups choose amongst themselves if they want to fill it with anything.",
+        "ADMINISTRATIVE",
+        "Expansion of the Commander Advisory Group.",
+        "The Commander Advisory Group continues to be the best idea we’ve ever had. The passionate and insightful advice we’ve gotten from them on a broad range of Commander-related topics has been invaluable. We’d like more of that.",
+        "To that end, we will be expanding the size of the CAG. For now, we’re adding four people who represent some of the marvelous voices filling out the Commander chorus. Jim LaPage (@JimTSF) is well known for his community-building and keen Magic mind. Another sharp Magic brain, Rachel Weeks (@wachelreeks) is also co-host of The Commander Sphere podcast and graphic artist who has been a frequent guest on the Commander RC Twitch stream. DeQuan Watson (@powrdragn) is a long-time Magic community advocate and activist who hosts the Color of Magic podcast. US Army Major Greg Sablan (@gregorysablan), who we’ve been chatting with for more than a year now, represents the vast global military Commander community. You can read everyone’s full bios here. We’re excited to have them on board and happy to have their help taking the format into the future.",
+        "There’s still work to be done and room for a few more seats on the CAG. We’re aware that we still have underrepresented demographics and locations. You can expect our efforts to search for, find, and amplify great voices around the world to continue, both for CAG consideration and to further foster the values of our great Commander community."
+      ]
+    },
+    {
+      "slug": "2021-snow-battles-rules",
+      "url": "https://mtgcommander.net/index.php/2021/02/23/2021-snow-battles-rules/",
+      "title": "2021 Snow Battles Rules",
+      "date": "2021-02-23",
+      "paragraphs": [
+        "For our March 2021 streams on http://twitch.tv/CommanderRC we’ll be playing some games with a light-hearted variant called Snow Battles, using snowy cards from",
+        "Ice Age (IA)",
+        "Coldsnap (CSP)",
+        "Kaldheim (KHM)",
+        "Plus these cards from other sets:",
+        "Viscerid Drone (AL) Storm Elemental (AL) Gargantuan Gorilla (AL) Winter’s Night (AL) Centaur Omenreader (FUT) Ohran Frostfang (C19) On Thin Ice (MH1) Iceberg Cancrix (MH1) Marit Lage’s Slumber (MH1) Winters Rest (MH1) Chillerpillar (MH1) Blizzard Strix (MH1) Dead of Winter (MH1) Alpine Guide (MH1) Rime Tender (MH1) Saddled Rimestag (MH1) Frostwalla (MH1) Glacial Revelation (MH1) Conifer Wurm (MH1) Ice-Fang Coatl (MH1) Abominable Treefolk (MH1) Frostwalk Bastion (MH1) Arcum’s Astrolabe (MH1) Icehide Golem (MH1)",
+        "Banned:",
+        "Amulet of Quoz (IA)"
+      ]
+    },
+    {
+      "slug": "time-spiral-remastered-previews",
+      "url": "https://mtgcommander.net/index.php/2021/03/04/time-spiral-remastered-previews/",
+      "title": "Time spiral remastered previews!",
+      "date": "2021-03-04",
+      "paragraphs": [
+        "Thanks to our friends from Wizards of the Coast, we have these free #MTGTSR previews. They’ll certainly see play in RC games!"
+      ]
+    },
+    {
+      "slug": "strixhaven-previews",
+      "url": "https://mtgcommander.net/index.php/2021/04/02/strixhaven-previews/",
+      "title": "Strixhaven previewS!",
+      "date": "2021-04-02",
+      "paragraphs": [
+        "From a Modal DFC that will lead your deck of creepy-crawlies to an instant that will save your best creature and give you some life doing it, these two previews will certainly see play on RC tables.",
+        "Free previews courtesy of Wizards of the Coast"
+      ]
+    },
+    {
+      "slug": "2021-april-update-strixhaven",
+      "url": "https://mtgcommander.net/index.php/2021/04/12/2021-april-update-strixhaven/",
+      "title": "2021 April Update (Strixhaven)",
+      "date": "2021-04-12",
+      "paragraphs": [
+        "No Changes.",
+        "Commander is in a pretty good place right now, considering waves hands at everything, and we don’t feel the need to take any action.",
+        "We do have our eyes on some cards, but want to wait until we have more in-person play to get a sense for how they would impact the format. While webcams have been amazing for getting through the pandemic, the online environment isn’t the same as traditional paper play. As it looks like things will start to reopen over the coming months, it makes sense to take a wait-and-see approach.",
+        "While there are no rules changes, we do want to highlight a couple of features that Strixhaven brings and how they interact with the Commander rules.",
+        "1) Any card that has a legendary creature on its front face can be your commander, but in the case of Modal Double-Face Cards, you can cast either side. Both sides are subject to the same Commander Tax; it looks at how many times you have cast the card, regardless of which side you chose to cast. Strixhaven introduces Legendary creatures with sorceries on the back side. For example, you may cast Search for Blex, but it’ll cost two more mana if you cast Blex, Vexing Pest earlier in the game. Perhaps you shouldn’t have lost him the first time!",
+        "2) Learn cards cannot retrieve Lesson cards when they are cast. We are not interested in introducing sideboards into Commander, and are not comfortable with defining outside the game as all cards you own (it was defined this way years ago and led to a lot of problems and arguments.) However, the alternate mode of discard and draw works fine, as the restriction is limited to the part of the card the looks for a Lesson. Playgroups that want to make Lessons work are encouraged to define a set of rules that works for them.",
+        "We’ll be back for Adventures in the Forgotten Realms. In the meantime, we’ll continue to stream twice weekly on the RC Twitch channel (http://twitch.com/CommanderRC) on Thursdays at 8PM EDT and Sundays at 2PM EDT. Come hang out!"
+      ]
+    },
+    {
+      "slug": "dungeons-and-commander",
+      "url": "https://mtgcommander.net/index.php/2021/06/24/dungeons-and-commander/",
+      "title": "Dungeons and Commander",
+      "date": "2021-06-24",
+      "paragraphs": [
+        "Dungeons aren’t cards in the traditional sense. They can’t go into your deck, and their main function is as a specialized progress marker. That’s fine in Commander and they’ll work as normal."
+      ]
+    },
+    {
+      "slug": "the-card-wish",
+      "url": "https://mtgcommander.net/index.php/2021/06/30/the-card-wish/",
+      "title": "The Card “Wish”",
+      "date": "2021-06-30",
+      "paragraphs": [
+        "There’s a new card in D&D: Adventures in the Forgotten Realms called Wish. The short version is that the card doesn’t work in Commander.",
+        "Here’s a link to the card.",
+        "Rule 11 applies to this card, so it doesn’t work any differently than other outside-the-game cards which attempt to bring other cards in from outside the game."
+      ]
+    },
+    {
+      "slug": "july-2021-update",
+      "url": "https://mtgcommander.net/index.php/2021/07/12/july-2021-update/",
+      "title": "July 2021 Update",
+      "date": "2021-07-12",
+      "paragraphs": [
+        "ADMINISTRATIVE",
+        "Appointments to the Commander Advisory Group (CAG): Kristen Gregory and Elizabeth Rice.",
+        "Welcoming Kristen and Ellie to the Commander Advisory Group",
+        "Kristen and Ellie are both deeply invested in Commander and possess excellent Magic minds. You may have seen them on recent episodes of the Commander Rules Committee (RC) Twitch stream and elsewhere, or checked out some of their other work, so you’ll know how much they love the format. They bring the kinds of complementary and diverse voices which will make them outstanding additions to the CAG. You can check out their full bios here.",
+        "RULES",
+        "Slight modification to Rule 11 to clarify dungeon legality.",
+        "Dungeons",
+        "Dungeons are a little wonky from a rules perspective since they’re more like emblems than other cards. Once they’re ventured into, they even live in the command zone; they then leave the zone when they’re completed. They have to be considered cards so that other rules can work, but they’re not otherwise cards in the traditional sense. They can’t go into your deck; their main function is as a specialized process marker. To that end, Rule 11 is now worded like this:",
+        "Parts of abilities which bring other traditional card(s) you own from outside the game into the game (such as Living Wish; Spawnsire of Ulamog; Karn, the Great Creator) do not function in Commander.",
+        "CARDS",
+        "Hullbreacher is BANNED.",
+        "Hullbreacher",
+        "Hullbreacher has been a problem card since its release. Its ostensible defensive use against extra card draw has been dwarfed by offensively combining it with mass-draw effects to easily strip players hands while accelerating the controller. That play pattern isn’t something we want prevalent in casual play (see the Leovold ban), and we have seen a lot of evidence that it is too tempting even there, as it combines with wheels and other popular casual staples. The case against the card was overwhelming.",
+        "There remain a few similar cards that are still permitted, notably Notion Thief and Narset, Parter of Veils. The additional hoops required (an additional color pip for Notion Thief, and sorcery speed for Narset) appear to be keeping them to the appropriate level of play, though we’ll continue to keep an eye on them."
+      ]
+    },
+    {
+      "slug": "rc-monday-morning-check-in",
+      "url": "https://mtgcommander.net/index.php/2021/08/02/rc-monday-morning-check-in/",
+      "title": "RC Monday Morning Check-In",
+      "date": "2021-08-02",
+      "paragraphs": [
+        "Welcome to the Commander RC Monday Morning Check-In for the week of 2 August, 2021.",
+        "There’s been some colorful discussion on Wishes and outside-the-game\ncards in the Discord. If you’d like to\njoin in, head over to https://discord.gg/x5Q5PVg\nand jump into the #format-philosophy channel. The short version for us is that\nwe haven’t heard any new arguments on the benefits of changing Rule 11; if you\nhave something on the topic that hasn’t been brought up before, we’d love to\nhear it. We have talked about the\npossibility that Rule 10 is no longer required (it’s a holdover from the early\ndays when such things were less clear), so look for some thoughts on that in\nthe September update.",
+        "RC streaming is back on this week, as we welcome one of our Discord friends, Grant Mongin, to join us for Game 2. The action starts at 8ET on Thursday at twitch.tv/commanderRC. We’d also love to work on some version of Adventures in the Forgotten Realms constructed for streaming in the near future. There are a few sets that seem D&D-adjacent enough to make a block out of, but haven’t settled on anything yet that resonates.",
+        "The September update will be on us faster than you know; the\nway the schedules work out, we’ll have our quarterly joint RC/CAG meeting later\nthis month. If there’s something think\nis important for us to discuss, hit us up on an appropriate channel on the Discord\nserver, or if it’s short, a ping on social media."
+      ]
+    },
+    {
+      "slug": "rc-monday-morning-check-in-2",
+      "url": "https://mtgcommander.net/index.php/2021/08/09/rc-monday-morning-check-in-2/",
+      "title": "RC Monday Morning Check-In",
+      "date": "2021-08-09",
+      "paragraphs": [
+        "Welcome to the Commander RC Monday Morning Check-In for the\nweek of 9 August, 2021.",
+        "We’re happy to report that more and more streamers and video creators are having their pregame discussions on camera. While Rule 0 chats are an important element to a positive Commander experience, so we’re pleased to see folks normalizing them.",
+        "The RC will have a special guest this week on stream: the\none and only Ben Wheeler. The action gets underway at 8 ET on twitch.tv/commanderRC. In upcoming weeks, we’ve decided that each of\nthe four RC members will play an upgraded Forgotten Realms Commander deck\nfor the stream. We’ve each picked a\ndifferent one and we’re allowed to swap out ten nonland cards of our choice as\nwell as do a little tinkering with the mana base (without going too far). Sheldon’s\narticle from yesterday features his; we’ll have to see what the other three\ncome up with.",
+        "As always, if you’d like to discuss any aspect of the format\nor just hang out with some excellent people, head over to the RC Discord server\nat https://discord.gg/x5Q5PVg and jump\ninto the conversation. We’re there quite\noften, so it’s one of the best ways to get a direct line into having a chat\nwith us."
+      ]
+    },
+    {
+      "slug": "rc-monday-morning-check-in-3",
+      "url": "https://mtgcommander.net/index.php/2021/08/16/rc-monday-morning-check-in-3/",
+      "title": "RC Monday Morning Check-in",
+      "date": "2021-08-16",
+      "paragraphs": [
+        "Welcome to the Commander RC Monday Morning Check-In for the\nweek of 16 August, 2021.",
+        "The first of the Innistrad: Midnight Hunt previews\nhave dropped and we’re excited already. Wrenn\nand Seven has created quite some buzz; we suspect it won’t be the only one.",
+        "This Thursday the RC will premiere our first Adventures in\nthe Forgotten Realms games, in which we each have a different\npreconstructed deck which we’ve been allowed a ten-card upgrade. Gavin will be piloting Draconic Rage,\nToby Planar Portal, Scott Aura of Courage, and Sheldon Dungeons\nof Death. Tune in for all the action\nstarting at 8ET on twitch.tv/commanderRC.",
+        "You can keep abreast of all the things we’re doing on the RC Discord server. As always, we’re frequently available for chats about all aspects of Commander, whether that’s in the #format-philosophy channel, #deck-brewing, #rulings-and-questions, or any of another dozen or so dedicated areas. We look forward to seeing you there."
+      ]
+    },
+    {
+      "slug": "rc-monday-morning-check-in-4",
+      "url": "https://mtgcommander.net/index.php/2021/08/30/rc-monday-morning-check-in-4/",
+      "title": "RC Monday Morning Check-In",
+      "date": "2021-08-30",
+      "paragraphs": [
+        "Welcome to the RC Monday Morning Check-In for August 30, 2021.",
+        "Yesterday we held the quarterly joint RC/CAG meeting. What happens at that meeting is the RC offers to the CAG the directions we’re considering heading with the upcoming announcement, based on the joint conversations we’ve had since the previous announcement. They offer their individual recommendations, agreement or dissention, and ideas on how to implement and/or message our decisions. Remember that the CAG is about twelve unique perspectives, not any unified stance, so there are bound to be some thought-provoking sparks. The RC then meets before announcement date to put the finishing touches how we’ll proceed.",
+        "You’ll see our final result for this quarter on Monday, 13 September. Until then, enjoy the opening of preview season for Innistrad: Mightnight Hunt!"
+      ]
+    },
+    {
+      "slug": "september-2021-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2021/09/13/september-2021-quarterly-update/",
+      "title": "September 2021 Quarterly Update",
+      "date": "2021-09-13",
+      "paragraphs": [
+        "RULES",
+        "Rule 10 is removed. Rule 11 is renumbered to Rule 10.",
+        "CARDS",
+        "Worldfire is Unbanned",
+        "Golos, Tireless Pilgrim is Banned",
+        "Rule 10, which stated that commanders were subject to the legend rule, was created in the days when the legend rule was less stable; the rule remained as an artifact of that time. It’s not a Commander-specific rule, but simply existed as a clarification. Since it’s redundant, we chose to eliminate it. This change is administrative only and will have no impact on how games are played. Rule 11 bumps up to Rule 10.",
+        "Worldfire was once banned due to the problematic interaction with floating mana and having access to your Commander. We want to foster a Commander environment where 8- and 9-mana spells are viable and likely to show up in a game, so we evaluate the expensive ones in that context. Unlike Coalition Victory and Biorhythm, which we continue to believe are problematic in that environment, the level of effort needed to make Worldfire effective is sufficient that we suspect it will not be as much of an issue. There are already cheaper ways to do similar things in the format. We believe the social contract and robust pregame discussions will keep Worldfire out of games in which it doesn’t belong.",
+        "Golos, Tireless Pilgrim has been a much-discussed card that is both popular to play with and unpopular to play against. There are many problems with the card, but the greatest is that in the low-to-middle tiers where we focus the banlist, Golos is simply a better choice of leader for all but the most commander-centric decks. Its presence crushes the kind of diversity in commander choice which we want to promote. You can drop in Golos and a few 5-color lands into a random deck and get all the ramp and card advantage you would ever want from a commander, with no worries about your mana base. Golos’ ability effectively reduces the commander tax to one and once you hit seven mana (with Golos assuring that you have WUBRG and helping you get there quickly), you don’t need to do anything for the rest of the game except cast spells for free—something we always want to be careful about. We’ve talked to the folks in Studio X and they understand the problems created by generically-powerful five-color commanders that don’t have WUBRG in their mana cost. We don’t expect similar cards to come from them in the future, so a surgical strike now makes sense. We understand that many players love Golos, so we don’t take this action lightly. In the end, the health of the format is our primary concern and we find Golos unhealthy. While Kenrith, the Returned King is a similarly flexible and popular commander for good stuff five color decks, we see it as a clear step down from Golos."
+      ]
+    },
+    {
+      "slug": "rc-statement-on-secret-lair-stranger-things",
+      "url": "https://mtgcommander.net/index.php/2021/10/14/rc-statement-on-secret-lair-stranger-things/",
+      "title": "RC Statement on Secret Lair: Stranger Things",
+      "date": "2021-10-14",
+      "paragraphs": [
+        "The cards from Secret Lair: Stranger Things will be\nlegal in Commander. Like with any cards,\nthey’ll be judged on their individual merits. \nIf any of them demonstrate that they’re unhealthy for the format, we’ll\ntake appropriate action.",
+        "To clarify, Friends Forever is a limited-scope, partner-like\nability. Any two creatures with Friends\nForever can be your commanders. They do\nnot interact with creatures that have the normal partner ability (Rule 702.124a).",
+        "Although we’re not the biggest fans of mechanically-unique, limited-availability cards, the folks at Wizards of the Coast have improved their processes, making the Secret Lair drops more available to more people for longer–especially since the cards will be getting Magic IP equivalents starting in Streets of New Capenna. We strongly encourage them to continue this trend.",
+        "If you’d like to talk about any of this further, we’re happy to invite you to the RC Discord server’s #format-philosophy channel for good faith discussions."
+      ]
+    },
+    {
+      "slug": "innistrad-crimson-vow-preview",
+      "url": "https://mtgcommander.net/index.php/2021/11/05/innistrad-crimson-vow-preview/",
+      "title": "Innistrad: Crimson Vow Preview",
+      "date": "2021-11-05",
+      "paragraphs": [
+        "Here’s the sweet preview that our friends from Wizards of the Coast sent us:"
+      ]
+    },
+    {
+      "slug": "november-2021-quarterly-update-crimson-vow",
+      "url": "https://mtgcommander.net/index.php/2021/11/08/november-2021-quarterly-update-crimson-vow/",
+      "title": "November 2021 Quarterly Update (Crimson Vow)",
+      "date": "2021-11-08",
+      "paragraphs": [
+        "No changes",
+        "The back-to-back nature of the two Innistrad releases made for a very short announcement window and not one we want to take action in. We’re pretty happy with where things are and look forward to the influx of cards from Crimson Vow.",
+        "Our next announcement will be for the Kamigawa: Neon Dynasty release, on February 7."
+      ]
+    },
+    {
+      "slug": "unfinity-and-the-acorn-symbol",
+      "url": "https://mtgcommander.net/index.php/2021/11/29/unfinity-and-the-acorn-symbol/",
+      "title": "Unfinity and the Acorn Symbol",
+      "date": "2021-11-29",
+      "paragraphs": [
+        "Today’s Unfinity announcement included the introduction of the acorn watermark as the new method to distinguish what were previously silver-bordered cards.",
+        "We will be updating the rules for card legality to make the acorn symbol equivalent to silver-borders; they’re not allowed by default (but should be encouraged among playgroups!)",
+        "We considered allowing them – Commander is not a tournament format, so philosophically it aligns with Mark Rosewater’s points about un-cards – but while some of the classes of cards that get an acorn symbol would be fine (art-based abilities, for example) others are not (physical dexterity cards) and further trying to split would descend to specific card lists. Those might be viable as an optional addition, but not something we would look to make default.",
+        "Set looks like a ton of fun, though. Looking forward to it! As always, you’re welcome to join us on the RC Discord server to chat about it."
+      ]
+    },
+    {
+      "slug": "thanks-to-our-discord-subscribers",
+      "url": "https://mtgcommander.net/index.php/2021/12/16/thanks-to-our-discord-subscribers/",
+      "title": "Thanks to Our Discord Subscribers",
+      "date": "2021-12-16",
+      "paragraphs": [
+        "We’ve just hit 5,000 subscribers to the RC Discord, so we want to say thanks to everyone who has joined us and taken part in the many good faith discussions we’ve had in the various channels.",
+        "We promised that the 5,000th subscriber would get the choice of two signed Sheldon Menery tokens (one from SCG, one from Inklin Customs) or the ritual burning of said tokens. The winner, @Tokee, a rabid Krark fan, asked instead if we could ritually burn two Krark cards. We’ll be making that happen in an upcoming tweet.",
+        "Here’s to the sky being the limit for the RC Discord server. We’ll see you over there soon. Next stop, 10,000!"
+      ]
+    },
+    {
+      "slug": "rc-monday-morning-check-in-5",
+      "url": "https://mtgcommander.net/index.php/2022/01/17/rc-monday-morning-check-in-5/",
+      "title": "RC Monday Morning Check-In",
+      "date": "2022-01-17",
+      "paragraphs": [
+        "Welcome back to the feature that we’re rebooting on the RC website, a brief Monday morning check-in from one of our members.",
+        "Today it’s two simple reminders. First, our next Quarterly Update, always scheduled the Monday before the Pre-Release, will be on 7 February. We look forward to the Kamigawa: Neon Destiny previews starting in earnest next week.",
+        "Second, for those of you who are budding Commander content creators, there’s space for you to share the links for your work on the Commander RC Discord server, in the channel self-promotion. We know that breaking into the content creation game can be difficult. Here’s our way of providing a bit of help, getting new folks’ content in front of more eyes.",
+        "We’re always active over on the Discord server, so if there’s any topic you want to chat about, just drop on by!"
+      ]
+    },
+    {
+      "slug": "rc-monday-morning-check-in-6",
+      "url": "https://mtgcommander.net/index.php/2022/01/24/rc-monday-morning-check-in-6/",
+      "title": "RC Monday Morning Check-In",
+      "date": "2022-01-24",
+      "paragraphs": [
+        "After a few sneak peeks a few weeks back, later this week we’ll see the first deep dive Kamigawa: Neon Destiny previews. While you’re waiting, you can review the State of the Format 2022 article.",
+        "The joint RC/CAG meeting is coming up on 30 January, so if there’s anything you want to bring up, now’s the time. We generally bring some closure to topics we’ve discussed over the previous quarter, but if there’s something you think deserves last-minute consideration, we’re listening. Head on over to the RC Discord server’s #format-philosophy channel and join the already-lively discussion."
+      ]
+    },
+    {
+      "slug": "sneak-peak-for-mtgneo",
+      "url": "https://mtgcommander.net/index.php/2022/02/04/sneak-peak-for-mtgneo/",
+      "title": "Sneak Peak for #MTGNEO",
+      "date": "2022-02-04",
+      "paragraphs": [
+        "Thanks for our friends at WotC, we can preview this cool little beater, who provides a card advantage engine and survives wraths in the meantime. Enjoy!"
+      ]
+    },
+    {
+      "slug": "february-2022-update",
+      "url": "https://mtgcommander.net/index.php/2022/02/07/february-2022-update/",
+      "title": "February 2022 Update",
+      "date": "2022-02-07",
+      "paragraphs": [
+        "Administrative",
+        "Slight modification in how RC and CAG will structure future quarterly meetings.",
+        "Rules",
+        "No Changes",
+        "Cards",
+        "No changes",
+        "It’s new year and Commander continues to grow in every context: more players, more games, more content, and more cards. All of those are good things, but each comes with challenges. Each applies pressure to the format and to play groups in various ways. We’ll have some articles coming out this season talking about how you can recognize stress fractures in your group.",
+        "There are several cards which are popular topics of concern on the internet (such as Tergrid, God of Fright, Dockside Extortionist, and Thassa’s Oracle), but none of them have reached problematic levels of play in our target demographic (games governed by a strong social contract). The RC feels that all of them can be handled via discussion among the players before a game, and that it’s not too difficult to draw a line between reasonable and unreasonable uses. For groups where no social contract exists this is more challenging, but building trust via communication continues to be the best tool players have to create enjoyable games.",
+        "We’ve added a couple of new entries to the FAQ page, clarifying what we think of as the difference between Rule Zero and the social contract of the format, as well as our suggestion for how to handle Commander events at local game stores.",
+        "Finally, the RC is making some small internal adjustments to the way we interact with CAG members to ensure everyone on the advisory group has clear channels to express their opinions and relay their observations. The short version is that we’ll be meeting with them formally in smaller groups as we approach the quarterly announcements. It’s nothing drastic, we’re just putting more time into gathering information from trusted sources.",
+        "As always, you’re welcome to come over the RC Discord server to chat with us about this update, which has its own thread."
+      ]
+    },
+    {
+      "slug": "rc-snc-preview-card",
+      "url": "https://mtgcommander.net/index.php/2022/04/15/rc-snc-preview-card/",
+      "title": "RC SNC Preview card",
+      "date": "2022-04-15",
+      "paragraphs": [
+        "Just in case the wording is a little confusing, you can exile up to one creature per player (to include yourself).",
+        "Thanks to our friends from Wizards of the Coast for this exciting free preview card!"
+      ]
+    },
+    {
+      "slug": "april-2022-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2022/04/18/april-2022-quarterly-update/",
+      "title": "April 2022 Quarterly Update",
+      "date": "2022-04-18",
+      "paragraphs": [
+        "ADMINISTRATIVE",
+        "No Changes",
+        "RULES",
+        "No Changes",
+        "CARDS",
+        "No Changes",
+        "We’re comfortable where the format is at the moment, especially given that it hasn’t been a full quarter since our last update. As we get back fully into in-person play, we’ll see how or if the landscape changes. We’ll also see if the significant uptick in cards which make Treasures will bring any deeper consideration regarding Dockside Extortionist.",
+        "Our next scheduled quarterly update is in conjunction with the release of Dominaria United in late summer/early fall. Between now and then, we look forward to enjoying what new things come to us in Commander Legends: Battle for Baldur’s Gate.",
+        "As always, we have a channel on the Commander RC Discord server dedicated to a good-faith discussion on format philosophy. If you have questions or comments, pop on by and join the more than 6,000 friends willing to engage on this and a host of other topics. See you there!"
+      ]
+    },
+    {
+      "slug": "rc-2x2-preview-cards",
+      "url": "https://mtgcommander.net/index.php/2022/06/24/rc-2x2-preview-cards/",
+      "title": "RC 2X2 Preview cards",
+      "date": "2022-06-24",
+      "paragraphs": [
+        "Check out these sweet preview cards sent to us free by our friends at Wizards of the Coast. The first was an early icon of the format since it came out in Planar Chaos. It looks sweet in any treatment. The second will slot nicely into a deck led by the first.",
+        "Intet, the Dreamer, art by Dan Scott",
+        "League Guildmage, art by Svetlin Velinov"
+      ]
+    },
+    {
+      "slug": "the-2021-commander-alter-project",
+      "url": "https://mtgcommander.net/index.php/2022/06/30/the-2021-commander-alter-project/",
+      "title": "The 2021 Commander Alter Project",
+      "date": "2022-06-30",
+      "paragraphs": [
+        "In recent years, Magic: the Gathering has offered Commander players many unique experiences to enhance the game—the creation of fresh new card types, mechanics, strategies, and, dare I say, “power levels.” Tapping creatures to crew Vehicles like Consulate Dreadnought enabled a new way to turn creatures sideways. Mutating Commanders such as Nethroi, Apex of Death allowed players to amplify creatures’ abilities while retaining the inherent beastly modes of already powerful creatures. Modal Double-Faced Cards (MDFCs) presented a choice between two modes as they are played, essentially netting you the possibility of having a second card, or even more as in the case of Valakut Awakening // Valakut Stoneforge, for the price of one. Partner Commanders have enabled combinations to build the ideal color identity would not be possible otherwise—Vial Smasher the Fierce and Thrasios, Triton Hero come to mind. The overwhelming use of Treasure token generators like Dockside Extortionist and Smothering Tithe presented a new challenge to players, forcing them to unearth older cards like Corrosion or Energy Flux to prevent Treasures from being used on later turns. What a time to be alive!",
+        "I want to shift away from gameplay for a moment and draw your attention to an aspect of Magic that has provided yet another unique experience for our format’s players. This experience involves the allure of playing with alternate artwork versions of our favorite cards. By no means is the concept new—we’ve seen different card arts on pre-release foils, FNM promos, reprints, and in more recent years, Expeditions, Invocations, Masterpieces, and Secret Lair products. Alongside these developments over the last decade, are the increased number of hand-painted versions by “alters artists”. Upon request, these artists modify the original art on the card and replace it with fan artwork of any type that suits a client’s request. Hand-painted alters gives Commander players a unique experience by personalizing their decks, providing visually captivating encounters, and also brings different life to the game.",
+        "In 2021, I combined my position on the CAG with my position at Sablan MTG Alters (a.k.a. The Painter’s Servant on Twitch), and organized a fun project involving 16 different hand-painted alters by 16 different artists worldwide, one for each member of the CAG and RC. I was able to round up a number of these artists from across the globe to create art for each of the RC’s and CAG’s favorite Commanders. Holding these cards, we can very easily see that personalizing a commander brings something unique to its owner.",
+        "How personal? Take a look at three alters done on Karador, Ghost Chieftain by Luke Emmerton of Luey Dragons MTG Alters, Cromat by Sally Stokes of S2 Alters, and Breya, Etherium Shaper by Brandon Brown of Modfly Alters. Luke and Sally did a phenomenal job recreating Sheldon and Josh Lee Kwai’s portraits. The recreation of Olivia Gobert-Hicks’ favorite Commander is one that speaks to her profession as a jeweler, with Jet, Ruby, Sapphire and Pearl jewels to match Breya’s color identity!",
+        "In personalizing three alters done on Zedruu, the Greathearted by Catherine Berthiaume of Level Up Alters, Kozilek, the Great Distortion by Eddie James of Djsteps Alter, and Titania, Protector of Argoth by Kumi Kanda Yoshino of Sablan MTG Alters, each of the artists took into consideration some of the recipients’ interests and incorporated reference material in their works. Recall the Magic Lampoon article “It is the Will of Zedruu” that Toby Elliott is very fond of, and how the references in the alter include goblins, a parking ticket, a sandwich, and of course Howling Mine. And then there’s Rachel Agnes, whose outside Magic interests include the movie Fear and Loathing in Las Vegas, and Shivam Bhatt whose anime and manga interests include Oh! My Goddess as seen below:",
+        "Professional Alters Artists take pride in their handpainted renditions and no matter what side you are on a battlefield encounter, seeing their alters can be breathtaking. In stating that, an artist’s expertise is easily misunderstood by most players; any of these artists will tell you that painting on a 2.5” x 3.5” canvas is nothing to laugh at, and many hours goes into every alteration. These artists leverage many tools to strive for perfection, such as extreme detail, thinness of paint, likeness of reference, variety and matching of colors, all in service of the recipient’s desired intent on a flat surface. Take, for instance, the below works on Yidris, Maelstrom Wielder by Michiko Kanda Sablan of Sablan MTG Alters, Nin, the Pain Artist by Toriy Abdel of Magic Fantasy, and on Arixmethes, Slumbering Isle by Marisa Capitao of Captain Magic Altered.",
+        "The Ydris alter is not unlike Marvel’s Wolverine as seen in this Jim Lee cover with Omega Red—Michiko’s foil embellishment on the adamantium and carbonadium parts is exquisite. Jim LaPage’s off-Magic pastime is in playing Legend of the Zelda video games, and Toriy did a splendid job trying to capture as many of the game’s characters on the canvas — the detail looks excruciating! On the right, Scott Larabee’s ever-dreadful Kraken is a beautiful rendition of a card he once designed and plays often on the RC’s twitch stream. Marisa use of tromp l’oeil and color contrast conveys a unique sense of magnitude and grandeur. Imagine if there was an actual octopus of that size! Achieving these levels of excitement is always a goal for professional alters artists.",
+        "The last facet of hand-painted altered artwork I want to capture is how each individual alter on a card, within the 99 or at the helm, brings life to a Commander game. While alters already provide enhanced visual appeal, they also have the ability to draw out its owner’s passion and its deck’s purpose. As I continued to work with each of the alters artists in this project, the artists were able to communicate with the RC and CAG and articulate their desires to the team. The typical process when commissioning an alter is for a client to either be very specific about what is desired on a card, or allow the artist to use their own imagination to paint what they believe is requested. At the end of the process, both the artist and the client should be satisfied with the new art — any artist who considers this to be a profession will work hard to spark joy for their clients. In that respect, the below are the remaining original hand-painted works as interpreted by the artists in their respective styles:",
+        "Catherine Chandler-Tressler of her Alter Lab completed Adam Styborski’s Slimefoot, the Stowaway as a border extension with Saproling images added to the front of the ability box. Michelle Lizak of Mllizavx MTG Alters was requested by Charlotte Sable to redraw Alesha, Who Smiles at Death as if she were reaching into the abyss of creatures that may have been previously Buried Alive. Michael Beausoleil of MRB Alters took Rachel Week’s personal love of Pheldagriff and gave it a Dr. Seuss flavor in art and prose!",
+        "Jom Semah of Jom Alters transformed DeQuan Watson’s Rith, the Awakener using his personal vibrant color style and shading while highlighting the dragon’s ability to create Saprolings in the form of petals. Istvan Bukovski of Art Dark envisioned for Elizabeth Rice a new take on Memnarch—with a Phyrexian-like, sinister look which as lore has told, was a result of a Mirari incarnation driven mad by a mysterious oil that he is holding in his hand. Maria Sondergaard Petersen of MSJ Alters MTG Art reproduced her signature, and always surreal, pastel color palette onto Kristen Gregory’s Aurelia, the Warleader. Lastly, Annalisa Forghieri of Shivan Altered Art, went above and beyond and took on the challenge of doing a double-sided full art replacement for Gavin Duggan’s Avacyn Avacyn // Avacyn, the Purifier. She then challenged herself even further by applying a stained glass technique to both sides, fully accentuating the ethereal flavor of the devastatingly beautiful angel.",
+        "If you are not already familiar with altered artwork in Commander, hopefully this gives you a peek into the why and the how. Gameplay aside, the Commander experience continues to change but players will always find a passion for their decks and enjoy their Commanders in different ways. Altering cards helps set the foundation for a personalized and unique build, enables a visually captivating experience, and breathes imaginative life into the game we all love. As we often say, Commander isn’t necessarily about winning. Rather, it is a game where a social contract exists to allow players to enjoy the game in many ways. Having altered artwork, especially on the Commander, is one way method of calling attention to the card at the helm.",
+        "In closing, I would like to express special thanks again to all of the alters artists who painted such wonderful works. For more information on the artists, contact information, and worldwide locations spanning Asia, Europe, Australia, and North America, feel free to see visit the official Commander website gallery for the images here."
+      ]
+    },
+    {
+      "slug": "2022-august-rc-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2022/08/29/2022-august-rc-quarterly-update/",
+      "title": "2022 August RC Quarterly Update",
+      "date": "2022-08-29",
+      "paragraphs": [
+        "Cards",
+        "No Changes",
+        "Rules",
+        "No Changes",
+        "Administrative",
+        "Commander Advisory Group (CAG) additions",
+        "At the moment, there are no cards which we feel need banning. We recognize that there has been a fair amount of discussion of both Dockside Extortionist and Thassa’s Oracle. For the moment, we believe that both of these cards have been self-selected to the appropriate tables. Dockside Extortionist is far closer to the line due to the recent uptick in Treasure-related cards; it will remain firmly in our sights. Thassa’s Oracle remains distant enough that we don’t consider it a serious cause for concern. When it comes to evaluating cards for banning, it’s not just what a card does (its power), but what a card does to the broader format (its impact). We don’t currently see a negative enough impact",
+        "Quite a bit of energy has gone into discussing one of the community’s most talked-about issues, untrusted games—those in which you don’t know the other people you’re sitting down with. This is a tough nut to crack. Foremost, we don’t believe it’s an issue that we can ban our way into solving. What we think we can do is help not just players, but LGS owners/managers and event organizers, with some best practices and other advice on how to craft the kind of Commander environment they want. There isn’t a single, homogenized view among all the people who are running Commander in various places, so one of our new efforts going forward will be to provide those folks with some living documentation that will help them get to where they’d like to go.",
+        "One of the other things we’ve spent time on is RC expansion. We’ve conducted two rounds of interviews over the last few months and are on the verge of making a decision. We aren’t going to make it at the moment, but we expect to announce the addition(s) before the next quarterly update–likely some time in the middle of September. As we’ve been thinking about RC membership, we’ve taken the opportunity to talk with some folks that we’d love to hear more from.",
+        "To that end, welcome three outstanding individuals onto the Commander Advisory Group: Rebell, Benjamin Wheeler, and Tim Willoughby. Rebell brings deep knowledge of the format across all levels of play and she combines it with an insatiable drive for building high-quality, inclusive communities. Few people know community-built formats better than Wheeler, who was responsible for crafting both Canadian Highlander and Gladiator, then bringing them to the Magic forefront. His propensity for building oddball Commander decks is now legendary. Tim was an early adopter of EDH, jamming games with Sheldon and other judges as early as 2005 in the after-hours of professional Magic events. His essay on why each card is banned is commonly regarded as the best of its kind and will be adapted for inclusion on the RC website. Each of our new members brings to the table a unique voice paired with a first-rate Magic and Commander mind. We look forward to their advice on both existing and new projects. You can check out their bios over on the RC website.",
+        "There’s a specific channel on the Commander RC Discord server dedicated to discussing the quarterly updates. We look forward to you stopping on by and discussing it, as well as a host of other topics, with now more than 7,000 friends."
+      ]
+    },
+    {
+      "slug": "announcing-new-rc-members-olivia-gobert-hicks-and-jim-lapage",
+      "url": "https://mtgcommander.net/index.php/2022/09/12/announcing-new-rc-members-olivia-gobert-hicks-and-jim-lapage/",
+      "title": "Announcing New RC Members – OLIVIA GOBERT-HICKS and JIM LAPAGE",
+      "date": "2022-09-12",
+      "paragraphs": [
+        "Please join us in welcoming Olivia Gobert-Hicks and Jim Lapage to the Rules Committee!",
+        "After multiple rounds of interviews with some fantastic candidates, Olivia and Jim demonstrated a deep understanding of the Commander Philosophy, the right outlook for successfully managing a format, and a bunch of great ideas that we’re looking forward to exploring further. We’re excited to have them onboard and helping to shape the future of Commander.",
+        "Olivia was on the leading edge of webcam streaming of Commander, nearly a year before the pandemic and well before it caught on across the community, providing a positive blueprint for the practice. This is just one example of the kind of foresight and insight into the format that she brings to bear. Infused with the spirit of the format, her passion and power make her a significant representative for Commander to the groups that she will interface with as an RC member, from the wider community to design teams in Studio X. She is a leader in the truest sense.",
+        "Jim possesses one of the keenest minds in Magic. His ability to understand, dissect, and articulate difficult ideas, thoughts, and processes is unparalleled, uniquely qualifying him as one of the format’s primary architects. His work demonstrates a belief in the power of Commander as a social format and force for positive change. He is equally at home interacting and communicating with diverse groups, offering the opportunity to distill input from across the broad Commander player base. He is the type of thinker who will help chart a smooth course for steering Commander into the future.",
+        "We could spend a whole lot more time going on about Olivia’s passion for the format or Jim’s ability to break down a problem in great detail, but let’s have them say a few words about themselves.",
+        "Olivia:",
+        "I played my first game of Magic in an eight player two-headed giant Commander pod in 2014 and have never looked back. My enthusiasm for the format and love of creating cool things has led to me cosplaying Magic characters at events, streaming on my Twitch channel, co-hosting my own Commander show, and serving on the CAG since 2019.",
+        "I want to use my time on the RC to help assist players in having the best possible experience, provide resources and ideas to players to keep things fresh and engaging. My hope is that I can help others find the same sense of community, discovery, and most simply, fun, that the format has given me over the years.",
+        "Outside of Magic, I’m trained as a master jeweler – which may explain my love for artifacts! I have also worked on numerous political campaigns, and facilitated fundraisers for charities and causes close to my heart. In my free time, I enjoy playing Path of Exile, lifting weights, and making too many cool props for LARP.",
+        "Jim:",
+        "I started playing Commander in original Innistrad when I discovered that Shield Sphere wasn’t legal in Modern, and that pretty well sums up my deck-building style. I value the freedom of exploration that Commander provides in Magic, specifically when building extremely unusual and sometimes powerful decks. In 2018 I started a Youtube channel showcasing a mix of casual and competitive social gameplay, combo explanations, and analysis of the strategic and social aspects of the format.",
+        "In the past I’ve used my platform to help destigmatize high-powered play and to showcase the unique experiences available in underexplored corners of the format. This often involved communicating my own motivations for playing the game. I’d like to continue this work by creating concrete tools and methods that event organizers can use to communicate realistic expectations about the play environment they’re creating. I want to use my role in format leadership to help others explore and appreciate the full breadth of experiences available in Commander.",
+        "In my spare time, I enjoy cooking and baking; crossword puzzles; escape rooms and logic puzzles; and camping and hiking. When not playing Magic I’m playing Slay the Spire, Diablo III, or any game from the Legend of Zelda series.",
+        "If you want to hear more of their thoughts – and you should! – they’ll be in the channel #rc-expansion-welcome on the RC Discord server starting at 11:30 AM Eastern for an hour or so. You’ll be able to find them, along with the rest of us, regularly in other channels on the server, always happy to talk about Magic’s Greatest Format."
+      ]
+    },
+    {
+      "slug": "unfinity-preview-cards",
+      "url": "https://mtgcommander.net/index.php/2022/09/23/unfinity-preview-cards/",
+      "title": "UNFINITY PREVIEW CARDS",
+      "date": "2022-09-23",
+      "paragraphs": [
+        "Our friends at Wizards of the Coast have provided us with a couple of free preview cards for the Unfinity set. When they asked us what kind of card we would like to preview, we said “Well, we’re big fans of Clones.” Somehow the email seems to have gotten garbled, because they sent us",
+        "We wrote them back that there had been some confusion and we were talking about copies. They apologized and sent us another card.",
+        "Buncha jokers over there in Renton, I tell you.",
+        "But Wait, There’s More",
+        "We have a special bonus card today!",
+        "I think they kind of missed an opportunity to make the Scryfall folks cry (well, another opportunity) by not naming this Very Cryptic Command. Looking forward to the textless version in a few years!",
+        "Unfinity brings some crazy new cards to the Commander table, some of which you’ll need to have pregame discussions about. Remember that cards with the acorn holostamp are not legal by default, but the rest (including the ones above)… go crazy. It’s clear that the folks at Wizards did."
+      ]
+    },
+    {
+      "slug": "unfinity-update",
+      "url": "https://mtgcommander.net/index.php/2022/10/07/unfinity-update/",
+      "title": "Unfinity UPDATE",
+      "date": "2022-10-07",
+      "paragraphs": [
+        "We promised an update on Unfinity, because of all the crazy new things that have been introduced in the set.",
+        "In short: There are no rules changes. What this means is:",
+        "Cards from Unfinity without acorn stamps are legal to play by default in Commander. Cards with acorn stamps are not.",
+        "Stickers can be played; if you don’t have any, our understanding is that there will be an online tool to let you generate some sheets. A reminder that you can only sticker your own cards (or sleeves, in most cases).",
+        "Attractions are legal. This caused the most internal debate, as attractions really play in some spaces we are wary of in Commander. However, attractions are not defined as traditional cards, and don’t live outside the game, so they do work within the rules framework we have. Making them illegal would have required changing the rules quite substantially (or banning the entire class of cards), and we don’t think they are problematic enough to justify a change.",
+        "Squirrels still rule.",
+        "Enjoy Unfinity!"
+      ]
+    },
+    {
+      "slug": "brothers-war-preview",
+      "url": "https://mtgcommander.net/index.php/2022/11/04/brothers-war-preview/",
+      "title": "Brothers’ War Preview!",
+      "date": "2022-11-04",
+      "paragraphs": [
+        "Thanks to our friends from Wizards of the Coast, we get to share with you this most excellent free preview from The Brothers’ War, which we revealed last evening on the Commander RC stream. Behold Slagstone Refinery:",
+        "May you make many Powerstones and enjoy them in good health!"
+      ]
+    },
+    {
+      "slug": "november-2022-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2022/11/07/november-2022-quarterly-update/",
+      "title": "November 2022 Quarterly Update",
+      "date": "2022-11-07",
+      "paragraphs": [
+        "Cards",
+        "No Changes",
+        "Rules",
+        "No Changes",
+        "Administrative",
+        "No changes*",
+        "The asterisk on Administrative Changes is a reminder that we added two folks, Olivia Gobert-Hicks and Jim Lapage, to the Rules Committee. Then all six of us descended on Magic 30 in Las Vegas. We embraced the opportunity to get out into the crowd and not just play, but talk Commander with a fairly large number of people.",
+        "The overwhelming sentiment that we found at M30 is that Commander is in a pretty healthy space. There are still a few anxieties, like how to make the best of playing in games with strangers. We continue to work internally on brainstorming just how we might help relieve those fears. We also continue to encourage you to have good pregame conversations with folks who you have just met. The best games are the ones in which everyone is on the same page.",
+        "As far as cards are concerned, nothing has crossed the line into being dangerous enough across the broad spectrum of the format to warrant a ban. We’ll continue to keep our eye on hot-button cards, like Dockside Extortionist. If it or any other card creeps out of the corners of the format to have a large-scale negative impact, we’ll take action.",
+        "As always, please drop by the RC Discord server if you’d like to talk about format philosophy or any of the myriad topics we have there. It’s the place you’re most likely to catch one of us, just hanging out and ready to chat.",
+        "We’ll see you in January for Phyrexia: All Will Be One. Until such a time, let The Brothers’ War begin!"
+      ]
+    },
+    {
+      "slug": "rc-statement-on-poison-counters",
+      "url": "https://mtgcommander.net/index.php/2023/01/19/rc-statement-on-poison-counters/",
+      "title": "RC Statement on Poison Counters",
+      "date": "2023-01-19",
+      "paragraphs": [
+        "We understand that the new toxic ability from Phyrexia: All Will Be One has folks asking about raising the number of poison counters in Commander. We’ll keep an eye on how it goes, but don’t see a need to take action before we’ve experienced the cards out in the wild. Back when he was a member of the Commander Advisory Group, Jim did a great video on the topic, which pretty much still encapsulates how we feel.",
+        "As always, if you’d like to discuss this (or any other\ntopic), head over to the RC Discord,\nwhere there are specific channels to do just that."
+      ]
+    },
+    {
+      "slug": "rc-mtgone-preview-card",
+      "url": "https://mtgcommander.net/index.php/2023/01/20/rc-mtgone-preview-card/",
+      "title": "RC #MTGONE Preview Card",
+      "date": "2023-01-20",
+      "paragraphs": [
+        "Thanks to our friends at Wizards of the Coast for this free preview, we’re delighted to show you Kethek, Crucible Goliath:"
+      ]
+    },
+    {
+      "slug": "january-2023-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2023/01/30/january-2023-quarterly-update/",
+      "title": "January 2023 Quarterly Update",
+      "date": "2023-01-30",
+      "paragraphs": [
+        "Cards",
+        "No Changes",
+        "Rules",
+        "No Changes",
+        "Lots of new toys, Phyrexian and otherwise, to play with, and we aren’t seeing anything that’s currently threatening our goals for the Commander experience.",
+        "Some folks have been asking about the number of poison counters in the wake of Phyrexia: All Will Be One. We’ll obviously keep an eye out, but at the moment we don’t see a need to raise it; the mechanic has not historically been all that strong due to the need to go it alone in killing people. Once everyone has had a chance to play with the new cards and mechanics and the immediate enthusiasm for the current set has faded a bit, we’ll see if action is needed.",
+        "While Sheldon’s article may have raised some eyebrows about Elesh Norn, Mother of Machines, the RC has had no discussions about banning it. Some of us had concerns about the design: stapling a casual-popular mechanic onto a casual-dangerous mechanic comes with some risks that are unrelated to power level, but there’s absolutely no way that would lead to a zero-day ban, and we doubt any action will be needed in the future.",
+        "We’ve publicly had our eye on Dockside Extortionist for a while now, and have ultimately concluded that, unless there’s a sudden surge into more casual spaces – where it hasn’t really thrived due to the lower density of cheap, fast mana – we don’t anticipate taking action on it. It’s a ridiculously powerful card, but scales with the rest of the table, and at the point it becomes broken, plenty of other broken stuff is already happening.",
+        "We’ll be back with our next update on April 10th, with March of the Machine. Until then, come hang out with all the great people in the MTGCommander.net discord to talk about the format!"
+      ]
+    },
+    {
+      "slug": "rc-march-of-the-machine-preview-card",
+      "url": "https://mtgcommander.net/index.php/2023/03/31/rc-march-of-the-machine-preview-card/",
+      "title": "RC March of the Machine Preview Card",
+      "date": "2023-03-31",
+      "paragraphs": [
+        "As Gavin put it when seeing the card:",
+        "“Oh, the value!”"
+      ]
+    },
+    {
+      "slug": "a-note-on-battles",
+      "url": "https://mtgcommander.net/index.php/2023/04/03/a-note-on-battles/",
+      "title": "A Note on Battles",
+      "date": "2023-04-03",
+      "paragraphs": [
+        "Like other DFCs, the color identity of a Battle considers both sides of the card. For example, the CI of Invasion of Theros is white/blue. Also, please remember that for a DFC to qualify as a commander, its front face must be a legendary creature (or have text on its front face otherwise identifying it as a legal commander). There are currently no plans to change this rule. Enjoy the remainder of the #MTGMOM preview season. If you’d like to chat about all the saucy new cards, pop on over to the RC Discord server and join a bunch of friends already doing so!"
+      ]
+    },
+    {
+      "slug": "delayed-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2023/04/10/delayed-quarterly-update/",
+      "title": "Delayed Quarterly Update",
+      "date": "2023-04-10",
+      "paragraphs": [
+        "Hey everyone. You might normally be expecting a quarterly update today (the Monday before the pre-release), but given the proximity of Phyrexia: All Will Be One and the upcoming Aftermath, we figured we’d cool jets until 8 May, the Monday before the release. We’ll have a full quarterly update then. Enjoy yourselves at the Pre-Release. These cards are going to be wild! May all your battles be glorious (and battered down)."
+      ]
+    },
+    {
+      "slug": "may-2023-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2023/05/08/may-2023-quarterly-update/",
+      "title": "May 2023 Quarterly Update",
+      "date": "2023-05-08",
+      "paragraphs": [
+        "No changes.",
+        "We’re generally very happy with the state of Commander at the moment. We wanted to wait for the release of Aftermath to make sure there wasn’t anything of concern in it, but it looks good and we’re excited for all the new toys that March of the Machine has provided.",
+        "We’re particularly interested in seeing how Battles play out in Commander, where the multiplayer dynamics should have some interesting impact on their usage. Throw them in decks and let us know how it goes.",
+        "Poison was raised as a concern after all the new Toxic and Proliferate cards in All Will Be One, so we kept an eye on it for a bit, We don’t feel that it significantly altered the landscape for poison and don’t have plans to make any adjustments. It remains a mechanic that is sometimes good at taking out one person, but struggles to take down an entire table.",
+        "We will have an announcement day with The Lord of the Rings. Traditionally we’ve made announcements the week before the release of Standard-legal sets, and LotR isn’t one, but it’s a significant set in the calendar cycle (with an accompanying MagicCon) which leads to an expectation that there’ll be one, so we’ll be back in mid-June with another update. Until then, enjoy March of the Machine!"
+      ]
+    },
+    {
+      "slug": "june-2023-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2023/06/19/june-2023-quarterly-update/",
+      "title": "June 2023 Quarterly Update",
+      "date": "2023-06-19",
+      "paragraphs": [
+        "CardsNo changes",
+        "RulesThe ring tempts you – This is a mechanic that – on the surface – looks a lot like venturing into the dungeon. In the past we’ve had to make changes to Rule 10 (Cards from outside the game) to accommodate these mechanics. Unlike Dungeons, though, this mechanic is tracked on an emblem! The rules today already accommodate emblems, so no changes are necessary for this to function as it does in other formats.",
+        "General Commentary We’ve been following the community’s discussions and concerns surrounding Orcish Bowmasters, and – to a lesser extent – Mirkwood Bats. With the help of the Commander Advisory Group, we’ll be observing how and if those discussions change over time as people play and play against these cards.",
+        "We’ve also seen a ton of excitement! The idea of a fully fleshed-out set with deep lore really closely aligns with our goals in managing the format. In this set, Wizards has delivered a ton of tools to players who want to tell stories through their deckbuilding and gameplay. A property as deep as Lord of the Rings has a ton of stories to tell.",
+        "We’ll be back with our next update on August 28 in advance of Wilds of Eldraine!"
+      ]
+    },
+    {
+      "slug": "rc-commander-masters-preview-card",
+      "url": "https://mtgcommander.net/index.php/2023/07/14/rc-commander-masters-preview-card/",
+      "title": "RC Commander Masters Preview Card",
+      "date": "2023-07-14",
+      "paragraphs": [
+        "Our preview card is one that’s super sweet and has been wanting a reprint for a long time now. Here he is in all his glory:",
+        "As always, we’d love to have you join us on the RC Discord Server to chat about this and all the other great #MTGCMM cards. Thanks to our friends at Wizards of the Coast for this most excellent free preview."
+      ]
+    },
+    {
+      "slug": "commander-rc-wilds-of-eldraine-preview-card",
+      "url": "https://mtgcommander.net/index.php/2023/08/18/commander-rc-wilds-of-eldraine-preview-card/",
+      "title": "Commander RC Wilds of Eldraine Preview card",
+      "date": "2023-08-18",
+      "paragraphs": [
+        "Thanks to our friends from Wizards of the Coast for this great preview card! Note how the targeting works so that you actually have to give the Treasure to the other player in order to draw the card."
+      ]
+    },
+    {
+      "slug": "august-2023-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2023/08/28/august-2023-quarterly-update/",
+      "title": "AUGUST 2023 QUARTERLY UPDATE",
+      "date": "2023-08-28",
+      "paragraphs": [
+        "Cards",
+        "No changes",
+        "Rules",
+        "Wilds of Eldraine brings with it two Adventure commanders. Here’s how this card type interacts with the rules of Commander!",
+        "Commander Tax Refer to Rule 6: Commanders begin the game in the Command Zone. While a commander is in the command zone, it may be cast, subject to the normal timing restrictions for casting creatures. Its owner must pay {2} for each time it was previously cast from the command zone; this is an additional cost. If Beluna Grandsquall is your commander, you have the option to cast it or Seek Thrills from your command zone. In either case, you must pay commander tax according to how many times it has been cast from the command zone so far in the current game. If you choose to cast Seek Thrills, exile it as it resolves and you have the option to cast it later from exile without paying commander tax.",
+        "Colour Identity The colour identity of a legendary creature with adventure includes the colour(s) of any mana symbols in the adventure’s casting cost. Kellan, the Fae-Blooded has a colour identity of WR.",
+        "General Commentary",
+        "In our June update, we singled out two cards – Orcish Bowmasters and Mirkwood Bats. In the last 2 months, players have started to play with them and against them. Orcish Bowmasters in particular appears to be very strong. From what we’ve seen and from what people have told us, it doesn’t appear to be making as big of a splash as many had anticipated. This aligns with our initial expectations, and unless something changes we don’t foresee either card causing problems that warrant immediate action.",
+        "We’ll be back with our next update on November 10 in advance of The Lost Caverns of Ixalan!"
+      ]
+    },
+    {
+      "slug": "sheldon",
+      "url": "https://mtgcommander.net/index.php/2023/09/08/sheldon/",
+      "title": "Sheldon",
+      "date": "2023-09-08",
+      "paragraphs": [
+        "Sheldon passed away last night after a seven-year battle with cancer.",
+        "We all strive to leave behind a lasting legacy. It is a measure of Sheldon that he did it twice.",
+        "He first picked up the judge program and instilled a vision of fairness and proper behavior in competitive Magic that carries on to this day. Until his retirement from judging in 2011 he was the face of the program; the judge that all the other judges aspired to be.",
+        "And then, there’s Commander. Though he was always quick to credit Adam Staley as the creator, without his efforts we would not have Commander. He saw the potential of the format as a vessel for social play and tirelessly advocated for it as a way to make and spend time with friends. Along the way, he picked up many of them and unlocked a tidal wave of a community that had often been ignored. He championed that diversity, always looking for a way to raise up underserved voices in the community.",
+        "He faced down the challenges of his cancer with the relentless verve of one of his beloved Shakespearean characters, refusing to let it stop him living life to the fullest for as long as he could. Even a week ago, he refused to rule out getting to Las Vegas for MagicFest because he so wanted another chance to make his fans, friends, and everyone else happy as they celebrated the game together.",
+        "Sheldon always said a great leader planned for a future without them, and took the steps to ensure that the RC and CAG could continue after he was gone. We will deeply miss his wisdom, but look forward to honoring his mission.",
+        "Goodbye, friend. Safe travels."
+      ]
+    },
+    {
+      "slug": "commander-rc-previews-for-doctor-who",
+      "url": "https://mtgcommander.net/index.php/2023/10/03/commander-rc-previews-for-doctor-who/",
+      "title": "COMMANDER RC PREVIEWS FOR DOCTOR WHO",
+      "date": "2023-10-03",
+      "paragraphs": [
+        "We have four preview cards for you today. When I first opened them, my immediate reaction was “I have to explain Trenzalore?” Yikes. The Matt Smith era was definitely high on the timey-wimey stuff. But more on that later. We’ll start with… relatively easier stuff and go “chronologically.”",
+        "The first card we have today is a phenomenon, which is a special kind of Planechase card that acts like a triggered ability. You walk to it, something happens, then you walk away.",
+        "We’re seeing a significant event late in the Tenth Doctor’s run. Donna Noble (his companion at the time) has, in desperation, touched the severed hand of the Doctor, which is at the time filled with regeneration energy (which is itself all a long story).",
+        "But as a result of that, Donna changes. She gains all the knowledge of a Time Lord (and, as we’ll learn later, gets her DNA rewritten some, too.) This is actually a gigantic problem as she can’t actually contain all that knowledge, but for a brief while she’s superpowered and saves the day.",
+        "The phenomenon essentially creates DoctorDonna, the merger of the two.",
+        "The second card is from a beloved episode of the series titled “The Doctor’s Wife,” written by Neil Gaiman himself. It’s a standalone in which the TARDIS’ consciousness (yeah, it’s sentient) is trapped in a mortal vessel. Yes, it’s so that another being can drain all the life from it, but while the Doctor has to figure out how to save it, it’s an opportunity for the Eleventh Doctor to have a heart to heart with his longtime travelling companion.",
+        "The card represents Idris, who had her mind wiped for the purpose, hosting the TARDIS for a brief period. Warning: it doesn’t end well for Idris.",
+        "Lake Silencio is the location that kicks off the main plot of the second season of the Eleventh Doctor’s run with a mystery that will last the season.",
+        "The Doctor meets with his companions (Rory, Amy and kind of River at that point) and an astronaut rises out of the lake. The Doctor orders them not to intervene and goes to talk to the astronaut who he seems to know and, a moment later, the astronaut shoots him. He’s dead, for real (and they even burn the body for good measure.)",
+        "But then the doctor steps out of a back room in a local diner and the mystery commences. And there’s time travel involved, of course. Learning the identity of the astronaut and why this is all happening occurs over the course of the season, and by the time we return to Lake Silencio with all the details… I won’t spoil it all here.",
+        "But, part of that mystery requires that Lake Silencio be a fixed point in time, which you can’t change with time travel. And the plane reflects that perfectly by giving everything split second. No putting things on the stack to retroactively alter events that have already happened!",
+        "And then there’s Trenzalore. I’m not even going to try to explain Trenzalore to you; it’s the culmination of the entire Eleventh Doctor run, tying together plot threads from the whole series. We’d be here all day.",
+        "But the design of this card is beautiful, so let’s try to give you enough context to understand why. The Doctor essentially retires to Trenzalore and lives there for 900 years, fighting off a series of alien invaders (the planet is the last link to Gallifrey, where Time Lords hail from) until he’s no longer capable of doing so.",
+        "But he’s out of regenerations. And old. And the final enemy, is, of course, the Daleks. So he goes to the top of the clock tower to do what he can to stave them off. But before he does, he is given a poem that, in part, reads:",
+        "Eleven’s hour is over now,The clock is striking twelve’s.",
+        "In the final confrontation, he makes a connection to Gallifrey and the Time Lords grant him a new cycle of regenerations (and thus the strength to defeat the Daleks). And this card reflects that, giving you a new hand to help your Time Lord defeat their enemies as the clock ends the eleventh hour and strikes twelve.",
+        "Thus far, Doctor Who looks like a design slam dunk, and we’re excited to see the rest of the cards. If you haven’t had the chance to play Planechase with Commander, give it a try. It will certainly add to the chaos!"
+      ]
+    },
+    {
+      "slug": "november-2023-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2023/11/13/november-2023-quarterly-update/",
+      "title": "NOVEMBER 2023 QUARTERLY UPDATE",
+      "date": "2023-11-13",
+      "paragraphs": [
+        "Cards",
+        "No changes",
+        "Rules",
+        "No changes, but here are some helpful tips regarding specific cards and mechanics in the set:",
+        "Hakbal is one of the face commanders of the new Lost Caverns of Ixalan preconstructed Commander decks.",
+        "Remember when you’re playing it that you choose the order for each creature to explore, but they all explore during the resolution of the trigger – no player gets priority in between each creature exploring!",
+        "Some creatures in this set also utilize finality counters.",
+        "If your Commander somehow gets a finality counter on it and it would die, it will be sent to exile instead. Once it’s there, you’ll have a choice to send it to the command zone as outlined in Rule 7:",
+        "General Commentary",
+        "The format continues to be in a pretty good place overall, and LCI/LCC don’t appear to contain any cards that challenge or detract from our vision for the format.",
+        "Although this will be our final quarterly update for 2023, we’re planning on continuing Sheldon’s annual tradition of a STATE OF THE FORMAT article in early January, prior to the release of Murders at Karlov Manor in February 2024. Typically Sheldon released these on StarCity Games, but going forward we’ll be releasing them here on MTGCommander.net."
+      ]
+    },
+    {
+      "slug": "state-of-the-format-2024",
+      "url": "https://mtgcommander.net/index.php/2024/01/27/state-of-the-format-2024/",
+      "title": "State of the Format 2024",
+      "date": "2024-01-27",
+      "paragraphs": [
+        "Continuity and Process",
+        "This year we’ve been forced to grapple with a lot of change and transition. Sheldon’s passing left huge holes in our hearts, and much of our work this year involved structural, behind-the-scenes things to ensure continuity. We want to honour Sheldon’s legacy through a format that remains vibrant and social.",
+        "To that end, we’re going to continue posting annual State of the Format articles in late January of each year, with two key changes. They’ll:",
+        "be posted here, on www.mtgcommander.net rather than their traditional home on Star City Games as part of Sheldon’s weekly articles;",
+        "AND",
+        "follow a more structured format, focusing on accomplishments of the previous year as well as setting goals for the upcoming year",
+        "We’re hoping that this will provide a better look at what we’re seeing, where we think we can improve, and the concrete steps we’re taking in service of our goals.",
+        "Complexity and Diversity",
+        "Commander in 2023 was marked by an often overwhelming injection of new cards into the format. The format gained a little less than 2000 new cards (which is slightly less than 2022), and 398 of those were legendary creatures.*",
+        "*Huge thanks to @mtg_ds on twitter for helping to gather this data",
+        "This has led to a pretty drastic change in player behaviour. Ten years ago, for example, it may have been possible to maintain an encyclopedic knowledge of every new card, as well as the most common strategies associated with common commanders. Today, that’s nearly impossible. The deluge of new cards – combined with their complexity – has even the most experienced players asking what cards do multiple times per game. This has three predictable outcomes, all of which we’re seeing today:",
+        "The format has a steeper learning curve and higher cognitive load;",
+        "The format is more diverse than it ever has been;",
+        "Even more gameplay is improvised on the spot rather than practiced for.",
+        "Diversity doesn’t mean that there’s a total lack of cards that land in a majority of decks – simply that the format is drastically different than it was 5 or 10 years ago, when plenty of people could rattle off the entire list of 5-colour legendary creatures off the top of their head.",
+        "When cards do land in the majority of decks, they often seem to be cards that were designed specifically with Commander in mind. This does carry a benefit in that newer cards tend to be more available and more readily reprinted, but it does run the risk of eroding Commander’s charm and personality. This isn’t necessarily a problem to be solved, but it is something we’re aware of. If you’re reading this, one way you can help to preserve Commander’s charm is to dig deep and play weird cards just because they don’t have a home elsewhere.",
+        "All the new cards make it ever more likely that you’ll find some perfect card that your opponents will have to read and try to figure out what to do with. That idea was inherent in the origins of Commander – a place to play the cards that weren’t seen in other games, giving the format a more improvisational feel. Though the underlying cause is slightly different, the net effect is similar; in 2024 you’ll need to play around cards you have to read.",
+        "Although Commander today has a steeper learning curve than it did in years past, there are no shortage of avenues to get people to start learning and playing. Widely available, well-built pre-constructed decks can allow anyone to sit down, enjoy a game and begin to grasp and learn all the concepts of magic gameplay. While Commander will never be the ideal way to learn the basics of Magic, a focus on the fun of the game goes a long way in carrying a player through that initial confusion.",
+        "We’re really excited by the idea that you can pick up a preconstructed deck from your LGS and – with a little luck and skill – be able to hang with the folks who show up to play or the friends who have invited you to join their hobby. We are conscious, though, that as preconstructed decks become more powerful, people might skip over the experience of digging through bulk boxes for niche cards to upgrade or customize their decks. As ambassadors to the format, we love to share the joy of creativity and self-expression through deckbuilding, and we don’t plan on shutting up about it.",
+        "Events Galore",
+        "In the past year, we’ve been thrilled to see numerous events spring back up across the globe, allowing people to play Commander in every way imaginable. We’ve seen packed Local Game Stores, CommandFests and MagicCon Command Zones filled with players representing the entire spectrum of Magic play. We love that folks are able to find like-minded people to enjoy the game with in a way that they enjoy, no matter the power level.",
+        "Feedback to Wizards",
+        "A lot of people didn’t realize prior to 2023 that we give regular feedback to Wizards R&D on card design. This isn’t new, but it’s worth mentioning because we feel it’s an important part of managing the format. Our job is not to fix problems with card or game design, nor to tell Wizards what they have to change (they have many concerns to balance, while we have only one!) We’re able to help them identify potential problems so their skilled game designers can make informed decisions. Additionally, we highlight cards we are excited by and spaces we’re excited to see them exploring. We continued to provide feedback this year, and while we can’t talk about what’s been discussed, remain very happy with our relationship with the Casual Play Design team, with whom we work closest.",
+        "Banlist Explanation Project",
+        "One of the key principles we focused on this year is documenting institutional knowledge – capturing an enduring record of the things we have in our brains, so they’re not exclusively communicated (and often distorted) by word of mouth.",
+        "Years ago, we identified an opportunity to do this by modifying the official Commander banlist page to include short, easy-to-understand explanations for why each card earned its spot on the banlist. Previously, the best way to research these topics was to dig through our old banlist announcements, or read articles written by Sheldon or the other members of the Rules Committee.",
+        "Today, we’re happy to announce that these modifications have been made to the banlist page. We drew heavily from archived announcements on MTGNexus, outstanding articles by Commander Advisory Group members Kristen Gregory and Tim Willoughby, and the collective recollections of folks who were involved at the time. We compiled the explanations with the assistance of Commander Advisory Group members Rachel Weeks, Charlotte Sable, and Shivam Bhatt. The resulting explanations are by no means comprehensive or exhaustive, as one of our goals was to keep them pithy enough for a mouseover-style interaction. We did our best to focus on important elements of each card and the play patterns that led to their removal from the cardpool.",
+        "Although we consider this project to be complete at the moment, we may modify these explanations in the future if we find that our brevity has come at the expense of clarity.",
+        "Status: Complete",
+        "As an organization, one of our goals is to be sustainable. We have expenses such as web hosting costs, and want to make sure we compensate our Official MTG Commander Discord moderators for their time and efforts, along with anyone else who provides us with their valuable services. Historically Sheldon handled many of these expenses out of pocket, resulting in a disruption with his passing. We are taking steps to get these finances on a firmer and more structured footing. We’ve historically had people and organizations reach out to us to offer help and financial support for the things we do, but it’s important for us to avoid selling access or influence, or even the perception of doing so.",
+        "To this end, we’ve started work on establishing a 501(c)(3) – a nonprofit organization with appropriate oversight and financial transparency. Our goals here are to ensure that:",
+        "our financial obligations continue to be met during periods of transition;",
+        "any fundraising efforts we undertake are accompanied by appropriate disclosure;AND",
+        "the Rules Committee as an organization exists independently of any of its constituent members.",
+        "We want to express our gratitude to Don Miner of EDHREC and to his staff for helping us navigate the legal waters on this project. His help has been tremendously valuable.",
+        "This project is well-underway, but there are still some administrative tasks we need to complete in 2024.",
+        "Status: Ongoing",
+        "Goals for next year",
+        "In keeping with this more structured approach to the State of the Format, we’d like to share some goals we have for 2024, with the intent to revisit them in next year’s article.",
+        "501(c)(3) admin tasksComplete all administrative and tasks related to the establishment of the 501(c)(3).",
+        "Philosophy and OperationsIn last year’s State of the Format article, Sheldon shared a preview of some potential changes to the format philosophy. It doesn’t represent a shift in the philosophy – we will always be the format that focuses on creativity, self expression and having fun – but see opportunity for improved articulation of our goals and priorities. This work is ongoing, and requires a bit more polishing before it’s ready for publication.",
+        "RC StreamOur Thursday games at twitch.tv/CommanderRC continue to be some of the most direct contact the RC has with the online player base. Going into the new year, we’re aiming for a more consistent schedule involving faster-paced games featuring the entire RC along with special guests from across the community. We’re looking for more opportunities to grow and interact with the great community who join us on these streams."
+      ]
+    },
+    {
+      "slug": "february-2024-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2024/02/05/february-2024-quarterly-update/",
+      "title": "February 2024 Quarterly Update",
+      "date": "2024-02-05",
+      "paragraphs": [
+        "Cards",
+        "No changes.Rules",
+        "No changes.",
+        "Murders at Karlov Manor has some returning mechanics, so here are some rule refreshers:",
+        "Face-down cards are in the set, so a reminder: normally, you don’t have to reveal what any face down card is, but if your Commander is turned face-down, it is still a Commander card that deals Commander damage. You do need to make the other players aware – no surprising anyone with lethal Commander damage from a face down card!",
+        "Surveil is also returning in this set, and some older cards have been errata’d to have the keyword “surveil” in the rules text (like Search for Azcanta.) Worth checking out things that had the effect (but not the keyword) if you’re playing a Commander like Mirko, Obsessive Theorist.",
+        "Split Cards are back as well! Seasoned Commander players are likely already well aware, but for anyone that’s new, the color identity of BOTH spells on split cards must fit with your Commander’s Color Identity.",
+        "The example here of Cease//Desist is an Abzan card, requiring WBG to be in your Commander’s Color Identity, even if you only want to cast one side.",
+        "Slime Against Humanity joins the illustrious club of “Can Run More Than One of This Card In Commander” along with Relentless Rats, Shadowborn Apostle and Persistent Petitioners, among others. While it allows you to ignore the singleton rule, it does NOT allow you to ignore Color Identity.",
+        "General Commentary",
+        "The format continues to be in a pretty good place overall, and MKM doesn’t appear to contain any cards that challenge or detract from our vision for the format.",
+        "Our next update will be Monday, April 15th after the Thunder Junction prerelease!"
+      ]
+    },
+    {
+      "slug": "planar-draft-article-on-draftsim",
+      "url": "https://mtgcommander.net/index.php/2024/02/07/planar-draft-article-on-draftsim/",
+      "title": "Planar Draft article on Draftsim",
+      "date": "2024-02-07",
+      "paragraphs": [
+        "I recently had a chance to sit down with one of the writers from Draftsim to talk about the Planechase Draft format I’ve been spending a lot of time playing/developing for the past year. If you like Planechase, or just generally hijinks in your Magic games, I’d recommend checking it out… or come find me at MagicCon Chicago: I’ll be playing it there all weekend!",
+        "https://draftsim.com/mtg-planechase-draft/"
+      ]
+    },
+    {
+      "slug": "april-2024-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2024/04/16/april-2024-quarterly-update/",
+      "title": "April 2024 “Quarterly” Update",
+      "date": "2024-04-16",
+      "paragraphs": [
+        "Cards",
+        "No changes.Rules",
+        "No changes.",
+        "Document Updates",
+        "The format philosophy document is perhaps the most important page on the Commander site, serving as a north star and communication tool. The RC, led by Jim, has spent the last few months updating and revising that document with the aim of making it clearer for both the community and the RC. We’ve had extensive conversations about what we want the format to be, how to get there, and how to know if we’re making progress.",
+        "The new version does not change any fundamental tenets of the format, nor is it a change in vision. What it does is be more specific about what we’re trying to do, so that our decisions are easier for enfranchised players to understand and relay to the larger, less enfranchised community. Transparency was something we set out to improve in last year’s state of the format, and we think this is a concrete step in that direction.",
+        "An updated philosophy document is now live, and we’ll schedule office hours on the Commander Discord server later in the month for anyone who’d like to discuss the changes.",
+        "Outlaws of Thunder Junction Rules Notes",
+        "There aren’t any major implications for Commander in the mechanics of OTJ. There are a few things like the timing of crime-triggers (on cast, before the targeting object resolves) that are worth remembering and reminding newer players of, if they ask. Good luck out there, partners!"
+      ]
+    },
+    {
+      "slug": "july-2024-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2024/07/29/july-2024-quarterly-update/",
+      "title": "July 2024 Quarterly Update",
+      "date": "2024-07-29",
+      "paragraphs": [
+        "CardsA couple major things have happened in the Magic world since our last quarterly update in April:",
+        "On May 13, Wizards of the Coast banned all cards that bring a sticker or attraction into the game from all tournament formats in which they were previously legal. This action did not ban stickers or attractions in Commander, and we’d like to reaffirm their legality here.",
+        "Modern Horizons also brought us Nadu, Winged Wisdom.",
+        "Nadu has become synonymous with drawn-out, non-deterministic turns that may or may not end the game. In a lot of ways, this card resembles Paradox Engine, but it remains to be seen whether Nadu’s impact on the format will rise to that level. We’ll be closely monitoring Nadu (and the online conversations about it) to see if it self-selects to tables and pods that are prepared to deal with it. If you want to share your experiences playing with or against Nadu, reach out to folks on the Commander Advisory Group or hop into our Discord and join the discussion.",
+        "No cards are being banned or unbanned in Commander at this time.",
+        "RulesNo changes",
+        "SIlver-Bordered CardsLast month, inspired by the Sticker and Attraction changes in other formats, we started a project that’s focused entirely on Silver-Bordered cards. This includes UN-set cards, as well as a number of promos that are not officially legal in Commander.The intent of this project is to equip players with the tools they need to communicate their preferences and arrive at a shared set of expectations.We know that silver-bordered cards are often contentious (and often with good reason), but we want to put the collective expertise of the Commander Advisory Group and Rules Committee to work in classifying the cards that are generally fine, the cards that can be fine with a little work, and the cards that people should generally steer clear of. There’s a group of folks out there who love playing with silver-bordered cards, and we want to remove as much friction as possible in their pre-game conversations.This project is set to conclude at the end of August, and we’ll hopefully have more to communicate in September’s Quarterly Update alongside Duskmourn.",
+        "Bloomburrow Rules NotesBy all accounts, Bloomburrow looks to be an exciting set packed with incredible art and a strong thematic framework. We don’t anticipate any format-level changes being necessary as a result of anything in this set.",
+        "Our next quarterly update will be September 30, 2024."
+      ]
+    },
+    {
+      "slug": "the-silver-bordered-project",
+      "url": "https://mtgcommander.net/index.php/2024/08/14/the-silver-bordered-project/",
+      "title": "The Silver-Bordered Project",
+      "date": "2024-08-14",
+      "paragraphs": [
+        "In our recent Quarterly Update, I dropped a bit of a teaser for a project we’re working on. I really like the idea of providing a more transparent look into what we’re doing, but based on some feedback I’ve received it appears I could have been a lot clearer when describing what it’s all about.",
+        "Rather than waiting until the next Quarterly Update (Sept 30), I’d like to lay out a bit more information about this project, where it came from, and what it is and isn’t. I’ll also address some of the more common questions I’ve received over the past 2 weeks.",
+        "At the moment, the Commander card pool consists of all regulation-sized Magic cards publicly released by Wizards of the Coast other than those with silver borders, gold borders, or acorn-shaped security stamps.",
+        "When we’re done, we’ll have classified all of the silver-bordered and acorn-stamped cards into one of three categories:",
+        "These are fine.These are cards that could mechanically exist in Magic’s existing rules framework, and could be printed into a black-bordered set.",
+        "These could be fine if you’re willing to play along.These are cards that aren’t fully supported by Magic’s ruleset, but are intuitive, and otherwise non-problematic.",
+        "These are not okayThese are cards that would probably be banned in Commander in a hypothetical world where all silver-bordered cards are legal. They represent negative play patterns and interactions that you generally shouldn’t spring on unsuspecting opponents.",
+        "Essentially, the result of this project will be a guide to help people navigate the world of silver-bordered cards in Commander.",
+        "Where did it come from?",
+        "I’ve seen a lot of speculation about our motivations for doing this, so I want to be clear. This project was not forced on us by Mark Rosewater or Wizards of the Coast, and in fact they didn’t know about it until about a week before we started.",
+        "This project was my idea, and I started thinking about it about a year ago. Several real people have reached out to me to ask why their silver-bordered cards aren’t legal in Commander, and I’ve heard from some of the more casual-focused folks on the CAG that they’ve heard the same from their communities. I emphasize that they’re real people because I’ve seen a lot of people suggest that nobody was asking for more silver-bordered support, or that silver-bordered cards are universally hated.",
+        "Silver-bordered enthusiasts do exist, even if you don’t have any at your LGS. Their arguments generally fall into one of two categories:",
+        "Commander talks a lot about how it wants to be the fun, casual format that doesn’t take itself too seriously;",
+        "Many ideas and mechanics that used to be silver-border are now printed in black-bordered sets, sometimes 1-for-1",
+        "When people approach me about silver-bordered cards in Commander, the most common topics are (in no particular order) Host/Augment (and Surgeon General Commander), Acornelia, Krark’s Other Thumb (and other coin flipping/dice rolling cards from Unglued), and Contraptions.",
+        "My personal opinion",
+        "When people ask me to legalize silver-bordered cards, it reminds me of December 2017, when the then-RC temporarily legalized them for about 6 weeks following the release of Unstable. I was writing articles at the time, and here’s what I wrote about that decision:",
+        "The intent of this rule [change] was to generate hype around the first un-set in nearly 15 years. Sheldon Menery explained that the change was motivated by a desire among the Rules Committee members to “allow players to play with cards you can’t (or don’t want to) play in other formats”. (Source) His rationale behind making the change is that it would allow people to try out cards they wouldn’t normally for a defined period of time in order to determine whether or not they wanted to house rule them to be legal within their own playgroups for a longer period of time.",
+        "There were two fairly major problems with the way this change was implemented. The first being that Commander is played at large events like GPs, and the announcement caused confusion and outrage towards tournament organizers who had to explain to paying customers their decision to either adhere to or deviate from the official rules of the format of the event they were hosting.",
+        "The second was that a similar result could have been accomplished with a slightly lighter touch. Although Commander is often known for its wacky interactions, not everyone who plays Commander enjoys the incredibly unique experience of playing with silver-bordered cards. The negative reaction towards this decision was entirely foreseeable given the community’s collective repulsion towards chaos mechanics. I firmly believe that – given the soapbox that Sheldon and the other members of the Rules Committee have – an article extolling the virtues of playing with un-set cards and a sincere personal recommendation to try it would have been enough. The Rules Committee would be wise to consider the fact that changes to the official rules of the format affect everyone who plays with strangers, no matter how loudly they beat that house-rule-social-contract drum of theirs.",
+        "To be clear, I’m one of the folks who doesn’t enjoy the “incredibly unique experience” of playing with silver-bordered cards. The style of humour and quirky gimmicks just never really resonated with me. I’ve gone into it with an open mind, tried it, and determined that it’s not a product for me.",
+        "Clarity and communication",
+        "Beyond my own personal aversion to the cards themselves, silver-bordered cards as a whole are a bit of a challenge. As of today there are about 800 silver-bordered or acorn stamped cards, including things like Wizards of the Coast Holiday and SDCC promos. These cards exist on a really broad spectrum.",
+        "On the one hand, you’ve got card designs that are really obnoxious, especially in a multiplayer setting. These cards can be pretty toxic when you’re trying to cultivate a positive social environment.",
+        "On the other hand, there are some really interesting and creative designs. Some of them were so compelling and popular that they formed the foundation for future card designs in tournament-legal sets.",
+        "When it comes to silver-bordered cards, it’s not always immediately evident which ones are babies and which ones are bathwater, and when someone asks whether they can play their silver-bordered Commander deck, it’s often met with groans and eye rolls. People (myself included) assume that they’re going to be shot with NERF guns, or have to sing something or high five a stranger.",
+        "Short of a PowerPoint presentation, it’s difficult for silver-bordered enthusiasts to quickly communicate the type of experience they’re bringing to the table.",
+        "The RC’s role",
+        "In April 2024 we updated the Commander Philosophy document to highlight the three pillars of the format. The new document lays out our responsibilities and serves as a roadmap for us. At its core, Commander is Social:",
+        "Each game is a journey the players share, where every player is considerate of the experiences of everyone involved. Magic is a competition in the same sense that all games are competitions, but whenever the act of competing comes into conflict with a social atmosphere, Commander prioritizes and protects the social atmosphere. Format management decisions are intended to:",
+        "Encourage positive, communal experiences where people can bond over the shared experience of gaming",
+        "Help players communicate their preferences and arrive at a shared set of expectations",
+        "When I think about the folks who want to play Acornelia or Surgeon General Commander, I don’t see a problem that’s solved by a blanket legality change that shoehorns silver-bordered cards into the format. Rather, I see a communication problem that could be alleviated by useful shared language, and that’s really what’s at the core of this Silver-Bordered Project.",
+        "We already use heuristics like this in the Commander community in a number of ways. You generally don’t have to describe your deck card-by-card if you say you’re playing cEDH, or playing stax, or playing elfball. The terms themselves carry enough information that your opponents can make a quick, informed decision about the type of experience they’re signing up for.",
+        "I’ll consider it a success if the working group is able to come up with a manageable number of snappy, descriptive names to describe the groups of cards that I see in the silver-bordered cardpool. If the names actually catch on and start seeing regular use within the community, there may even be other applications for this type of framework that can help to alleviate other clunky aspects of pregame discussions.",
+        "Q&A",
+        "Q: Why start with silver-bordered cards and not something more broadly applicable?A: We’re relatively new to working group projects like this. I wanted the problem statement to be something with relatively defined edges, and one that had some personal significance to the folks who are working on it. This also is not the only thing we’re working on at the moment, but I can’t always share the details of our other projects.",
+        "Q: Will I have to play against more silver-bordered cards as a result of this?A: It’s possible that more folks might try out silver-bordered cards if there’s a reasonable chance they might get to play them. The default position is still that these cards are not legal, so if these cards are not your vibe you do not have to opt-in to playing with them.",
+        "Q: Will [specific card] be considered [specific category]?A: The classification work is currently underway and we plan on sharing the results with the Duskmourn quarterly format update on September 30.",
+        "Q: Are you looking at Mystery Booster/Unknown Event playtest cards as part of this project?A: No.",
+        "Q: Are you looking at Acorn-stamped Mystery Booster cards?A: There are only 7 of these. They weren’t part of our initial analysis because we didn’t know about them until after we started, but we’ll be adding them to the list and they’ll be part of the project."
+      ]
+    },
+    {
+      "slug": "september-2024-quarterly-update",
+      "url": "https://mtgcommander.net/index.php/2024/09/23/september-2024-quarterly-update/",
+      "title": "September 2024 Quarterly Update",
+      "date": "2024-09-23",
+      "paragraphs": [
+        "Cards",
+        "Dockside Extortionist is banned",
+        "Jeweled Lotus is banned",
+        "Mana Crypt is banned",
+        "Nadu, Winged Wisdom is banned",
+        "Other",
+        "Update on the Silver Border Project and other new initiatives",
+        "Detailed explanation for each of these is below. Bans will be live on MTGO at noon Pacific.",
+        "Cards",
+        "The philosophy of Commander prioritizes creativity, and one of the ways we have historically reflected that in the rules and banlist is to encourage a slower pace of game than traditional formats. This gives decks time and space to develop and do different things. We have a goal to make it easier for players who enjoy slower, more social games to have an environment for them to explore.",
+        "Commander has always had the potential for someone to get out to a fast start and be the first arch-villain in the game, but that advantage has been balanced by having multiple players gunning for them once it happens. In the past few years, notably since Strixhaven, we have seen a pattern of stronger mid-game cards and that’s leading to the player who skips past the early game being able to snowball their advantage straight through to the win. Occasional games like that are fine, but it shouldn’t be common, and we’re taking steps to bring that frequency down a bit by banning three of the most explosive plays in the format.",
+        "Mana Crypt – Coming down for no mana on turn 1, it’s quite possible to have the explosive start of Mana Crypt into a signet or talisman, land, and another signet, leaving that player untapping 5 mana on turn 2. In games going 12+ turns, the accumulated threat of damage from Mana Crypt provides a reasonable counterbalance for its explosive effect, but when you are snowballing to a turn 6-8 win, it’s a meaningless drawback.",
+        "Jeweled Lotus – another card that can give you five mana on turn 2, Jeweled Lotus does it without even needing a good hand. Though you’re restricted in what you can do with the mana, four- and five-mana Commanders can pack a significant punch nowadays, often draw cards to make up for the one-shot mana, and defensive abilities such as Ward can’t be interacted with that early in the game.",
+        "Dockside Extortionist – Dockside isn’t normally quite as explosive in the early game as the other two cards, but it can still go mana-positive on turn 2 and start generating substantial treasures after that. It’s been on the border for years, and we’ve shied away from taking action in the past because the card has scaled well with the power level of the table, but it’s a frequent contributor to the more egregious snowballing starts.",
+        "We should also talk about the elephant in the room. We’re not banning Sol Ring and have no desire to. Yes, based on the criteria we’ve talked about here, it would be banned. Sol Ring is the iconic card of the format, and it’s sufficiently tied to the identity of the format that it defies the laws of physics in a way that no other card does. Banning Sol Ring would be fundamentally changing the identity of the format. We aren’t trying to eliminate all explosive starts – it happening every once in a while is exciting – and removing the other three cards geometrically reduces the number of hands capable of substantial above-curve mana generation in the first few turns.",
+        "There’s another ban here, and it’s explosive, but in a different way. Given that Nadu, Winged Wisdom has been ejected from multiple formats at this point, it’s no surprise that we took a close look at it for Commander. Sometimes, hugely problematic cards in other formats (Oko, companions) are fine for Commander, but our observations of Nadu suggest its inherent play pattern is going to cause problems.Part of the problem is the way in which Nadu wins, where it takes a really long time to do non-deterministic sequences that can’t be shortcut and might eventually fizzle out. These aren’t dedicated combo lines that you have to build a deck around; dropping Nadu into a “normal” Simic shell still runs the risk of grinding the game down to a slog of resource accrual. It interacts badly with cards that are staples of casual play, most notably Lightning Greaves, meaning that decks where it gets thrown into without abuse intent can still create a situation where the player is monopolizing all the time in the game. That’s not an experience we want to risk, so Nadu gets itself another ban.",
+        "What’s Coming Up?",
+        "Hopefully quieter updates!",
+        "We talked in the last update about providing players with better ways to communicate about silver-bordered cards in their deck. That project is going well, but isn’t quite ready for release, so we’re holding off announcing it here. We expect it to be out by the next announcement at the latest.",
+        "We’re working with the folks at Wizards to provide some new tools to use in pregame conversations to help folks find like-minded players and are pretty excited about some of the possibilities there. No promises on a timeline yet, though.",
+        "Whatever happens, we’ll be back with our next update on November 18th, after the Foundations prerelease! In the meantime, tune into the charity stream and keep on brewing!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "backfillComplete": true,
+  "lastRun": "2026-12-19T04:16:57.683Z",
+  "articles": {
+    "commander-brackets-beta-update-december-14-2026": {
+      "kind": "brackets",
+      "title": "Commander Brackets Beta Update – December 14, 2026",
+      "date": "2026-12-14",
+      "changes": 14
+    },
+    "commander-banned-and-restricted-december-14-2026": {
+      "kind": "banlist",
+      "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+      "date": "2026-12-14",
+      "changes": 2
+    },
+    "commander-banned-and-restricted-february-9-2026": {
+      "kind": "banlist",
+      "title": "Commander Banned and Restricted Announcement – February 9, 2026",
+      "date": "2026-02-09",
+      "changes": 2
+    },
+    "commander-brackets-beta-update-february-9-2026": {
+      "kind": "brackets",
+      "title": "Commander Brackets Beta Update – February 9, 2026",
+      "date": "2026-02-09",
+      "changes": 2
+    },
+    "commander-brackets-beta-update-october-21-2025": {
+      "kind": "brackets",
+      "title": "Commander Brackets Beta Update – October 21, 2025",
+      "date": "2025-10-21",
+      "changes": 10
+    },
+    "commander-brackets-beta-update-april-22-2025": {
+      "kind": "brackets",
+      "title": "Commander Brackets Beta Update – April 22, 2025",
+      "date": "2025-04-22",
+      "changes": 18
+    },
+    "commander-bans-and-restrictions-april-22-2025": {
+      "kind": "banlist",
+      "title": "Commander Banned and Restricted Announcement – April 22, 2025",
+      "date": "2025-04-22",
+      "changes": 5
+    },
+    "introducing-commander-brackets-beta": {
+      "kind": "brackets",
+      "title": "Introducing Commander Brackets Beta",
+      "date": "2025-02-11",
+      "changes": 0
+    },
+    "commander-banned-and-restricted-announcement-september-23-2024": {
+      "kind": "banlist",
+      "title": "Commander Banned and Restricted Announcement – September 23, 2024",
+      "date": "2024-09-23",
+      "changes": 4
+    },
+    "commander-banned-list-and-philosophy-update-2019-07-08": {
+      "kind": "banlist",
+      "title": "Commander Banned List and Philosophy Update",
+      "date": "2019-07-09",
+      "changes": 0
+    }
+  }
+}

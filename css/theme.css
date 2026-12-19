@@ -1,0 +1,181 @@
+/* ----- THEME -----
+   Inspired by Wizards of the Coast's own trade dress: near-black pages, white
+   type, a hot orange for links and thin decor rules, gold as a second accent,
+   sharp corners and condensed uppercase headings. Free stand-in fonts only
+   (Barlow Condensed, Open Sans, loaded in each page's <head>); no Wizards
+   logos, marks or typefaces. */
+
+/* ----- FONTS -----
+   Loaded with display=optional: a font that isn't ready for the first paint
+   is used from the next page on, so text never re-lays out mid-read. */
+
+:root {
+  --bodyFont: 'Open Sans', sans-serif;
+  --titleFont: 'Barlow Condensed', 'Open Sans', sans-serif;
+}
+
+body, p, textarea, input, button, h5, h6 {
+  font-family: var(--bodyFont);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--titleFont);
+}
+
+/* ----- COLOURS AND SURFACES -----
+   Every colour, panel, border, radius and shadow on the site comes from here. */
+
+:root {
+
+  --text: #d9dde3;
+  --background: #0e1013;
+  --primary: #ffffff;
+  --secondary: #3a3f47;
+  --accent: #f0581c;
+  --accentdark: #c93f0a;
+
+  --text5: rgba(255, 255, 255, 0.04);
+  --text10: rgba(255, 255, 255, 0.08);
+  --text20: rgba(255, 255, 255, 0.16);
+  --text60: rgba(217, 221, 227, 0.62);
+  --secondary20: rgba(58, 63, 71, 0.35);
+  --secondary40: rgba(255, 255, 255, 0.07);
+  --accent10: rgba(240, 88, 28, 0.14);
+  --accent50: rgba(240, 88, 28, 0.5);
+
+  /* Status colours lifted so they read on dark. */
+  --banned: #ff7466;
+  --banned10: rgba(255, 116, 102, 0.14);
+  --legal: #5ccf8c;
+  --legal10: rgba(92, 207, 140, 0.13);
+  --gc: #f2c14e;
+  --gc20: rgba(242, 193, 78, 0.16);
+  --gc-dot: #f2c14e;
+
+  --radius: 6px;
+  --radius-sm: 4px;
+  --radius-xs: 3px;
+
+  --surface: #171a1f;
+  --surface-border: rgba(255, 255, 255, 0.07);
+  --inset: #0f1215;
+  --hairline: rgba(255, 255, 255, 0.1);
+  --hairline-soft: rgba(255, 255, 255, 0.08);
+  --dialog: #15181c;
+
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.5);
+  --shadow-lift: 0 14px 30px rgba(0, 0, 0, 0.6);
+  --shadow-accent: 0 0 0 1px var(--accent), 0 10px 30px rgba(240, 88, 28, 0.15);
+  --shadow-dialog: 0 30px 80px rgba(0, 0, 0, 0.7);
+
+  color-scheme: dark;
+}
+
+/* A low warm glow behind the top of the page, like hero art fading out. */
+body {
+  background:
+    radial-gradient(80% 50% at 50% -10%, rgba(240, 88, 28, 0.13), transparent 70%),
+    radial-gradient(60% 40% at 100% 0%, rgba(242, 193, 78, 0.06), transparent 70%),
+    var(--background);
+  background-attachment: fixed;
+}
+
+.element {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* ----- TEXT ----- */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--primary);
+}
+
+p, span {
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+}
+
+strong {
+  font-weight: 700;
+}
+
+.muted {
+  color: var(--text60);
+}
+
+#progress {
+  background-image: linear-gradient(120deg, var(--accent) 0%, var(--accentdark) 100%);
+}
+
+/* ----- DETAILS ----- */
+
+/* Headings: condensed, uppercase, tight. */
+h1,
+h2,
+h3,
+h4,
+.brand,
+.tl-day,
+.glance-value,
+.gl-count,
+.bk-num,
+.gc-cat strong {
+  font-family: var(--titleFont);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+h1,
+h2,
+h3,
+.brand { text-transform: uppercase; }
+h1 { letter-spacing: 0.005em; line-height: 1; }
+
+/* Thin orange decor rule under section titles. */
+.part-heading h2::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 0.35em;
+  background: var(--accent);
+}
+
+/* Navigation: underline for the current page instead of a pill. */
+.menu a {
+  text-transform: uppercase;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  border-radius: 0;
+  box-shadow: inset 0 -2px 0 transparent;
+}
+.menu a:hover { background: none; color: var(--primary); box-shadow: inset 0 -2px 0 var(--text20); }
+.menu a[aria-current='page'] { background: none; color: var(--primary); box-shadow: inset 0 -2px 0 var(--accent); }
+
+/* Buttons: solid orange, square, uppercase. */
+.primary-button {
+  border-radius: var(--radius-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+.filter { border-radius: var(--radius-xs); border-color: var(--text20); }
+.filter.mana { border-radius: 50%; }
+.filter[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* Card images get a fine gold edge on hover, like a foil frame. */
+.mtg-tile:hover .mtg-img,
+.tl-card:hover .mtg-img { box-shadow: 0 0 0 1px rgba(242, 193, 78, 0.6), var(--shadow-lift); }
+
+/* Footer: black band. */
+.footer { background: #08090b; border-color: rgba(255, 255, 255, 0.05); }
+
+dialog.card-dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
+.tl::before { background: repeating-linear-gradient(to bottom, var(--secondary) 0 3px, transparent 3px 8px); }

@@ -1,0 +1,370 @@
+{
+  "syncedAt": "2026-12-19T05:04:49.738Z",
+  "url": "https://magic.wizards.com/en/formats/commander",
+  "brackets": {
+    "overview": [
+      "Commander is a format with a wide card pool, and different people find different kinds of gameplay fun. Brackets are an entirely optional way to help matchmake your Commander games with people who have similar intents. In your pregame conversation, you can ask what bracket people's decks are.",
+      "Brackets are a communication tool to guide pregame conversations about game expectations and player intent. Rather than hard rules, brackets are baseline expectations that players can adjust in pregame conversation, if agreed upon.",
+      "There are five Commander Brackets. Each one is meant to classify a different kind of game experience. Brackets 1, 2, and 3 are different levels of socially focused play. Brackets 4 and 5 are focused on a higher power or even a competitive experience.",
+      "Each bracket has an intent and philosophy behind it, which is the most important part. There is also a list of what is expected at that level in a few barometers: turns of setup before a game ends, number of Game Changers, intentional extra turns, two-card combos, and mass land denial. The Game Changers list you'll find below is sorted into categories, and the brackets reference it. Brackets 3 and 4 limit how many Game Changers can come from the Permanent Fast Mana category.",
+      "Restrictions on extra turns and two-card combos apply to what a deck is built to do. Interactions that come from an opponent's cards, or that a player did not intend, are not barred."
+    ],
+    "list": [
+      {
+        "number": 1,
+        "name": "Exhibition",
+        "expect": [
+          "<b>Flexible format rules</b>, guided by the \"rule of cool\"; as agreed upon by the table.",
+          "<b>Thematic decks</b> that intentionally sacrifice power to maintain maximum flavor, novelty, or entertainment.",
+          "Around <b>nine turns</b> of setup before losing."
+        ],
+        "limits": [
+          "<b>No</b> Game Changers",
+          "<b>0 - 1</b> intentional extra turns",
+          "<b>No</b> two-card combos that create a loop, lock, or win",
+          "<b>No</b> mass land denial"
+        ],
+        "notes": []
+      },
+      {
+        "number": 2,
+        "name": "Battlecruiser",
+        "expect": [
+          "<b>Low-pressure, proactive gameplay</b> that showcases each deck. Players build with creativity and mutual enjoyment in mind.",
+          "<b>Incremental win conditions</b>, telegraphed over several turns.",
+          "Around <b>eight turns</b> of setup before losing."
+        ],
+        "limits": [
+          "<b>No</b> Game Changers",
+          "<b>0 - 1</b> intentional extra turns",
+          "<b>No</b> two-card combos that create a loop, lock, or win",
+          "<b>No</b> mass land denial"
+        ],
+        "notes": []
+      },
+      {
+        "number": 3,
+        "name": "Clash",
+        "expect": [
+          "<b>Dynamic, splashy gameplay</b>, featuring decks with consistent game plans and regular disruption.",
+          "<b>Archetypal win conditions</b>, capable of converting a strong board into a win in a turn or two.",
+          "Around <b>seven turns</b> of setup before losing."
+        ],
+        "limits": [
+          "<b>0 - 3</b> Game Changers, none from the Permanent Fast Mana category",
+          "<b>0 - 1</b> intentional extra turns",
+          "<b>No</b> two-card combos that create a loop, lock, or win",
+          "<b>No</b> mass land denial"
+        ],
+        "notes": []
+      },
+      {
+        "number": 4,
+        "name": "High-Power",
+        "expect": [
+          "<b>Explosive, powerful gameplay</b> full of potent threats, incisive disruption, and protection.",
+          "<b>Abrupt win conditions</b> that can achieve victory from little to no prior board position.",
+          "Around <b>five turns</b> of setup before losing."
+        ],
+        "limits": [
+          "<b>0 - 6</b> Game Changers, up to three from the Permanent Fast Mana category",
+          "<b>No</b> mass land denial"
+        ],
+        "notes": []
+      },
+      {
+        "number": 5,
+        "name": "Unlimited",
+        "expect": [
+          "<b>Fast, intricate gameplay</b> with thin margins for error. Players prioritize victory over all else.",
+          "<b>Turbo-charged</b> decks designed to perform under any circumstances.",
+          "Games could end on <b>any turn</b>."
+        ],
+        "limits": [
+          "<b>No deck restrictions.</b>"
+        ],
+        "notes": [
+          "If you want to play Commander at its most competitive, consider cEDH. Decks are meticulously designed to battle in a metagame with only the best cards and strategies."
+        ]
+      }
+    ]
+  },
+  "gameChangers": {
+    "overview": [
+      "Game Changers are cards that can dramatically warp Commander games, allowing players to run away with resources, shift games in ways that many players dislike, block people from play, efficiently search for their strongest cards, or have commanders that tend to take away from more casual games. These cards are a clear signal indicating a different kind of play and that others might prefer not to play against them.",
+      "Game Changers are sorted into five categories: Disruption, Tutors, Resource Advantage, Permanent Fast Mana, and Combo Pieces. Some cards, such as Tainted Pact, fit more than one category. The categories give players a way to talk about the kinds of cards they are playing, for example by asking for a Bracket 3 game without Game Changer tutors.",
+      "Sol Ring is not a Game Changer and is not counted as Permanent Fast Mana."
+    ],
+    "limits": [
+      "Brackets 1 and 2: no Game Changers",
+      "Bracket 3: 0 - 3 Game Changers, none from the Permanent Fast Mana category",
+      "Bracket 4: 0 - 6 Game Changers, up to three from the Permanent Fast Mana category",
+      "Bracket 5: no restrictions"
+    ],
+    "categories": [
+      {
+        "name": "Disruption",
+        "groups": [
+          {
+            "color": "White",
+            "cards": [
+              "Drannith Magistrate",
+              "Farewell",
+              "Humility",
+              "Teferi's Protection"
+            ]
+          },
+          {
+            "color": "Blue",
+            "cards": [
+              "Cyclonic Rift",
+              "Fierce Guardianship",
+              "Force of Will",
+              "Narset, Parter of Veils"
+            ]
+          },
+          {
+            "color": "Black",
+            "cards": [
+              "Braids, Cabal Minion",
+              "Opposition Agent",
+              "Orcish Bowmasters",
+              "Tergrid, God of Fright"
+            ]
+          },
+          {
+            "color": "Multicolor",
+            "cards": [
+              "Aura Shards",
+              "Grand Arbiter Augustin IV",
+              "Notion Thief"
+            ]
+          },
+          {
+            "color": "Colorless",
+            "cards": [
+              "Glacial Chasm",
+              "The Tabernacle at Pendrell Vale"
+            ]
+          }
+        ],
+        "cards": [
+          "Drannith Magistrate",
+          "Farewell",
+          "Humility",
+          "Teferi's Protection",
+          "Cyclonic Rift",
+          "Fierce Guardianship",
+          "Force of Will",
+          "Narset, Parter of Veils",
+          "Braids, Cabal Minion",
+          "Opposition Agent",
+          "Orcish Bowmasters",
+          "Tergrid, God of Fright",
+          "Aura Shards",
+          "Grand Arbiter Augustin IV",
+          "Notion Thief",
+          "Glacial Chasm",
+          "The Tabernacle at Pendrell Vale"
+        ]
+      },
+      {
+        "name": "Tutors",
+        "groups": [
+          {
+            "color": "White",
+            "cards": [
+              "Enlightened Tutor"
+            ]
+          },
+          {
+            "color": "Blue",
+            "cards": [
+              "Gifts Ungiven",
+              "Intuition",
+              "Mystical Tutor"
+            ]
+          },
+          {
+            "color": "Black",
+            "cards": [
+              "Demonic Consultation",
+              "Demonic Tutor",
+              "Entomb",
+              "Imperial Seal",
+              "Tainted Pact",
+              "Vampiric Tutor"
+            ]
+          },
+          {
+            "color": "Red",
+            "cards": [
+              "Gamble"
+            ]
+          },
+          {
+            "color": "Green",
+            "cards": [
+              "Crop Rotation",
+              "Natural Order",
+              "Survival of the Fittest",
+              "Worldly Tutor"
+            ]
+          }
+        ],
+        "cards": [
+          "Enlightened Tutor",
+          "Gifts Ungiven",
+          "Intuition",
+          "Mystical Tutor",
+          "Demonic Consultation",
+          "Demonic Tutor",
+          "Entomb",
+          "Imperial Seal",
+          "Tainted Pact",
+          "Vampiric Tutor",
+          "Gamble",
+          "Crop Rotation",
+          "Natural Order",
+          "Survival of the Fittest",
+          "Worldly Tutor"
+        ]
+      },
+      {
+        "name": "Resource Advantage",
+        "groups": [
+          {
+            "color": "White",
+            "cards": [
+              "Smothering Tithe"
+            ]
+          },
+          {
+            "color": "Blue",
+            "cards": [
+              "Mana Drain",
+              "Rhystic Study"
+            ]
+          },
+          {
+            "color": "Black",
+            "cards": [
+              "Bolas's Citadel",
+              "Griselbrand",
+              "Necropotence"
+            ]
+          },
+          {
+            "color": "Red",
+            "cards": [
+              "Jeska's Will"
+            ]
+          },
+          {
+            "color": "Green",
+            "cards": [
+              "Seedborn Muse",
+              "Sylvan Primordial"
+            ]
+          },
+          {
+            "color": "Colorless",
+            "cards": [
+              "Field of the Dead",
+              "The One Ring"
+            ]
+          }
+        ],
+        "cards": [
+          "Smothering Tithe",
+          "Mana Drain",
+          "Rhystic Study",
+          "Bolas's Citadel",
+          "Griselbrand",
+          "Necropotence",
+          "Jeska's Will",
+          "Seedborn Muse",
+          "Sylvan Primordial",
+          "Field of the Dead",
+          "The One Ring"
+        ]
+      },
+      {
+        "name": "Permanent Fast Mana",
+        "groups": [
+          {
+            "color": "White",
+            "cards": [
+              "Serra's Sanctum"
+            ]
+          },
+          {
+            "color": "Green",
+            "cards": [
+              "Gaea's Cradle"
+            ]
+          },
+          {
+            "color": "Colorless",
+            "cards": [
+              "Ancient Tomb",
+              "Chrome Mox",
+              "Gemstone Caverns",
+              "Grim Monolith",
+              "Lion's Eye Diamond",
+              "Mana Vault",
+              "Mishra's Workshop",
+              "Mox Amber",
+              "Mox Diamond",
+              "Mox Opal"
+            ]
+          }
+        ],
+        "cards": [
+          "Serra's Sanctum",
+          "Gaea's Cradle",
+          "Ancient Tomb",
+          "Chrome Mox",
+          "Gemstone Caverns",
+          "Grim Monolith",
+          "Lion's Eye Diamond",
+          "Mana Vault",
+          "Mishra's Workshop",
+          "Mox Amber",
+          "Mox Diamond",
+          "Mox Opal"
+        ]
+      },
+      {
+        "name": "Combo Pieces",
+        "groups": [
+          {
+            "color": "Blue",
+            "cards": [
+              "Displacer Kitten",
+              "Thassa's Oracle"
+            ]
+          },
+          {
+            "color": "Black",
+            "cards": [
+              "Ad Nauseam"
+            ]
+          },
+          {
+            "color": "Red",
+            "cards": [
+              "Underworld Breach"
+            ]
+          }
+        ],
+        "cards": [
+          "Displacer Kitten",
+          "Thassa's Oracle",
+          "Ad Nauseam",
+          "Underworld Breach"
+        ]
+      }
+    ]
+  }
+}
