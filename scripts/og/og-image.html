@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- The share image (og.jpg, 1200×630) link previews show for the main pages.
+     Re-render by screenshotting this file at 1200×630 (headless Edge or Chrome) and saving it as og.jpg in the site root. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Open+Sans:wght@400;600&display=block">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background:
+      radial-gradient(70% 60% at 20% -10%, rgba(240, 88, 28, 0.22), transparent 70%),
+      radial-gradient(50% 50% at 100% 100%, rgba(242, 193, 78, 0.08), transparent 70%),
+      #0e1013;
+    color: #d9dde3; font-family: 'Open Sans', sans-serif; position: relative;
+  }
+  .text { position: absolute; left: 80px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; gap: 28px; }
+  .brand { font: 700 34px/1 'Barlow Condensed', sans-serif; letter-spacing: .02em; text-transform: uppercase; color: #fff; }
+  .brand span { color: #f0581c; }
+  h1 { margin: 0; font: 700 84px/0.98 'Barlow Condensed', sans-serif; text-transform: uppercase; color: #fff; }
+  h1 em { font-style: normal; color: #f0581c; }
+  .rule { width: 72px; height: 5px; background: #f0581c; }
+  p { margin: 0; font-size: 26px; line-height: 1.4; color: #b9bec6; }
+  .cards { position: absolute; right: 40px; top: 50%; width: 520px; height: 520px; transform: translateY(-50%); }
+  .cards img { position: absolute; width: 250px; border-radius: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.6); }
+  .cards img:nth-child(1) { left: 0; top: 70px; transform: rotate(-9deg); }
+  .cards img:nth-child(2) { left: 135px; top: 40px; transform: rotate(-1deg); z-index: 2; }
+  .cards img:nth-child(3) { left: 265px; top: 80px; transform: rotate(8deg); }
+</style></head>
+<body>
+  <div class="text">
+    <div class="brand">Commander<span>Log</span></div>
+    <h1>The Commander <em>banned list</em> and Game Changers</h1>
+    <div class="rule"></div>
+    <p>Every change, when it happened, and the reasoning behind it.</p>
+  </div>
+  <div class="cards">
+    <img src="https://cards.scryfall.io/normal/front/4/d/4d960186-4559-4af0-bd22-63baa15f8939.jpg?1783930103" alt="">
+    <img src="https://cards.scryfall.io/normal/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856" alt="">
+    <img src="https://cards.scryfall.io/normal/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755" alt="">
+  </div>
+</body></html>

@@ -100,6 +100,7 @@ main {
   display: flex;
   flex-direction: column;
   align-items: stretch;
+  flex: 1 0 auto;
   gap: 6em;
   margin: 2rem 0 4rem;
   width: 100%;
@@ -790,6 +791,46 @@ dialog.card-dialog::backdrop { background: rgba(37, 36, 34, 0.55); backdrop-filt
   border-radius: var(--radius-xs);
 }
 
+/* ----- Static copies (scripts/lib/static-html.js) -----
+   A plain copy of each page's content for search engines and link previews.
+   With JavaScript the page draws the real thing and the copy never shows. */
+.js .static-copy { display: none; }
+html:not(.js) .loading-slot { display: none; }
+.static-copy { display: flex; flex-direction: column; gap: 1em; }
+.static-copy ul { padding-left: 1.2em; list-style: disc; }
+
+/* ----- Card pages (cards/*.html) ----- */
+.crumbs { font-size: var(--small); color: var(--text60); margin: 0.5em 0 1.2em; }
+.crumbs a { color: var(--text); }
+.crumbs a:hover { color: var(--accent); }
+.card-page { padding: 0; }
+.card-page .dialog-body { max-height: none; overflow: visible; }
+.card-page .dialog-images img { width: 100%; height: auto; }
+.card-page h1.h3 { font-size: var(--h3); line-height: 1.1; }
+.card-page .dialog-head { padding-right: 0; }
+.card-page .card-status { line-height: 1.6; }
+.card-page h3.h6 { font-size: var(--p); }
+/* ----- 404 page -----
+   The message and a way in to each section, centred in the space above the
+   footer, which sits at the bottom of the screen on short pages. */
+.not-found { flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; gap: 3em; }
+.not-found-head { position: relative; display: flex; flex-direction: column; gap: 0.5em; }
+.not-found-head .part-heading { max-width: 38em; margin-bottom: 0.8em; }
+.not-found-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5em; position: relative; z-index: 1; }
+.not-found-code {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font: 700 clamp(8rem, 22vw, 17rem) / 0.8 var(--titleFont);
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(240, 88, 28, 0.35);
+  letter-spacing: 0.02em;
+  pointer-events: none;
+  user-select: none;
+}
+@media (max-width: 1000px) { .not-found-code { display: none; } }
+
 /* ----- Timeline ----- */
 
 .timeline { display: flex; flex-direction: column; gap: 1em; }
@@ -1284,6 +1325,7 @@ dialog.card-dialog::backdrop { background: rgba(37, 36, 34, 0.55); backdrop-filt
 /* ----- Footer ----- */
 
 .footer {
+  margin-top: auto; /* bottom of the screen when the page is short */
   display: flex;
   flex-direction: column;
   gap: 2em;

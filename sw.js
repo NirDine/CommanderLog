@@ -7,7 +7,7 @@
 //   background for the next visit.
 // Pages, scripts and styles aren't touched: they always come from the network.
 
-const VERSION = 'commanderlog-v1';
+const VERSION = 'commanderlog-v2';
 const FONTS = `${VERSION}-fonts`;
 const DATA = `${VERSION}-data`;
 
@@ -23,8 +23,7 @@ self.addEventListener('activate', (event) => {
 });
 
 const isFont = (url) =>
-  url.hostname === 'fonts.googleapis.com' ||
-  url.hostname === 'fonts.gstatic.com' ||
+  (url.origin === self.location.origin && url.pathname.startsWith('/fonts/')) ||
   (url.hostname === 'cdn.jsdelivr.net' && url.pathname.startsWith('/npm/mana-font@'));
 
 const isData = (url) => url.origin === self.location.origin && /\/data\/.+\.json$/.test(url.pathname);

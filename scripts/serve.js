@@ -12,12 +12,17 @@ import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { networkInterfaces } from 'node:os';
 import { extname, join, normalize, sep } from 'node:path';
-import { ROOT } from './lib/store.js';
+import { ROOT as REPO } from './lib/store.js';
 
 const PORT = Number(process.env.PORT) || 8787;
+// --site serves the built copy in _site/ (npm run build:site) instead of the repo.
+const SITE_DIR = join(REPO, '_site');
+const ROOT = process.argv.includes('--site') ? SITE_DIR : REPO;
 const HOST = process.env.HOST || (process.argv.includes('--lan') ? '0.0.0.0' : '127.0.0.1');
 
 const TYPES = {
+  '.xml': 'application/xml; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
@@ -55,11 +60,21 @@ const server = createServer(async (req, res) => {
     }
     let file = join(ROOT, path);
     if (!file.startsWith(ROOT + sep) && file !== ROOT) throw Object.assign(new Error(), { code: 'ENOENT' });
+    // Files that only the build makes (card pages, sitemap, robots.txt) come
+    // from the last build in _site/ (npm run build:site).
+    const built = join(SITE_DIR, path);
+    if (ROOT === REPO && built.startsWith(SITE_DIR + sep) && !(await stat(file).catch(() => null)) && (await stat(built).catch(() => null))) file = built;
     if ((await stat(file)).isDirectory()) file = join(file, 'index.html');
     const body = await readFile(file);
     res.writeHead(200, { 'Content-Type': TYPES[extname(file)] ?? 'application/octet-stream', 'Cache-Control': cacheFor(file) });
     res.end(body);
   } catch (err) {
+    // Like GitHub Pages: the built site's own 404 page for missing addresses.
+    const notFound = err.code === 'ENOENT' ? await readFile(join(SITE_DIR, '404.html')).catch(() => null) : null;
+    if (notFound) {
+      res.writeHead(404, { 'Content-Type': TYPES['.html'], 'Cache-Control': 'no-store' }).end(notFound);
+      return;
+    }
     res.writeHead(err.code === 'ENOENT' ? 404 : 500).end(err.code === 'ENOENT' ? 'Not found' : 'Server error');
   } finally {
     console.log(`${new Date().toLocaleTimeString()} ${req.socket.remoteAddress} ${req.method} ${req.url} ${res.statusCode}`);
