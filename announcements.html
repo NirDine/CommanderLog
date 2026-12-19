@@ -29,6 +29,8 @@
           <p>Every Commander banned list and Brackets update, newest first: from Wizards of the Coast since September 2024, and from the Commander Rules Committee before that. Select a card to see why it changed.</p>
         </div>
         <div class="toolbar element">
+          <input type="search" id="article-search" placeholder="Search inside every announcement, e.g. hybrid mana" aria-label="Search inside the announcements" autocomplete="off">
+          <span class="result-count" id="search-count" aria-live="polite"></span>
           <div class="filters" role="group" aria-label="Filter announcements">
             <button class="filter" data-kind="all" aria-pressed="true">All</button>
             <button class="filter" data-kind="banlist" aria-pressed="false">Banned list</button>
@@ -36,6 +38,7 @@
             <button class="filter" data-kind="rc" aria-pressed="false">Rules Committee era</button>
           </div>
         </div>
+        <div class="search-results" id="search-results" hidden></div>
         <div class="timeline" id="timeline"><p class="muted loading-slot">Loading…</p></div>
       </section>
       <div class="footer element" id="footer"></div>

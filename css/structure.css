@@ -814,6 +814,16 @@ dialog.card-dialog::backdrop { background: rgba(37, 36, 34, 0.55); backdrop-filt
   color: var(--accent);
 }
 
+/* ----- Search inside the announcements ----- */
+
+.search-list { display: flex; flex-direction: column; gap: 0.8em; margin: 0; padding: 0; list-style: none; }
+.search-hit { display: flex; flex-direction: column; gap: 0.3em; padding: 1.1em 1.4em; }
+.search-title { font-size: var(--h6, var(--p)); font-weight: 700; color: var(--primary); }
+.search-title:hover { color: var(--accent); }
+.search-meta, .search-where { font-size: var(--small); color: var(--text60); }
+.search-where b { font-weight: 600; color: var(--text); }
+.search-empty { padding: 1em 0; }
+
 /* ----- Visual timeline ----- */
 
 .tl {

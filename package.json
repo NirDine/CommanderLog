@@ -11,10 +11,10 @@
     "scrape": "node scripts/scrape-wizards.js",
     "scrape:rc": "node scripts/scrape-rc.js",
     "scryfall": "node scripts/sync-scryfall.js",
-    "build": "node scripts/build-data.js",
+    "build": "node scripts/build-data.js && node scripts/build-search.js",
     "serve": "node scripts/serve.js",
     "serve:lan": "node scripts/serve.js --lan",
-    "update": "node scripts/scrape-wizards.js && node scripts/scrape-format.js && node scripts/sync-scryfall.js && node scripts/build-data.js",
+    "update": "node scripts/scrape-wizards.js && node scripts/scrape-format.js && node scripts/sync-scryfall.js && node scripts/build-data.js && node scripts/build-search.js",
     "scrape:format": "node scripts/scrape-format.js"
   },
   "dependencies": {
