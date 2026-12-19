@@ -143,6 +143,10 @@ function render(query, found) {
 let timer;
 async function runSearch() {
   const query = box.value;
+  // A word still being typed counts only from three characters, like the
+  // first word: "hybrid m" keeps showing the results for "hybrid".
+  const typing = /(\S+)$/.exec(query)?.[1] ?? '';
+  if (/\S\s+\S+$/.test(query) && typing.length < 3) return;
   // Nothing happens until there are at least three characters to search for.
   const longEnough = query.trim().length >= 3;
   const active = longEnough && Boolean(tokens(query).filter((t) => !STOP.has(t)).length);
