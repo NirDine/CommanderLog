@@ -9,8 +9,8 @@ const NAV = [
   { href: 'announcements.html', label: 'Announcements' },
 ];
 
-import { ACTION_LABEL, BAN_GROUP_LABEL, KIND_LABEL, cardSlug, esc, formatDate } from './format.js';
-export { ACTION_LABEL, BAN_GROUP_LABEL, KIND_LABEL, cardSlug, esc, formatDate };
+import { ACTION_LABEL, BAN_GROUP_LABEL, KIND_LABEL, cardSlug, esc, formatDate, shareButton } from './format.js';
+export { ACTION_LABEL, BAN_GROUP_LABEL, KIND_LABEL, cardSlug, esc, formatDate, shareButton };
 
 const cache = new Map();
 export function loadData(name) {
@@ -32,9 +32,31 @@ function renderHeader() {
   const header = document.querySelector('header.navbar');
   header.innerHTML = `
     <a class="brand" href="index.html">Commander<span>Log</span></a>
-    <nav class="menu" aria-label="Main">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="main-menu" aria-label="Main">
       ${NAV.map((n) => `<a href="${n.href}"${n.href === here ? ' aria-current="page"' : ''}>${n.label}</a>`).join('')}
     </nav>`;
+
+  // Narrow screens: the links fold into a menu under the header (CSS shows
+  // the button only there). Escape or a tap outside closes it.
+  const toggle = header.querySelector('.menu-toggle');
+  const setOpen = (open) => {
+    header.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+  };
+  toggle.addEventListener('click', () => setOpen(!header.classList.contains('menu-open')));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && header.classList.contains('menu-open')) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', (e) => {
+    if (header.classList.contains('menu-open') && !header.contains(e.target)) setOpen(false);
+  });
 }
 
 // ----- Shareable filters -----
@@ -226,6 +248,44 @@ export function cardImage(card, { src = card.image.normal, alt = '', lazy = true
   return `<span class="cw${full ? ' cw-full' : ''}${revealed}" data-cw="${esc(card.name)}">${img}${cover}</span>`;
 }
 
+// ----- Copy a card page's link -----
+// Clipboard API where the page is secure (https, localhost); a hidden text
+// field and the copy command elsewhere (the dev server on the home network).
+
+// The field goes next to the button: inside an open dialog, the rest of the
+// page is inert and a field there can't be selected.
+async function copyText(text, near) {
+  if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+  const field = Object.assign(document.createElement('textarea'), { value: text, readOnly: true });
+  field.style.cssText = 'position:fixed;opacity:0;pointer-events:none';
+  (near.closest('dialog') ?? document.body).append(field);
+  field.select();
+  const ok = document.execCommand('copy');
+  field.remove();
+  if (!ok) throw new Error('copy failed');
+}
+
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.share-card');
+  if (!btn) return;
+  const url = new URL(btn.dataset.share, document.baseURI).href;
+  const label = btn.querySelector('span');
+  try {
+    await copyText(url, btn);
+    label.textContent = 'Link copied';
+    btn.classList.add('copied');
+  } catch {
+    // Couldn't copy: show the address so it can be copied by hand.
+    prompt('Copy this link:', url);
+    return;
+  }
+  clearTimeout(btn.resetTimer);
+  btn.resetTimer = setTimeout(() => {
+    label.textContent = 'Copy link';
+    btn.classList.remove('copied');
+  }, 2000);
+});
+
 document.addEventListener('click', (e) => {
   const show = e.target.closest('.cw-show');
   if (show) revealCard(show.closest('.cw').dataset.cw);
@@ -260,7 +320,10 @@ export function openCard(card, context) {
       <div class="dialog-images">
         ${cardImage(card, { alt: card.name, lazy: false, full: true })}
         ${card.backImage ? cardImage(card, { src: card.backImage, alt: `${card.name} (back face)`, full: true }) : ''}
-        <a class="scryfall-link" href="${esc(card.scryfallUri)}" target="_blank" rel="noopener">View on Scryfall ↗</a>
+        <div class="card-actions">
+          ${shareButton(card.name)}
+          <a class="scryfall-link" href="${esc(card.scryfallUri)}" target="_blank" rel="noopener">View on Scryfall ↗</a>
+        </div>
       </div>
       <div class="dialog-info">
         <div class="dialog-head">

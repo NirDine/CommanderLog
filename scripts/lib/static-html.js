@@ -7,7 +7,7 @@
 // JavaScript hide that copy from the first paint (.js .static-copy) and the
 // script replaces it, so what visitors see doesn't change.
 
-import { ACTION_LABEL, KIND_LABEL, cardSlug, esc, formatDate } from '../../js/format.js';
+import { ACTION_LABEL, KIND_LABEL, cardSlug, esc, formatDate, shareButton } from '../../js/format.js';
 import { FAQ } from '../../js/faq.js';
 
 export const SITE = 'https://commanderlog.com';
@@ -229,7 +229,10 @@ export function cardPage(card, frame) {
           <div class="dialog-body">
             <div class="dialog-images">
               ${image}
-              <a class="scryfall-link" href="${esc(card.scryfallUri)}" target="_blank" rel="noopener">View on Scryfall ↗</a>
+              <div class="card-actions">
+                ${shareButton(card.name)}
+                <a class="scryfall-link" href="${esc(card.scryfallUri)}" target="_blank" rel="noopener">View on Scryfall ↗</a>
+              </div>
             </div>
             <div class="dialog-info">
               <div class="dialog-head">

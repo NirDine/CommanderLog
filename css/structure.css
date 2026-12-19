@@ -96,6 +96,51 @@ header.navbar {
   background: var(--accent10);
 }
 
+/* Menu button: three bars that turn into an ✕. Only on narrow screens. */
+.menu-toggle {
+  display: none;
+  position: relative;
+  width: 2.75em;
+  height: 2.75em;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-xs);
+  background: var(--inset);
+  cursor: pointer;
+}
+.menu-toggle span {
+  position: absolute;
+  left: 25%;
+  width: 50%;
+  height: 2px;
+  background: var(--primary);
+  transition: transform var(--t-med) var(--ease-out), opacity var(--t-fast) var(--ease-out);
+}
+.menu-toggle span:nth-child(1) { top: calc(50% - 7px); }
+.menu-toggle span:nth-child(2) { top: calc(50% - 1px); }
+.menu-toggle span:nth-child(3) { top: calc(50% + 5px); }
+.menu-open .menu-toggle span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-open .menu-toggle span:nth-child(2) { opacity: 0; }
+.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+.menu-toggle:hover, .menu-toggle:focus-visible { border-color: var(--accent); }
+
+@media screen and (max-width: 1000px) {
+  header.navbar { flex-wrap: wrap; gap: 0 1em; }
+  .menu-toggle { display: block; }
+  .menu {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    margin-top: 1em;
+    padding: 0.4em 0;
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .menu-open .menu { display: flex; animation: menu-down var(--t-med) var(--ease-out); }
+  .menu a { padding: 0.95em 0.2em; }
+}
+@keyframes menu-down { from { opacity: 0; transform: translateY(-6px); } }
+
 main {
   display: flex;
   flex-direction: column;
@@ -576,6 +621,35 @@ button.chip:hover { filter: brightness(0.95); }
 .mana-filters:has([aria-pressed='true']) .filter.mana[aria-pressed='false'] .ms { opacity: 0.4; }
 .filter.mana[aria-pressed='true'] { background: var(--primary); border-color: var(--primary); }
 
+/* Filters panel: part of the toolbar row on wider screens; on phones it folds
+   behind the Filters button (see the 640px rules). */
+.toolbar-panel { display: contents; }
+.filters-toggle {
+  display: none;
+  align-items: center;
+  gap: 0.2em;
+  padding: 0 1.1em;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-xs);
+  background: var(--inset);
+  color: var(--primary);
+  font-size: var(--small);
+  font-weight: 600;
+  cursor: pointer;
+}
+.filters-toggle::after {
+  content: '';
+  width: 0.45em;
+  height: 0.45em;
+  margin-left: 0.45em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-25%) rotate(45deg);
+  transition: transform var(--t-fast) var(--ease-out);
+}
+.filters-open .filters-toggle::after { transform: translateY(15%) rotate(-135deg); }
+.filters-toggle.active { border-color: var(--accent); color: var(--accent); }
+
 .category-filters { flex-basis: 100%; align-items: center; padding-top: 0.7em; border-top: 1px solid var(--hairline-soft); }
 .filters-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text60); margin-right: 0.4em; }
 .category-filters small { font-size: 0.85em; opacity: 0.6; margin-left: 0.2em; }
@@ -719,6 +793,28 @@ dialog.card-dialog::backdrop { background: rgba(37, 36, 34, 0.55); backdrop-filt
 .dialog-head .badges { margin-top: 0.65em; }
 
 .scryfall-link { font-size: var(--small); text-align: center; }
+
+/* Under the card image: copy the card page's link, and the Scryfall link. */
+.card-actions { display: flex; flex-direction: column; align-items: center; gap: 0.7em; }
+.share-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  width: 100%;
+  padding: 0.65em 1em;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-xs);
+  background: var(--inset);
+  color: var(--primary);
+  font-size: var(--small);
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+.share-card svg { width: 1.15em; height: 1.15em; flex: none; }
+.share-card:hover, .share-card:focus-visible { border-color: var(--accent); color: var(--accent); }
+.share-card.copied { border-color: var(--legal); color: var(--legal); }
 
 .dialog-close {
   position: absolute;
@@ -1386,7 +1482,7 @@ html:not(.js) .loading-slot { display: none; }
 
 @media screen and (max-width: 1000px) {
   #gc-limits:empty { min-height: calc(360px + 1.5em); }
-  header.navbar:empty { min-height: 133px; }
+  header.navbar:empty { min-height: 91px; }
   main { gap: 4em; }
   .hero { flex-direction: column; align-items: stretch; gap: 2em; }
   .hero-text, .hero-showcase { width: 100%; }
@@ -1399,7 +1495,7 @@ html:not(.js) .loading-slot { display: none; }
   .footer-col { width: 100%; }
   .dialog-body { grid-template-columns: 1fr; padding: 2em 1.5em; }
   /* Stacked on narrow screens: the image would cover the text, so let it scroll. */
-  .dialog-images { max-width: 300px; position: static; }
+  .dialog-images { max-width: 300px; width: 100%; position: static; justify-self: center; }
   .history { grid-template-columns: max-content minmax(0, 1fr); }
   .history li { grid-template-columns: subgrid; }
   .history a { grid-column: 1 / -1; }
@@ -1407,6 +1503,27 @@ html:not(.js) .loading-slot { display: none; }
 
 @media screen and (max-width: 640px) {
   .showcase-cards { min-height: 300px; }
+  .toolbar:has(.filters-toggle) { gap: 0.7em; padding: 0.8em; }
+  .toolbar:has(.filters-toggle) input[type='search'] { flex: 1 1 0; min-width: 0; padding: 0.7em 0.9em; }
+  .filters-toggle { display: inline-flex; align-self: stretch; }
+  /* Announcements: search on its own line, the type buttons in one row that
+     scrolls sideways. */
+  .toolbar:not(:has(.filters-toggle)) { gap: 0.7em; padding: 0.8em; }
+  .toolbar:not(:has(.filters-toggle)) input[type='search'] { flex-basis: 100%; padding: 0.7em 0.9em; }
+  .toolbar:not(:has(.filters-toggle)) .result-count:empty { display: none; }
+  .toolbar:not(:has(.filters-toggle)) .filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    width: calc(100% + 1.6em);
+    margin: 0 -0.8em;
+    padding: 0 0.8em;
+  }
+  .toolbar:not(:has(.filters-toggle)) .filters::-webkit-scrollbar { display: none; }
+  .toolbar:not(:has(.filters-toggle)) .filter { white-space: nowrap; flex: none; }
+  .toolbar-panel { display: none; flex-basis: 100%; flex-wrap: wrap; align-items: center; gap: 0.8em 1em; padding-top: 0.3em; }
+  .filters-open .toolbar-panel { display: flex; animation: menu-down var(--t-med) var(--ease-out); }
+  header.navbar:empty { min-height: 86px; }
   .glance { grid-template-columns: 1fr 1fr; }
   .glance-cell { padding: 1.2em 1.3em; }
   .glance .countdown { padding: 1.5em 1.3em; }
@@ -1416,10 +1533,7 @@ html:not(.js) .loading-slot { display: none; }
   .cd-schedule-head .countdown-source { text-align: left; }
 
   #gc-limits:empty { min-height: calc(626px + 1.5em); }
-  header.navbar:empty { min-height: 179px; }
   :root { --margin-lg: 0 4%; --font-scale: 1.25; }
-  header.navbar { flex-direction: column; align-items: flex-start; gap: 0.5em; }
-  .menu { justify-content: flex-start; }
   .mtg-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
   .tl { --rail: 1.6rem; --line-x: 0.45rem; }
   .gc-limit-tiles, .gc-categories { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }

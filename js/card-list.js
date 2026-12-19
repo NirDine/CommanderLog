@@ -53,6 +53,8 @@ export async function mountCardList({ file, context, meta, groups }) {
   root.innerHTML = `
     <div class="toolbar element">
       <input type="search" placeholder="Search ${cards.length} cards…" aria-label="Search cards">
+      <button class="filters-toggle" type="button" aria-expanded="false" aria-controls="card-filters">Filters<span class="filters-on"></span></button>
+      <div class="toolbar-panel" id="card-filters">
       <div class="filters mana-filters" role="group" aria-label="Filter by colour">
         ${COLORS.map(
           (c) =>
@@ -69,6 +71,7 @@ export async function mountCardList({ file, context, meta, groups }) {
           .join('')}
       </div>`
         : ''}
+      </div>
     </div>
     ${sections
       .map(
@@ -94,6 +97,13 @@ export async function mountCardList({ file, context, meta, groups }) {
   const fromUrlCats = urlParam('category').split(',').filter(Boolean);
   for (const b of categoryButtons) b.setAttribute('aria-pressed', String(fromUrlCats.includes(slugify(b.dataset.category))));
   const count = root.querySelector('.result-count');
+  const toolbar = root.querySelector('.toolbar');
+  const toggle = root.querySelector('.filters-toggle');
+  toggle.addEventListener('click', () => {
+    const open = !toolbar.classList.contains('filters-open');
+    toolbar.classList.toggle('filters-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
   const empty = root.querySelector('.empty');
 
   // A card matches the colour filter if its identity includes every selected colour.
@@ -125,6 +135,10 @@ export async function mountCardList({ file, context, meta, groups }) {
     }
     const shown = matches.size;
     count.textContent = `${shown} of ${cards.length}`;
+    // Phones fold the filters behind a button; it says how many are on.
+    const on = colors.length + cats.length;
+    toggle.querySelector('.filters-on').textContent = on ? ` · ${on}` : '';
+    toggle.classList.toggle('active', on > 0);
     empty.hidden = shown > 0;
   };
 
