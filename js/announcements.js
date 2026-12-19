@@ -36,6 +36,20 @@ try {
     })
     .join('');
 
+  // Commander Format Panel, as named in the newest announcement that lists it.
+  if (timeline.panel) {
+    const { members, source } = timeline.panel;
+    const SITE = { 'bsky.app': 'Bluesky', 'x.com': 'X', 'twitter.com': 'X' };
+    document.getElementById('panel-members').innerHTML = members
+      .map((m) => {
+        if (!m.url) return `<li><span>${esc(m.name)}</span></li>`;
+        const site = SITE[new URL(m.url).hostname.replace(/^www\./, '')] ?? new URL(m.url).hostname;
+        return `<li><a href="${esc(m.url)}" target="_blank" rel="noopener nofollow">${esc(m.name)}<small>${esc(site)}&nbsp;↗</small></a></li>`;
+      })
+      .join('');
+    document.getElementById('panel-source').innerHTML = `As listed in <a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.title)}</a>.`;
+  } else document.getElementById('panel-members').closest('.people-section').hidden = true;
+
   root.addEventListener('click', (e) => {
     const c = e.target.closest('[data-card]');
     const card = c && all.cards[c.dataset.card];

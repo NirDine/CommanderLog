@@ -6,7 +6,7 @@
 
 import * as cheerio from 'cheerio';
 
-export const PARSER_VERSION = 4;
+export const PARSER_VERSION = 6;
 
 const ACTION_WORDS = {
   banned: 'banned',
@@ -141,6 +141,30 @@ function gameChangerStatement(sentence) {
   if (/\b(is|are) no longer (a game changer|on the game changers list)\b|\b(is|are|will be) (coming|going) off the game changers list\b/i.test(sentence))
     return 'removed';
   return null;
+}
+
+// Commander Format Panel roster: Wizards ends some announcements with the
+// members' names, one link per line, each to the member's social profile.
+// Returns [{ name, url }], or null.
+function panelRoster($, body) {
+  if (!/Commander Format Panel/i.test($(body).text())) return null;
+  let roster = null;
+  $(body)
+    .find('p')
+    .each((_, el) => {
+      const $el = $(el);
+      const links = $el.children('a');
+      // Only links and line breaks, and at least five of them.
+      const onlyLinks = $el.contents().toArray().every((n) => (n.type === 'text' ? !n.data.trim() : ['a', 'br'].includes(n.tagName)));
+      if (onlyLinks && links.length >= 5) roster = links
+          .map((_, a) => {
+            const href = $(a).attr('href') ?? '';
+            return { name: clean($(a).text()), url: /^https:\/\//.test(href) ? href : null };
+          })
+          .get()
+          .filter((m) => m.name);
+    });
+  return roster;
 }
 
 function parseDate($, blocks) {
@@ -284,6 +308,7 @@ export function parseArticle(html, { slug, url }) {
     parserVersion: PARSER_VERSION,
     changes,
     gameChangerSnapshot: gameChangerSnapshot($),
+    panel: panelRoster($, findBody($)),
     mentionedCards: allCards,
     sections: sections
       .filter((s) => s.heading || s.paragraphs.length)

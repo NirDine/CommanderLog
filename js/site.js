@@ -78,7 +78,43 @@ export function setUrlParams(values) {
 
 export const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+// Card art behind the page: a fixed layer, blurred and darkened in CSS, that
+// fades in once the image has loaded so it never flashes.
+// Which card: 'random' picks a new one on every load (for trying them out);
+// 'daily' keeps the same card all day and moves to the next one at midnight.
+const BACKDROP_PICK = 'daily';
+
+function pickBackdrop(list) {
+  if (!list?.length) return null;
+  // Preview a specific card: ?backdrop=Sylvan%20Primordial
+  const wanted = new URLSearchParams(location.search).get('backdrop')?.toLowerCase();
+  const preview = wanted && list.find((b) => b.card.toLowerCase() === wanted);
+  if (preview) return preview;
+  if (BACKDROP_PICK === 'daily') {
+    const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
+    return list[day % list.length];
+  }
+  return list[Math.floor(Math.random() * list.length)];
+}
+
+function renderBackdrop(b) {
+  if (!b?.art || matchMedia('(prefers-reduced-data: reduce)').matches) return;
+  const layer = document.createElement('div');
+  layer.className = 'backdrop';
+  layer.setAttribute('aria-hidden', 'true');
+  const img = new Image();
+  img.onload = () => {
+    layer.style.backgroundImage = `url("${img.src}")`;
+    document.body.prepend(layer);
+    void layer.offsetWidth; // start the fade from opacity 0
+    layer.classList.add('shown');
+  };
+  img.src = b.art;
+}
+
 function renderFooter(meta) {
+  const backdrop = pickBackdrop(meta?.backdrops);
+  renderBackdrop(backdrop);
   const footer = document.getElementById('footer');
   if (!footer) return;
   const synced = meta?.scryfallSyncedAt ? new Date(meta.scryfallSyncedAt).toLocaleDateString('en-US', { dateStyle: 'medium' }) : '—';
@@ -104,7 +140,9 @@ function renderFooter(meta) {
     <p class="legal">CommanderLog is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards.
     Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
     Card images and data courtesy of Scryfall. Quoted reasoning comes from the linked Wizards of the Coast announcements
-    and the Commander Rules Committee. Mana symbols from the <a href="https://mana.andrewgioia.com" target="_blank" rel="noopener">Mana font</a> by Andrew Gioia.</p>`;
+    and the Commander Rules Committee. Mana symbols from the <a href="https://mana.andrewgioia.com" target="_blank" rel="noopener">Mana font</a> by Andrew Gioia.${
+      backdrop ? ` Background art: ${esc(backdrop.card)}${backdrop.artist ? ` by ${esc(backdrop.artist)}` : ''}.` : ''
+    }</p>`;
 }
 
 function setupProgress() {

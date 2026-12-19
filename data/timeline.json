@@ -1,6 +1,68 @@
 {
-  "builtAt": "2026-12-19T04:38:31.683Z",
+  "builtAt": "2026-12-19T09:36:46.829Z",
   "scryfallSyncedAt": "2026-12-19T04:35:22.081Z",
+  "panel": {
+    "members": [
+      {
+        "name": "Alex Heyer",
+        "url": "https://bsky.app/profile/highermtg.bsky.social"
+      },
+      {
+        "name": "Bandit",
+        "url": "https://bsky.app/profile/banditmtg.bsky.social"
+      },
+      {
+        "name": "Ben Wheeler",
+        "url": "https://bsky.app/profile/wheeler.bsky.social"
+      },
+      {
+        "name": "Deco",
+        "url": "https://x.com/Deco_PDC"
+      },
+      {
+        "name": "Ittetu",
+        "url": "https://bsky.app/profile/ittetu.bsky.social"
+      },
+      {
+        "name": "Josh Lee Kwai",
+        "url": "https://bsky.app/profile/joshleekwai.bsky.social"
+      },
+      {
+        "name": "Lua Stardust",
+        "url": "https://bsky.app/profile/luastardust.com"
+      },
+      {
+        "name": "Olivia Gobert-Hicks",
+        "url": "https://bsky.app/profile/goberthicks.bsky.social"
+      },
+      {
+        "name": "Rachel Weeks",
+        "url": "https://bsky.app/profile/wachelreeks.com"
+      },
+      {
+        "name": "Rebell Lily",
+        "url": "https://bsky.app/profile/rebell.bsky.social"
+      },
+      {
+        "name": "Tim Willoughby",
+        "url": "https://bsky.app/profile/timswheelbarrow.bsky.social"
+      },
+      {
+        "name": "Toby Elliott",
+        "url": "https://x.com/TobyElliott"
+      },
+      {
+        "name": "Tomer Abramovici",
+        "url": "https://bsky.app/profile/budgetcommander.bsky.social"
+      }
+    ],
+    "source": {
+      "slug": "commander-brackets-beta-update-december-14-2026",
+      "title": "Commander Brackets Beta Update – December 14, 2026",
+      "date": "2026-12-14",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+    }
+  },
   "articles": [
     {
       "slug": "commander-brackets-beta-update-december-14-2026",

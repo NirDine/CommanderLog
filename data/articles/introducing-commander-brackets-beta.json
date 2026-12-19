@@ -4,7 +4,7 @@
   "kind": "brackets",
   "title": "Introducing Commander Brackets Beta",
   "date": "2025-02-11",
-  "parserVersion": 4,
+  "parserVersion": 6,
   "changes": [],
   "gameChangerSnapshot": {
     "title": "Full Game Changers List",
@@ -51,6 +51,7 @@
       "Grand Arbiter Augustin IV"
     ]
   },
+  "panel": null,
   "mentionedCards": [
     "Armageddon",
     "Ruination",
@@ -988,5 +989,5 @@
       ]
     }
   ],
-  "scrapedAt": "2026-12-19T05:28:30.651Z"
+  "scrapedAt": "2026-12-19T09:36:46.669Z"
 }

@@ -814,6 +814,38 @@ dialog.card-dialog::backdrop { background: rgba(37, 36, 34, 0.55); backdrop-filt
   color: var(--accent);
 }
 
+/* ----- Commander Format Panel ----- */
+
+.people-section { margin-top: 4em; }
+.people { gap: 1.2em; }
+.people-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 0.6em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-height: 9.5em;
+}
+.people-list a, .people-list span {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15em;
+  height: 100%;
+  padding: 0.7em 1em;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-xs);
+  background: var(--inset);
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+  transition: border-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+.people-list a:hover, .people-list a:focus-visible { border-color: var(--accent); color: var(--accent); }
+.people-list small { font-size: var(--small); font-weight: 400; color: var(--text60); white-space: nowrap; }
+.people .people-source { margin: 0; font-size: var(--small); color: var(--text60); }
+@media (max-width: 640px) { .people-list { min-height: 0; } }
+
 /* ----- Search inside the announcements ----- */
 
 .search-list { display: flex; flex-direction: column; gap: 0.8em; margin: 0; padding: 0; list-style: none; }

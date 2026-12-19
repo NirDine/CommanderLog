@@ -76,5 +76,6 @@ export function compactCard(card) {
       artCrop: images.art_crop ?? null,
     },
     backImage: card.card_faces?.[1]?.image_uris?.normal ?? null,
+    artist: card.artist ?? face.artist ?? null,
   };
 }

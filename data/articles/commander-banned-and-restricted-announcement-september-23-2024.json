@@ -4,7 +4,7 @@
   "kind": "banlist",
   "title": "Commander Banned and Restricted Announcement – September 23, 2024",
   "date": "2024-09-23",
-  "parserVersion": 4,
+  "parserVersion": 6,
   "changes": [
     {
       "card": "Dockside Extortionist",
@@ -28,6 +28,7 @@
     }
   ],
   "gameChangerSnapshot": null,
+  "panel": null,
   "mentionedCards": [
     "Dockside Extortionist",
     "Jeweled Lotus",
@@ -185,5 +186,5 @@
       ]
     }
   ],
-  "scrapedAt": "2026-12-19T05:28:30.662Z"
+  "scrapedAt": "2026-12-19T09:36:46.684Z"
 }

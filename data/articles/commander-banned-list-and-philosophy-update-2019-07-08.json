@@ -4,9 +4,10 @@
   "kind": "banlist",
   "title": "Commander Banned List and Philosophy Update",
   "date": "2019-07-09",
-  "parserVersion": 4,
+  "parserVersion": 6,
   "changes": [],
   "gameChangerSnapshot": null,
+  "panel": null,
   "mentionedCards": [],
   "sections": [
     {
@@ -141,5 +142,5 @@
       ]
     }
   ],
-  "scrapedAt": "2026-12-19T05:28:30.718Z"
+  "scrapedAt": "2026-12-19T09:36:46.705Z"
 }

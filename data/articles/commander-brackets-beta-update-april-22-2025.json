@@ -4,7 +4,7 @@
   "kind": "brackets",
   "title": "Commander Brackets Beta Update – April 22, 2025",
   "date": "2025-04-22",
-  "parserVersion": 4,
+  "parserVersion": 6,
   "changes": [
     {
       "card": "Teferi's Protection",
@@ -98,6 +98,76 @@
     }
   ],
   "gameChangerSnapshot": null,
+  "panel": [
+    {
+      "name": "Attack on Cardboard",
+      "url": "https://bsky.app/profile/attackoncardboard.com"
+    },
+    {
+      "name": "Bandit",
+      "url": "https://bsky.app/profile/banditmtg.bsky.social"
+    },
+    {
+      "name": "Ben Wheeler",
+      "url": "https://bsky.app/profile/wheeler.bsky.social"
+    },
+    {
+      "name": "Charlotte Sable",
+      "url": "https://bsky.app/profile/jaqalyte.bsky.social"
+    },
+    {
+      "name": "DeQuan Watson",
+      "url": "https://bsky.app/profile/powrdragn.bsky.social"
+    },
+    {
+      "name": "Deco",
+      "url": "https://x.com/Deco_PDC"
+    },
+    {
+      "name": "Greg Sablan",
+      "url": "https://bsky.app/profile/thepaintersservant.bsky.social"
+    },
+    {
+      "name": "Ittetu",
+      "url": "https://bsky.app/profile/ittetu.bsky.social"
+    },
+    {
+      "name": "Josh Lee Kwai",
+      "url": "https://bsky.app/profile/joshleekwai.bsky.social"
+    },
+    {
+      "name": "Kristen Gregory",
+      "url": "https://bsky.app/profile/narukamiknight.bsky.social"
+    },
+    {
+      "name": "Lua Stardust",
+      "url": "https://bsky.app/profile/luastardust.com"
+    },
+    {
+      "name": "Olivia Gobert-Hicks",
+      "url": "https://bsky.app/profile/goberthicks.bsky.social"
+    },
+    {
+      "name": "Rachel Weeks",
+      "url": "https://bsky.app/profile/wachelreeks.com"
+    },
+    {
+      "name": "Rebell Lily",
+      "url": "https://bsky.app/profile/rebell.bsky.social"
+    },
+    {
+      "name": "Scott Larabee",
+      "url": "https://bsky.app/profile/scottlarabee.bsky.social"
+    },
+    {
+      "name": "Tim Willoughby",
+      "url": "https://bsky.app/profile/timswheelbarrow.bsky.social"
+    },
+    {
+      "name": "Toby Elliott",
+      "url": "https://x.com/TobyElliott"
+    }
+  ],
   "mentionedCards": [
     "Trouble in Pairs",
     "Trinisphere",
@@ -1564,5 +1634,5 @@
       ]
     }
   ],
-  "scrapedAt": "2026-12-19T05:28:30.593Z"
+  "scrapedAt": "2026-12-19T09:36:46.555Z"
 }

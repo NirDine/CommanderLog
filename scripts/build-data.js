@@ -249,10 +249,22 @@ async function main() {
     ),
   }));
 
+  // The Commander Format Panel as named in the newest announcement that lists it.
+  const withPanel = [...articles].reverse().find((a) => a.panel?.length);
+  const panel = withPanel ? { members: withPanel.panel, source: ref(withPanel) } : null;
+
   const meta = { builtAt: verification.builtAt, scryfallSyncedAt: lists.syncedAt };
-  await writeJson(join(DATA, 'banlist.json'), { ...meta, count: banlist.length, cards: banlist });
+  // Card art shown, blurred and darkened, behind every page: the site picks
+  // one of the cards changed in the latest announcement (every article from
+  // that date), skipping any with a content warning.
+  const latestDate = timeline.find((a) => a.changes.length)?.date;
+  const backdrops = [...new Set(timeline.filter((a) => a.date === latestDate).flatMap((a) => a.changes.map((c) => c.card)))]
+    .map((n) => cards[n])
+    .filter((c) => c?.image?.artCrop && !c.contentWarning)
+    .map((c) => ({ card: c.name, art: c.image.artCrop, artist: c.artist ?? null }));
+  await writeJson(join(DATA, 'banlist.json'), { ...meta, backdrops, count: banlist.length, cards: banlist });
   await writeJson(join(DATA, 'game-changers.json'), { ...meta, count: gameChangers.length, cards: gameChangers });
-  await writeJson(join(DATA, 'timeline.json'), { ...meta, articles: timeline });
+  await writeJson(join(DATA, 'timeline.json'), { ...meta, panel, articles: timeline });
   await writeJson(join(DATA, 'cards.json'), { ...meta, count: Object.keys(allCards).length, cards: allCards });
   await writeJson(join(DATA, 'verification.json'), verification);
   const schedule = findSchedule(wizardsArticles);

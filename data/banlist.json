@@ -1,6 +1,78 @@
 {
-  "builtAt": "2026-12-19T06:06:22.156Z",
+  "builtAt": "2026-12-19T09:42:55.505Z",
   "scryfallSyncedAt": "2026-12-19T04:35:22.081Z",
+  "backdrops": [
+    {
+      "card": "Griselbrand",
+      "art": "https://cards.scryfall.io/art_crop/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856",
+      "artist": "Igor Kieryluk"
+    },
+    {
+      "card": "Sylvan Primordial",
+      "art": "https://cards.scryfall.io/art_crop/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
+      "artist": "Stephan Martiniere"
+    },
+    {
+      "card": "Entomb",
+      "art": "https://cards.scryfall.io/art_crop/front/3/c/3caa9c55-5e3b-436b-84a9-b7ccebf63799.jpg?1797246719",
+      "artist": "Seb McKinnon"
+    },
+    {
+      "card": "Demonic Consultation",
+      "art": "https://cards.scryfall.io/art_crop/front/1/d/1d779f19-3068-4976-b96b-8f93d156900b.jpg?1797246704",
+      "artist": "Rob Alexander"
+    },
+    {
+      "card": "Tainted Pact",
+      "art": "https://cards.scryfall.io/art_crop/front/c/5/c513f51b-a0db-4c08-8acc-1e91060b93b7.jpg?1797246712",
+      "artist": "Adam Rex"
+    },
+    {
+      "card": "Displacer Kitten",
+      "art": "https://cards.scryfall.io/art_crop/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
+      "artist": "Campbell White"
+    },
+    {
+      "card": "Mana Drain",
+      "art": "https://cards.scryfall.io/art_crop/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1797246727",
+      "artist": "Raymond Swanland"
+    },
+    {
+      "card": "Gemstone Caverns",
+      "art": "https://cards.scryfall.io/art_crop/front/7/f/7f273641-c5f3-48bc-b89e-3cff52d26a0b.jpg?1797246648",
+      "artist": "Martina Pilcerova"
+    },
+    {
+      "card": "Mox Amber",
+      "art": "https://cards.scryfall.io/art_crop/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666",
+      "artist": "Steven Belledin"
+    },
+    {
+      "card": "Mox Opal",
+      "art": "https://cards.scryfall.io/art_crop/front/5/6/56001a36-126b-4c08-af98-a6cc4d84210e.jpg?1797246675",
+      "artist": "Volkan Baǵa"
+    },
+    {
+      "card": "Biorhythm",
+      "art": "https://cards.scryfall.io/art_crop/front/1/7/17d1a10f-ce21-4914-9984-c7c559161230.jpg?1797246740",
+      "artist": "Ron Spears"
+    },
+    {
+      "card": "Coalition Victory",
+      "art": "https://cards.scryfall.io/art_crop/front/4/4/446824f7-dc42-42da-8bd5-6c37f3358d65.jpg?1797246764",
+      "artist": "Eric Peterson"
+    },
+    {
+      "card": "Consecrated Sphinx",
+      "art": "https://cards.scryfall.io/art_crop/front/c/9/c9bd60fc-2777-44bc-b314-a792e8e48360.jpg?1797246756",
+      "artist": "Mark Zug"
+    },
+    {
+      "card": "Panoptic Mirror",
+      "art": "https://cards.scryfall.io/art_crop/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1797246747",
+      "artist": "Glen Angus"
+    }
+  ],
   "count": 81,
   "cards": [
     {
@@ -24,6 +96,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/9/e/9e2e3efb-75cb-430f-b9f4-cb58f3aeb91b.jpg?1783921889"
       },
       "backImage": null,
+      "artist": "Lie Setiawan",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -99,6 +172,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/d/7/d7183700-6941-4a3d-a581-4f33bea795e9.jpg?1783915595"
       },
       "backImage": null,
+      "artist": "Alayna Danner",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -187,6 +261,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/4/d/4d960186-4559-4af0-bd22-63baa15f8939.jpg?1783930103"
       },
       "backImage": null,
+      "artist": "Matt Stewart",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -265,6 +340,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/9/4/94b67489-5eb0-4406-9bf3-27e50dc632eb.jpg?1791803795"
       },
       "backImage": null,
+      "artist": "Daren Bader",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -346,6 +422,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/1/f/1fa48620-4c3d-4f75-be1f-c12c4aa59f51.jpg?1783932945"
       },
       "backImage": null,
+      "artist": "Joseph Meehan",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -412,6 +489,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/4/d/4df8aabc-7fcb-4b7b-980b-18f499e6c170.jpg?1783928862"
       },
       "backImage": null,
+      "artist": "Sidharth Chaturvedi",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -478,6 +556,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/a/f/af581e5a-abdb-4d76-8bda-32555aafc8ac.jpg?1783942245"
       },
       "backImage": null,
+      "artist": "Phil Foglio",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -533,6 +612,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/b/9/b99452c0-5d1c-4a73-90b6-0ec3ac0af893.jpg?1783941765"
       },
       "backImage": null,
+      "artist": "Howard Lyon",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -588,6 +668,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/1/2/12671381-beb7-41b8-9484-97f8aca5c981.jpg?1783948065"
       },
       "backImage": null,
+      "artist": "Christopher Rush",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -643,6 +724,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/9/0/903d9fde-d7da-4a0e-a337-b63023c6d74b.jpg?1783948074"
       },
       "backImage": null,
+      "artist": "Harold McNeill",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -698,6 +780,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/b/6/b6c7705a-2987-4ef1-92b1-2c55d989ec6f.jpg?1783948394"
       },
       "backImage": null,
+      "artist": "Brian Snõddy",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -753,6 +836,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/a/4/a4c9b18c-4993-4ce1-b2bd-ab14c9f3aad7.jpg?1783946158"
       },
       "backImage": null,
+      "artist": "Quinton Hoover",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -808,6 +892,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/d/1/d1c387dd-1347-4443-91ce-b71f7ccdceba.jpg?1783948385"
       },
       "backImage": null,
+      "artist": "Ken Meyer, Jr.",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -863,6 +948,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/d/3/d31459c2-9656-4e9a-bb72-71a910e8570b.jpg?1783935178"
       },
       "backImage": null,
+      "artist": "Naomi Baker",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -942,6 +1028,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/6/1/6197b59e-1652-496c-a038-e2eb88ecf017.jpg?1783938426"
       },
       "backImage": null,
+      "artist": "Jason Chan",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1024,6 +1111,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/f/d/fd8ccd81-9e11-47fa-8e16-064c52c24506.jpg?1783936723"
       },
       "backImage": null,
+      "artist": "Christine Choi",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1081,6 +1169,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/c/e/cedfc5b7-9242-4680-b284-debc8b5a9bc7.jpg?1783933776"
       },
       "backImage": null,
+      "artist": "Magali Villeneuve",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1137,6 +1226,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/4/5/45de923f-fdab-460c-96f4-f62aefa9ad73.jpg?1783939727"
       },
       "backImage": null,
+      "artist": "Winona Nelson",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1192,6 +1282,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/0/b/0b61d772-2d8b-4acf-9dd2-b2e8b03538c8.jpg?1783944164"
       },
       "backImage": null,
+      "artist": "Matt Cavotta",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1247,6 +1338,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/6/d/6d63a085-101c-4749-a3a4-1d335c25b10e.jpg?1783939250"
       },
       "backImage": null,
+      "artist": "Michael Sutfin",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1302,6 +1394,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/5/8/58dadc78-fe87-40ac-94cb-128716d89d74.jpg?1783941232"
       },
       "backImage": null,
+      "artist": "Ron Spears",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1357,6 +1450,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/6/d/6d5537da-112e-4679-a113-b5d7ce32a66b.jpg?1783935516"
       },
       "backImage": null,
+      "artist": "Aleksi Briclot",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1421,6 +1515,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/a/2/a2ebb5d3-72b1-411d-8c90-83dac5b37898.jpg?1783930094"
       },
       "backImage": null,
+      "artist": "Grzegorz Rutkowski",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1503,6 +1598,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/0/0/0014def3-4063-4929-ac51-76aef1bb2a68.jpg?1783948393"
       },
       "backImage": null,
+      "artist": "Kaja Foglio",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1556,6 +1652,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/2/4/249db4d4-2542-47ee-a216-e13ffbc2319c.jpg?1783921940"
       },
       "backImage": null,
+      "artist": "Mark Tedin",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1611,6 +1708,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/c/e/ce54c7c1-3401-4414-8da0-5846cb0ae1b4.jpg?1783935522"
       },
       "backImage": null,
+      "artist": "Rebecca Guay",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1666,6 +1764,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/f/d/fd99bce1-ce39-464b-8e61-2631eb3ed6f6.jpg?1783939217"
       },
       "backImage": null,
+      "artist": "Stephen Daniele",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1721,6 +1820,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/d/a/daf43523-558c-4701-9fa3-5d1ceb82a006.jpg?1783939257"
       },
       "backImage": null,
+      "artist": "Nils Hamm",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1776,6 +1876,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/7/d/7da23b15-dfb8-4267-9b33-d7a4c035c434.jpg?1783946244"
       },
       "backImage": null,
+      "artist": "Mike Raabe",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1829,6 +1930,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/c/3/c367ffc1-8084-45a1-87d5-22183604d1cb.jpg?1783939231"
       },
       "backImage": null,
+      "artist": "Yeong-Hao Han",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1884,6 +1986,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/e/5/e52214e1-404a-405a-b08e-20e13c087338.jpg?1783933757"
       },
       "backImage": null,
+      "artist": "Drew Baker",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1939,6 +2042,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/2/0/20ae3609-a3cc-486c-94f6-b8f647adfb47.jpg?1783946531"
       },
       "backImage": null,
+      "artist": "Keith Parkinson",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -1994,6 +2098,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/b/5/b50e1800-a45c-43bd-8886-8a06145d9346.jpg?1783938478"
       },
       "backImage": null,
+      "artist": "Jeff Laubenstein",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -2049,6 +2154,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/e/e/eef31b59-45bb-4208-8957-1564902c8507.jpg?1783939281"
       },
       "backImage": null,
+      "artist": "Michael Sutfin",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -2104,6 +2210,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/8/b/8bfd6889-90e2-49fe-bd30-7d850dc18db2.jpg?1783937372"
       },
       "backImage": null,
+      "artist": "Lius Lasahido",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -2157,6 +2264,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/f/8/f8c37fe8-43b3-454e-a70b-5b0d0f396a33.jpg?1783939381"
       },
       "backImage": null,
+      "artist": "Izzy",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -2210,6 +2318,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/7/6/764ec6a8-a878-446c-b7e4-6026c2a3e9a4.jpg?1783947462"
       },
       "backImage": null,
+      "artist": "Dan Frazier",
       "banGroup": "ante",
       "gameChangerCategories": [],
       "announcement": {
@@ -2265,6 +2374,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/2/3/2398892d-28e9-4009-81ec-0d544af79d2b.jpg?1783939333"
       },
       "backImage": null,
+      "artist": "Ryan Pancoast",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -2320,6 +2430,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/7/0/7023889e-924f-495f-b189-82592989d659.jpg?1783937372"
       },
       "backImage": null,
+      "artist": "Seb McKinnon",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -2373,6 +2484,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/8/4/84c5a45a-adc2-41f9-893c-58a03bebbf0c.jpg?1783939382"
       },
       "backImage": null,
+      "artist": "David Palumbo",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -2428,6 +2540,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/c/e/ce648aa3-098b-4af0-a433-fd290bc85904.jpg?1783937636"
       },
       "backImage": null,
+      "artist": "Kev Walker",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -2492,6 +2605,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/b/d/bd8fa327-dd41-4737-8f19-2cf5eb1f7cdd.jpg?1783939332"
       },
       "backImage": null,
+      "artist": "Chris Rahn",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -2545,6 +2659,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/9/b/9bb6ece9-2038-4dbc-83aa-01ab4d7980b4.jpg?1783939381"
       },
       "backImage": null,
+      "artist": "Karla Ortiz",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -2598,6 +2713,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/c/a/cad56033-c1f9-4477-9dd6-ba7009c30593.jpg?1783947805"
       },
       "backImage": null,
+      "artist": "Tom Wänerstrand",
       "banGroup": "ante",
       "gameChangerCategories": [],
       "announcement": {
@@ -2651,6 +2767,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/7/a/7a601041-926f-40fd-8106-39099b87806f.jpg?1783948540"
       },
       "backImage": null,
+      "artist": "Mark Tedin",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -2706,6 +2823,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/e/1/e1e33690-b851-404a-9cde-d00235be5aa5.jpg?1783948000"
       },
       "backImage": null,
+      "artist": "Douglas Shuler",
       "banGroup": "ante",
       "gameChangerCategories": [],
       "announcement": {
@@ -2761,6 +2879,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/f/9/f9ab1c5e-e36e-4a2a-9e6d-c993edc17c03.jpg?1783947998"
       },
       "backImage": null,
+      "artist": "Quinton Hoover",
       "banGroup": "ante",
       "gameChangerCategories": [],
       "announcement": {
@@ -2816,6 +2935,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/2/3/233b1104-91b3-4949-8356-baf6e80ab07e.jpg?1783947999"
       },
       "backImage": null,
+      "artist": "Daniel Gelon",
       "banGroup": "ante",
       "gameChangerCategories": [],
       "announcement": {
@@ -2869,6 +2989,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/b/0/b0ec6d79-8a22-49d5-ac00-7fd60b278a4d.jpg?1783939380"
       },
       "backImage": null,
+      "artist": "Christopher Moeller",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -2922,6 +3043,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/1/6/165dd3b0-0878-448e-b922-019d0ba372d0.jpg?1783937371"
       },
       "backImage": null,
+      "artist": "Jesper Ejsing",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -2975,6 +3097,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/c/e/ce5f3b5c-feb8-4304-852f-01c467d6517c.jpg?1783937371"
       },
       "backImage": null,
+      "artist": "Howard Lyon",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3030,6 +3153,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/f/2/f2b9983e-20d4-4d12-9e2c-ec6d9a345787.jpg?1783948056"
       },
       "backImage": null,
+      "artist": "Douglas Shuler",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -3085,6 +3209,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/d/3/d3914468-d769-4fe3-ae18-0caee9eb1502.jpg?1783937370"
       },
       "backImage": null,
+      "artist": "Lucas Graciano",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3138,6 +3263,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/0/0/00717f7c-0778-4a02-b6c0-b3c3f07e75a9.jpg?1783937368"
       },
       "backImage": null,
+      "artist": "Jason A. Engle",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3191,6 +3317,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/e/7/e7902666-21f2-4590-9dca-e95858dbde70.jpg?1783937368"
       },
       "backImage": null,
+      "artist": "Jason Rainville",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3244,6 +3371,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/1/6/167c6740-0625-4987-8fac-516aab564ca1.jpg?1783939380"
       },
       "backImage": null,
+      "artist": "Karl Kopinski",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3299,6 +3427,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/c/f/cfbe340b-ca40-4604-bdc6-4b00e7444df4.jpg?1783937368"
       },
       "backImage": null,
+      "artist": "Jakub Kasper",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3352,6 +3481,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/2/1/212a39fa-e1b3-4ae3-945f-6d8cda6372ae.jpg?1783939380"
       },
       "backImage": null,
+      "artist": "Winona Nelson",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3405,6 +3535,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/d/7/d78e61e5-9313-4c83-af38-98849aea4e42.jpg?1783947354"
       },
       "backImage": null,
+      "artist": "Amy Weber",
       "banGroup": "ante",
       "gameChangerCategories": [],
       "announcement": {
@@ -3458,6 +3589,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/e/5/e5145f31-a4ac-44ef-8f85-e4d95f2c9ff5.jpg?1789015990"
       },
       "backImage": null,
+      "artist": "Drew Baker",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -3513,6 +3645,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/a/c/aced2c55-7543-4076-bcdd-36c4d649b8ae.jpg?1783939332"
       },
       "backImage": null,
+      "artist": "Volkan Baǵa",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -3568,6 +3701,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/5/f/5f6927e1-c580-483a-8e2a-6e2deb74800e.jpg?1783939331"
       },
       "backImage": null,
+      "artist": "Volkan Baǵa",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -3623,6 +3757,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/e/d/ed0216a0-c5c9-4a99-b869-53e4d0256326.jpg?1783939331"
       },
       "backImage": null,
+      "artist": "Volkan Baǵa",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -3678,6 +3813,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/4/5/45fd6e91-df76-497f-b642-33dc3d5f6a5a.jpg?1783939329"
       },
       "backImage": null,
+      "artist": "Volkan Baǵa",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -3733,6 +3869,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/e/a/ea1feac0-d3a7-45eb-9719-1cdaf51ea0b6.jpg?1783939328"
       },
       "backImage": null,
+      "artist": "Volkan Baǵa",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -3786,6 +3923,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/5/7/57c57a16-328d-4c87-adf0-7af8f3515339.jpg?1783939380"
       },
       "backImage": null,
+      "artist": "Karl Kopinski",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3841,6 +3979,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/5/e/5e633e76-ea92-46e5-a0c1-7930109c7712.jpg?1783937368"
       },
       "backImage": null,
+      "artist": "Ryan Pancoast",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3894,6 +4033,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/b/b/bbfca319-edc4-45f2-b208-35c8112ec918.jpg?1783939380"
       },
       "backImage": null,
+      "artist": "Matt Stewart",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -3949,6 +4089,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/2/7/27c01d57-2bd4-433e-bea7-1acc70d14be3.jpg?1783947814"
       },
       "backImage": null,
+      "artist": "Mark Tedin",
       "banGroup": "ante",
       "gameChangerCategories": [],
       "announcement": {
@@ -4002,6 +4143,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/7/8/7867db8a-5adc-4fe9-aabd-aa55935e3227.jpg?1783939379"
       },
       "backImage": null,
+      "artist": "Lucas Graciano",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -4055,6 +4197,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/1/5/15ace01c-93de-49e6-b9f9-276a2303f42f.jpg?1783939379"
       },
       "backImage": null,
+      "artist": "Tyler Jacobson",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -4108,6 +4251,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/2/b/2b5f4072-47d6-46e2-affb-3affb908124e.jpg?1783939379"
       },
       "backImage": null,
+      "artist": "Adam Paquette",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -4161,6 +4305,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/a/b/abefb30c-780d-4496-8fc6-6e1b80686c15.jpg?1783937371"
       },
       "backImage": null,
+      "artist": "Daniel Ljunggren",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -4214,6 +4359,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/c/4/c4f16145-1ace-48a9-bd98-b0aea3e4bf62.jpg?1783937368"
       },
       "backImage": null,
+      "artist": "Jesper Ejsing",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -4269,6 +4415,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/c/2/c2ea6dfe-64d6-451a-bd34-31546996e711.jpg?1783947822"
       },
       "backImage": null,
+      "artist": "NéNé Thomas",
       "banGroup": "ante",
       "gameChangerCategories": [],
       "announcement": {
@@ -4324,6 +4471,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/7/0/70901356-3266-4bd9-aacc-f06c27271de5.jpg?1783939332"
       },
       "backImage": null,
+      "artist": "Chris Rahn",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -4379,6 +4527,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/9/0/90643766-c92f-4a25-bd02-227f3c91f391.jpg?1783947288"
       },
       "backImage": null,
+      "artist": "Mike Kimble",
       "banGroup": "ante",
       "gameChangerCategories": [],
       "announcement": {
@@ -4432,6 +4581,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/8/7/8789ef9e-f68c-4ff0-8621-47678038131b.jpg?1783939379"
       },
       "backImage": null,
+      "artist": "Izzy",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -4487,6 +4637,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/b/e/befe74b1-c487-42bb-a1a1-4d13f3a86ff7.jpg?1783926787"
       },
       "backImage": null,
+      "artist": "Kev Walker",
       "banGroup": null,
       "gameChangerCategories": [],
       "announcement": {
@@ -4540,6 +4691,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/f/e/feef03a1-f19a-413b-ad86-0b357cf9c09c.jpg?1783937365"
       },
       "backImage": null,
+      "artist": "Jakub Kasper",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
@@ -4593,6 +4745,7 @@
         "artCrop": "https://cards.scryfall.io/art_crop/front/7/f/7f1fe849-b407-4252-b175-3f4afbbcea1b.jpg?1783939379"
       },
       "backImage": null,
+      "artist": "Adam Paquette",
       "banGroup": "conspiracy",
       "gameChangerCategories": [],
       "announcement": {
