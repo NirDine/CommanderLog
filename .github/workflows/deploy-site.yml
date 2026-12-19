@@ -1,0 +1,46 @@
+name: Publish site
+
+# Publishes only the site's own files (see scripts/build-site.js) to GitHub
+# Pages, so the stored article text in data/articles and data/rc stays in the
+# repository but isn't served on commanderlog.com.
+
+on:
+  push:
+    branches: [main]
+  # The daily update pushes with the Actions token, which doesn't start other
+  # workflows, so publish after it finishes too.
+  workflow_run:
+    workflows: [Update Commander data]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - run: node scripts/build-site.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
