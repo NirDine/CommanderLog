@@ -19,7 +19,7 @@ export function formatDate(iso, { empty = 'Date not recorded' } = {}) {
 
 export const BAN_GROUP_LABEL = { ante: 'Ante card', conspiracy: 'Conspiracy card' };
 
-export const KIND_LABEL = { banlist: 'Banned list', brackets: 'Brackets and Game Changers', rc: 'Rules Committee era' };
+export const KIND_LABEL = { banlist: 'Banlist', brackets: 'Brackets and Game Changers', rc: 'Rules Committee era' };
 
 export const ACTION_LABEL = {
   banned: 'Banned',

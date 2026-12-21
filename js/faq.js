@@ -4,7 +4,7 @@
 export const FAQ = [
   [
     'What does it mean for a card to be banned in Commander?',
-    `<p>A banned card can't be in your deck, and it can't be your commander. Wizards of the Coast has managed the Commander banned list since September 2024, working with the Commander Format Panel. Before that, the list was run by the Commander Rules Committee.</p>`,
+    `<p>A banned card can't be in your deck, and it can't be your commander. Wizards of the Coast has managed the Commander banlist since September 2024, working with the Commander Format Panel. Before that, the list was run by the Commander Rules Committee.</p>`,
   ],
   [
     'What are Game Changers?',
@@ -12,7 +12,7 @@ export const FAQ = [
   ],
   [
     'Why do some bans have no exact date?',
-    `<p>Most of the banned list comes from the Commander Rules Committee, which ran the format until September 2024. Its banned list on <a href="https://mtgcommander.net/index.php/banned-list/" target="_blank" rel="noopener">mtgcommander.net</a> records the month of each ban, and its posts from 2020 onward give exact dates. Cards from the earliest lists, along with every ante and Conspiracy card, have no recorded date.</p>`,
+    `<p>Most of the banlist comes from the Commander Rules Committee, which ran the format until September 2024. Its banlist on <a href="https://mtgcommander.net/index.php/banned-list/" target="_blank" rel="noopener">mtgcommander.net</a> records the month of each ban, and its posts from 2020 onward give exact dates. Cards from the earliest lists, along with every ante and Conspiracy card, have no recorded date.</p>`,
   ],
   [
     'Where does this information come from?',

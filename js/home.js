@@ -36,7 +36,7 @@ function renderShowcase(timeline, all) {
     .join('');
   const more = changes.length - shown.length;
   box.querySelector('.showcase-caption').innerHTML = `
-    <span class="showcase-label">Latest banned list update</span>
+    <span class="showcase-label">Latest banlist update</span>
     ${articles.map((a) => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(formatDate(newest))}<span aria-hidden="true">&nbsp;↗</span></a>`).slice(0, 1).join('')}
     ${more > 0 ? `<a href="timeline.html?show=banned">+${more} more →</a>` : ''}`;
   cardsEl.addEventListener('click', (e) => {
@@ -52,7 +52,7 @@ try {
   document.querySelector('[data-stat=banned]').textContent = ban.count;
   document.querySelector('[data-stat=gc]').textContent = gc.count;
 
-  // Announcements on the newest date (Wizards often posts a banned list and a
+  // Announcements on the newest date (Wizards often posts a banlist and a
   // Brackets update together).
   const withChanges = timeline.articles.filter((a) => a.changes.length);
   const newest = withChanges[0]?.date;

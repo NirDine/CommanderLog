@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-20T19:19:41.466Z",
+  "builtAt": "2026-12-21T13:31:31.171Z",
   "scryfallSyncedAt": "2026-12-19T04:35:22.081Z",
   "count": 160,
   "cards": {
@@ -106,7 +106,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -160,7 +160,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -214,7 +214,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -270,7 +270,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -382,7 +382,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -495,7 +495,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -551,7 +551,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -645,7 +645,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "title": "Commander Rules Committee banlist (archived September 2024)",
           "date": null,
           "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -725,7 +725,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -837,7 +837,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -887,7 +887,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2009-06",
-          "title": "Rules Committee banned list update – June 2009",
+          "title": "Rules Committee banlist update – June 2009",
           "date": "2009-06",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         },
@@ -913,7 +913,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "title": "Commander Rules Committee banlist (archived September 2024)",
           "date": null,
           "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -980,7 +980,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -1018,7 +1018,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2010-06",
-        "title": "Rules Committee banned list update – June 2010",
+        "title": "Rules Committee banlist update – June 2010",
         "date": "2010-06",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -1028,7 +1028,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2010-06",
-          "title": "Rules Committee banned list update – June 2010",
+          "title": "Rules Committee banlist update – June 2010",
           "date": "2010-06",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -1036,7 +1036,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -1090,7 +1090,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -1254,7 +1254,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2007-03",
-          "title": "Rules Committee banned list update – March 2007",
+          "title": "Rules Committee banlist update – March 2007",
           "date": "2007-03",
           "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/"
         },
@@ -1289,7 +1289,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "title": "Commander Rules Committee banlist (archived September 2024)",
           "date": null,
           "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -1467,7 +1467,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -1739,7 +1739,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -1872,7 +1872,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -2102,7 +2102,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -2178,7 +2178,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -2290,7 +2290,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -2344,7 +2344,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -2380,7 +2380,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2010-12",
-        "title": "Rules Committee banned list update – December 2010",
+        "title": "Rules Committee banlist update – December 2010",
         "date": "2010-12",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -2390,7 +2390,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2010-12",
-          "title": "Rules Committee banned list update – December 2010",
+          "title": "Rules Committee banlist update – December 2010",
           "date": "2010-12",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -2398,7 +2398,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -2552,7 +2552,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2014-09",
-        "title": "Rules Committee banned list update – September 2014",
+        "title": "Rules Committee banlist update – September 2014",
         "date": "2014-09",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -2562,7 +2562,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2014-09",
-          "title": "Rules Committee banned list update – September 2014",
+          "title": "Rules Committee banlist update – September 2014",
           "date": "2014-09",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -2570,7 +2570,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -2691,7 +2691,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -2790,7 +2790,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2009-06",
-        "title": "Rules Committee banned list update – June 2009",
+        "title": "Rules Committee banlist update – June 2009",
         "date": "2009-06",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -2800,7 +2800,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2009-06",
-          "title": "Rules Committee banned list update – June 2009",
+          "title": "Rules Committee banlist update – June 2009",
           "date": "2009-06",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -2808,7 +2808,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -2978,7 +2978,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -3371,7 +3371,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2009-06",
-          "title": "Rules Committee banned list update – June 2009",
+          "title": "Rules Committee banlist update – June 2009",
           "date": "2009-06",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         },
@@ -3397,7 +3397,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "title": "Commander Rules Committee banlist (archived September 2024)",
           "date": null,
           "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -3525,7 +3525,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -3701,7 +3701,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2012-06",
-          "title": "Rules Committee banned list update – June 2012",
+          "title": "Rules Committee banlist update – June 2012",
           "date": "2012-06",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         },
@@ -3727,7 +3727,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -3838,7 +3838,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -3892,7 +3892,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -3948,7 +3948,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -4071,7 +4071,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -4125,7 +4125,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -4295,7 +4295,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -4447,7 +4447,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2019-07",
-        "title": "Rules Committee banned list update – July 2019",
+        "title": "Rules Committee banlist update – July 2019",
         "date": "2019-07",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -4457,7 +4457,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2019-07",
-          "title": "Rules Committee banned list update – July 2019",
+          "title": "Rules Committee banlist update – July 2019",
           "date": "2019-07",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -4465,7 +4465,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -4548,7 +4548,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -4660,7 +4660,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -4714,7 +4714,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -4908,7 +4908,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2008-09",
-        "title": "Rules Committee banned list update – September 2008",
+        "title": "Rules Committee banlist update – September 2008",
         "date": "2008-09",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -4918,7 +4918,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2008-09",
-          "title": "Rules Committee banned list update – September 2008",
+          "title": "Rules Committee banlist update – September 2008",
           "date": "2008-09",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -4926,7 +4926,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -5032,7 +5032,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2017-04",
-        "title": "Rules Committee banned list update – April 2017",
+        "title": "Rules Committee banlist update – April 2017",
         "date": "2017-04",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -5042,7 +5042,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2017-04",
-          "title": "Rules Committee banned list update – April 2017",
+          "title": "Rules Committee banlist update – April 2017",
           "date": "2017-04",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -5050,7 +5050,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -5104,7 +5104,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -5142,7 +5142,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2008-06",
-        "title": "Rules Committee banned list update – June 2008",
+        "title": "Rules Committee banlist update – June 2008",
         "date": "2008-06",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -5152,7 +5152,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2008-06",
-          "title": "Rules Committee banned list update – June 2008",
+          "title": "Rules Committee banlist update – June 2008",
           "date": "2008-06",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -5160,7 +5160,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -5282,7 +5282,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -5369,7 +5369,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -5730,7 +5730,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -5786,7 +5786,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -5899,7 +5899,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -5955,7 +5955,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -6011,7 +6011,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -6065,7 +6065,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -6180,7 +6180,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -6374,7 +6374,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -6653,7 +6653,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2005",
-          "title": "Rules Committee banned list update – 2005",
+          "title": "Rules Committee banlist update – 2005",
           "date": "2005",
           "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/"
         },
@@ -6688,7 +6688,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "title": "Commander Rules Committee banlist (archived September 2024)",
           "date": null,
           "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -6767,7 +6767,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2019-07",
-        "title": "Rules Committee banned list update – July 2019",
+        "title": "Rules Committee banlist update – July 2019",
         "date": "2019-07",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -6777,7 +6777,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2019-07",
-          "title": "Rules Committee banned list update – July 2019",
+          "title": "Rules Committee banlist update – July 2019",
           "date": "2019-07",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -6785,7 +6785,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -6839,7 +6839,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -6933,7 +6933,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2012-09",
-        "title": "Rules Committee banned list update – September 2012",
+        "title": "Rules Committee banlist update – September 2012",
         "date": "2012-09",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -6943,7 +6943,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2012-09",
-          "title": "Rules Committee banned list update – September 2012",
+          "title": "Rules Committee banlist update – September 2012",
           "date": "2012-09",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -6951,7 +6951,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7001,7 +7001,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2016-01",
-        "title": "Rules Committee banned list update – January 2016",
+        "title": "Rules Committee banlist update – January 2016",
         "date": "2016-01",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -7011,7 +7011,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2016-01",
-          "title": "Rules Committee banned list update – January 2016",
+          "title": "Rules Committee banlist update – January 2016",
           "date": "2016-01",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -7019,7 +7019,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7075,7 +7075,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7113,7 +7113,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2008-02",
-        "title": "Rules Committee banned list update – February 2008",
+        "title": "Rules Committee banlist update – February 2008",
         "date": "2008-02",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -7123,7 +7123,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2008-02",
-          "title": "Rules Committee banned list update – February 2008",
+          "title": "Rules Committee banlist update – February 2008",
           "date": "2008-02",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -7131,7 +7131,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7243,7 +7243,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2014-09",
-        "title": "Rules Committee banned list update – September 2014",
+        "title": "Rules Committee banlist update – September 2014",
         "date": "2014-09",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -7253,7 +7253,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2014-09",
-          "title": "Rules Committee banned list update – September 2014",
+          "title": "Rules Committee banlist update – September 2014",
           "date": "2014-09",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -7261,7 +7261,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7315,7 +7315,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7369,7 +7369,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7482,7 +7482,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7578,7 +7578,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2011-09",
-        "title": "Rules Committee banned list update – September 2011",
+        "title": "Rules Committee banlist update – September 2011",
         "date": "2011-09",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -7588,7 +7588,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2011-09",
-          "title": "Rules Committee banned list update – September 2011",
+          "title": "Rules Committee banlist update – September 2011",
           "date": "2011-09",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -7596,7 +7596,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7747,7 +7747,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7857,7 +7857,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -7893,7 +7893,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2012-06",
-        "title": "Rules Committee banned list update – June 2012",
+        "title": "Rules Committee banlist update – June 2012",
         "date": "2012-06",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -7903,7 +7903,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2012-06",
-          "title": "Rules Committee banned list update – June 2012",
+          "title": "Rules Committee banlist update – June 2012",
           "date": "2012-06",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -7911,7 +7911,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -8070,7 +8070,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list (archived September 2024)",
+          "title": "Commander Rules Committee banlist (archived September 2024)",
           "date": null,
           "url": "https://web.archive.org/web/20240917153516/https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -8142,7 +8142,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2014-02",
-          "title": "Rules Committee banned list update – February 2014",
+          "title": "Rules Committee banlist update – February 2014",
           "date": "2014-02",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         },
@@ -8168,7 +8168,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -8370,7 +8370,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -8634,7 +8634,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2008-12",
-        "title": "Rules Committee banned list update – December 2008",
+        "title": "Rules Committee banlist update – December 2008",
         "date": "2008-12",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -8644,7 +8644,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2008-12",
-          "title": "Rules Committee banned list update – December 2008",
+          "title": "Rules Committee banlist update – December 2008",
           "date": "2008-12",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -8652,7 +8652,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -8708,7 +8708,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -8764,7 +8764,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -8802,7 +8802,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2009-03",
-        "title": "Rules Committee banned list update – March 2009",
+        "title": "Rules Committee banlist update – March 2009",
         "date": "2009-03",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -8812,7 +8812,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2009-03",
-          "title": "Rules Committee banned list update – March 2009",
+          "title": "Rules Committee banlist update – March 2009",
           "date": "2009-03",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -8820,7 +8820,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -8858,7 +8858,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2010-06",
-        "title": "Rules Committee banned list update – June 2010",
+        "title": "Rules Committee banlist update – June 2010",
         "date": "2010-06",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -8868,7 +8868,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2010-06",
-          "title": "Rules Committee banned list update – June 2010",
+          "title": "Rules Committee banlist update – June 2010",
           "date": "2010-06",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -8876,7 +8876,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -8954,7 +8954,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2013-04",
-        "title": "Rules Committee banned list update – April 2013",
+        "title": "Rules Committee banlist update – April 2013",
         "date": "2013-04",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -8964,7 +8964,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2013-04",
-          "title": "Rules Committee banned list update – April 2013",
+          "title": "Rules Committee banlist update – April 2013",
           "date": "2013-04",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -8972,7 +8972,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -9212,7 +9212,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -9268,7 +9268,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -9510,7 +9510,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -9630,7 +9630,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",
@@ -9726,7 +9726,7 @@
       "announcement": {
         "action": "banned",
         "slug": "rc-2006-05",
-        "title": "Rules Committee banned list update – May 2006",
+        "title": "Rules Committee banlist update – May 2006",
         "date": "2006-05",
         "url": "https://mtgcommander.net/index.php/banned-list/"
       },
@@ -9736,7 +9736,7 @@
           "action": "banned",
           "source": "rc",
           "slug": "rc-2006-05",
-          "title": "Rules Committee banned list update – May 2006",
+          "title": "Rules Committee banlist update – May 2006",
           "date": "2006-05",
           "url": "https://mtgcommander.net/index.php/banned-list/"
         }
@@ -9744,7 +9744,7 @@
       "reasoning": [
         {
           "slug": "rc-banned-list",
-          "title": "Commander Rules Committee banned list",
+          "title": "Commander Rules Committee banlist",
           "date": null,
           "url": "https://mtgcommander.net/index.php/banned-list/",
           "kind": "rc",

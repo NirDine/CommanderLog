@@ -30,7 +30,7 @@
       meta: (c) => (c.announcement ? `Added ${formatDate(c.announcement.date)}` : ''),
       former: {
         title: 'No longer Game Changers',
-        about: 'Cards that were on the Game Changers list and have been taken off. Some moved there from the banned list first.',
+        about: 'Cards that were on the Game Changers list and have been taken off. Some moved there from the banlist first.',
         meta: (c) => (c.announcement?.date ? `Removed ${formatDate(c.announcement.date)}` : 'Removed'),
       },
       groups: categories.length ? { order: categories, of: (c) => c.gameChangerCategories ?? [] } : undefined,

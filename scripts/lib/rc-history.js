@@ -4,7 +4,7 @@
 //   * A dated ban that matches an RC post from around that month becomes that
 //     post (exact date, link, and the paragraphs about the card).
 //   * Other dated bans are grouped into one entry per month, sourced from the
-//     RC banned list page (month precision: "2010-06").
+//     RC banlist page (month precision: "2010-06").
 //   * Bans with no recorded date, plus the ante and Conspiracy groups, share
 //     one undated entry.
 //   * Cards Wizards removed from Magic in June 2020 are tied to the RC's
@@ -61,7 +61,7 @@ export function buildRcHistory({ rcList, rcPosts, wizardsArticles, nameOf, lists
   if (!rcList) return { articles: [], reasoning: [], report };
 
   const posts = rcPosts?.posts ?? [];
-  const pageRef = { slug: 'rc-banned-list', title: 'Commander Rules Committee banned list', date: null, url: rcList.url };
+  const pageRef = { slug: 'rc-banned-list', title: 'Commander Rules Committee banlist', date: null, url: rcList.url };
 
   // Wizards already covers these: card -> dates it banned them.
   const wizardsBans = new Map();
@@ -94,7 +94,7 @@ export function buildRcHistory({ rcList, rcPosts, wizardsArticles, nameOf, lists
         card,
         entry: {
           ...pageRef,
-          ...(rc.source ? { url: rc.source, title: 'Commander Rules Committee banned list (archived September 2024)' } : {}),
+          ...(rc.source ? { url: rc.source, title: 'Commander Rules Committee banlist (archived September 2024)' } : {}),
           kind: 'rc',
           heading: 'Rules Committee explanation',
           paragraphs: [rc.explanation],
@@ -123,7 +123,7 @@ export function buildRcHistory({ rcList, rcPosts, wizardsArticles, nameOf, lists
       const article = byMonth.get(month) ?? {
         slug: `rc-${month}`,
         kind: 'rc',
-        title: `Rules Committee banned list update – ${monthLabel(month)}`,
+        title: `Rules Committee banlist update – ${monthLabel(month)}`,
         date: month,
         url: rc.source ?? rcList.url,
         changes: [],

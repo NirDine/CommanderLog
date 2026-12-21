@@ -100,7 +100,7 @@ export const websiteLd = () => ({
   '@type': 'WebSite',
   name: SITE_NAME,
   url: `${SITE}/`,
-  description: 'The Commander (EDH) banned list and Game Changers, with every change and the reasoning behind it.',
+  description: 'The Commander (EDH) banlist and Game Changers, with every change and the reasoning behind it.',
 });
 
 export const faqLd = () => ({
@@ -182,7 +182,7 @@ export function cardPage(card, frame) {
   const slug = cardSlug(card.name);
   const url = `${SITE}/cards/${slug}.html`;
   const status = statusLine(card);
-  const listPage = card.commanderLegality === 'banned' ? ['Banned list', 'banned.html'] : card.gameChanger ? ['Game Changers', 'game-changers.html'] : ['Announcements', 'announcements.html'];
+  const listPage = card.commanderLegality === 'banned' ? ['Banlist', 'banned.html'] : card.gameChanger ? ['Game Changers', 'game-changers.html'] : ['Announcements', 'announcements.html'];
   const badges = [
     card.commanderLegality === 'banned' ? '<span class="chip banned">Banned in Commander</span>' : '<span class="chip unbanned">Legal in Commander</span>',
     card.gameChanger ? '<span class="chip gc">Game Changer</span>' : '',

@@ -2,7 +2,7 @@
 
 const NAV = [
   { href: 'index.html', label: 'Home' },
-  { href: 'banned.html', label: 'Banned list' },
+  { href: 'banned.html', label: 'Banlist' },
   { href: 'game-changers.html', label: 'Game Changers' },
   { href: 'brackets.html', label: 'Brackets' },
   { href: 'timeline.html', label: 'Timeline' },

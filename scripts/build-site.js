@@ -23,6 +23,13 @@ const attr = (html, re) => (re.exec(html)?.[1] ?? '').replace(/&amp;/g, '&');
 // new one, add it here; the check below stops the build if one is missing.
 const DATA = ['banlist', 'game-changers', 'cards', 'timeline', 'format', 'schedule', 'search'];
 
+function banlistDescription({ count, cards, former = [] }) {
+  const last = [...cards, ...former].flatMap((c) => c.history ?? [])
+    .filter((h) => h.list === 'banlist' && /^\d{4}-\d{2}-\d{2}$/.test(h.date)).map((h) => h.date).sort().at(-1);
+  const when = last ? new Date(`${last}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : null;
+  return `The current Commander (EDH) banlist: all ${count} banned cards, when each was banned, and why.${when ? ` Last changed ${when}.` : ''}`;
+}
+
 async function main() {
   // Every loadData('name') in the site's scripts must be published.
   const used = new Set();
@@ -58,6 +65,8 @@ async function main() {
   for (const page of pages) {
     let html = await readFile(page, 'utf8');
     const url = page === 'index.html' ? `${SITE}/` : `${SITE}/${page}`;
+    // The banlist's description carries the card count and the date of the last change.
+    if (page === 'banned.html') html = html.replace(/(<meta name="description" content=")[^"]*/, `$1${banlistDescription(data.banlist)}`);
     const head = headTags({
       url,
       title: attr(html, /<title>([^<]*)<\/title>/),
