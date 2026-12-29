@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T19:44:01.861Z",
+  "builtAt": "2026-12-29T00:11:42.398Z",
   "scryfallSyncedAt": "2026-12-19T04:35:22.081Z",
   "count": 160,
   "cards": {
@@ -16,7 +16,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 1346,
+      "edhrecRank": 1344,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/a/9/a9f2c53e-ff58-4aa8-89a6-4f45628cc571.jpg?1783930188",
@@ -586,7 +586,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 8629,
+      "edhrecRank": 8620,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/1/7/17d1a10f-ce21-4914-9984-c7c559161230.jpg?1797246740",
@@ -861,7 +861,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 4466,
+      "edhrecRank": 4465,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/2/7/27691efa-052d-4afe-b9ef-159858ca660f.jpg?1783926786",
@@ -1230,7 +1230,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 9252,
+      "edhrecRank": 9247,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/4/4/446824f7-dc42-42da-8bd5-6c37f3358d65.jpg?1797246764",
@@ -1663,7 +1663,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 10273,
+      "edhrecRank": 10250,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/b/0/b0db02cb-d029-46d5-9df2-dee980047758.jpg?1789644199",
@@ -2422,7 +2422,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 126,
+      "edhrecRank": 127,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/1/c/1c9675fb-1a89-420f-aea8-50e0642f549c.jpg?1783918516",
@@ -2594,7 +2594,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 2565,
+      "edhrecRank": 2566,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/9/c/9c8a2a5a-cb9b-4582-a453-085da78584f9.jpg?1783937359",
@@ -3026,7 +3026,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 2155,
+      "edhrecRank": 2154,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/e/b/eb912458-e016-4ea2-a2ea-40ac1a57f8fb.jpg?1783921868",
@@ -3286,7 +3286,7 @@
       "colorIdentity": [],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 178,
+      "edhrecRank": 179,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/7/f/7f273641-c5f3-48bc-b89e-3cff52d26a0b.jpg?1797246648",
@@ -3675,7 +3675,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 7483,
+      "edhrecRank": 7343,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856",
@@ -3983,7 +3983,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 11697,
+      "edhrecRank": 11703,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/5/5/55ad6a45-a840-45ba-89ad-066e20e983f3.jpg?1783938507",
@@ -4951,7 +4951,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 1368,
+      "edhrecRank": 1369,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/6/3/63cda4a0-0dff-4edb-ae67-a2b7e2971350.jpg?1783931023",
@@ -5241,7 +5241,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 11926,
+      "edhrecRank": 11917,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/f/b/fb1189c9-7842-466e-8238-1e02677d8494.jpg?1783931010",
@@ -6226,7 +6226,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 1000,
+      "edhrecRank": 1001,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440",
@@ -6284,7 +6284,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 1484,
+      "edhrecRank": 1482,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/b/f/bfe3329c-7faa-4925-b9d2-075a1ab27e80.jpg?1797249492",
@@ -6398,7 +6398,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 521,
+      "edhrecRank": 520,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/c/8/c89c6895-b0f8-444a-9c89-c6b4fd027b3e.jpg?1783935537",
@@ -6629,7 +6629,7 @@
       "colorIdentity": [],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 9408,
+      "edhrecRank": 9409,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1797246747",
@@ -7506,7 +7506,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 3219,
+      "edhrecRank": 3221,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/f/7/f7a18130-dbaa-4657-a885-3a96a985935a.jpg?1783946298",
@@ -7962,7 +7962,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 2340,
+      "edhrecRank": 2338,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453",
@@ -8020,7 +8020,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 17535,
+      "edhrecRank": 17540,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/5/e/5eb58d9e-d181-4167-8b80-64b238183bdb.jpg?1783944203",
@@ -8116,7 +8116,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 13698,
+      "edhrecRank": 13546,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
@@ -8564,7 +8564,7 @@
       "colorIdentity": [],
       "commanderLegality": "legal",
       "gameChanger": true,
-      "edhrecRank": 8730,
+      "edhrecRank": 8733,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/c/d/cd3f7f4e-cb25-4121-96a0-a4dc530420b9.jpg?1783942187",
@@ -8900,7 +8900,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 2953,
+      "edhrecRank": 2955,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/d/f/df359b98-9f8f-4f32-82c6-f10ca0f81032.jpg?1783915618",
@@ -9415,7 +9415,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 1807,
+      "edhrecRank": 1808,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/9/f/9fe3af8c-109d-486c-aa34-3f023abda5b7.jpg?1783935514",
@@ -9535,7 +9535,7 @@
       ],
       "commanderLegality": "legal",
       "gameChanger": false,
-      "edhrecRank": 4825,
+      "edhrecRank": 4827,
       "contentWarning": false,
       "image": {
         "normal": "https://cards.scryfall.io/normal/front/5/d/5dd13a6c-23d3-44ce-a628-cb1c19d777c4.jpg?1783931014",
